@@ -7,6 +7,8 @@ contrato: falhas são acumuladas, não interrompem a execução no primeiro erro
 Nenhum ID de catálogo histórico entra em `verify` sem constar aqui; a decisão do corte está em
 [18 — Decisões registradas](18-decisoes-registradas.md).
 
+A definição conceitual do gate, a anatomia, o veredito e um esboço de implementação em Rust estão em [27](27-o-que-e-um-gate.md).
+
 ## 1. Como ler cada gate
 
 | Coluna | Pergunta que responde |

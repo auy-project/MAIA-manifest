@@ -9,8 +9,9 @@ bad() { printf 'FALHA: %s\n' "$*" >&2; issues=$((issues + 1)); }
 mapfile -t docs < <(find . -name '*.md' -type f | sort)
 say "documentos markdown: ${#docs[@]}"
 
-# Capítulos canônicos 00–26, com README aceito como índice.
+# Capítulos canônicos 00–28, com README aceito como índice.
 expected_chapters='00-contrato-exemplos.md 00-resumo-executivo.md 01-manifesto.md 02-principios.md 03-modelo-de-modulo.md 04-contrato-e-cli.md 05-ciclo-de-decisao.md 06-universalidade.md 07-confianca.md 08-comparacao.md 09-padroes-criacionais.md 10-padroes-estruturais.md 11-padroes-comportamentais.md 12-construcao-como-ast.md 13-despacho-por-dado.md 14-implementacao.md 15-medicao.md 16-adocao-e-limites.md 17-glossario.md 18-decisoes-registradas.md 19-catalogo-de-gates.md 20-cli-e-operacao.md 21-medicao-do-agente.md 22-universalidade-em-produto.md 23-seguranca-operacional.md 24-memoria-e-handoff.md 25-limites-e-verificacao-humana.md 26-catalogo-historico.md'
+expected_chapters="$expected_chapters 27-o-que-e-um-gate.md 28-ergonomia.md"
 for chapter in $expected_chapters; do
   [ -f "$chapter" ] || bad "capítulo ausente: $chapter"
 done
@@ -20,7 +21,7 @@ for f in "${docs[@]}"; do
     *) bad "arquivo markdown fora do conjunto: $f";;
   esac
 done
-say "capítulos esperados: 00–26 (28 arquivos) + README"
+say "capítulos esperados: 00–28 (30 arquivos) + README"
 
 # Conjunto fechado de erros da AST em 12; schema.invalid é usado em 03 e documentado no README.
 ast_errors_doc=$(cat 12-construcao-como-ast.md)

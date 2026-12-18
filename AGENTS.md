@@ -8,9 +8,9 @@ Fonte da filosofia: `manifesto/`. A forma executável está em `specs/`; o que �
 2. `manifesto/00-resumo-executivo.md`, `manifesto/01-manifesto.md`, `manifesto/02-principios.md`.
 3. Para o módulo tocado: `MODULE.md`, contrato, caso de uso, teste, adaptador quando há I/O.
 4. Para decisão de forma: `manifesto/03-modelo-de-modulo.md`, `manifesto/04-contrato-e-cli.md`, `manifesto/05-ciclo-de-decisao.md`.
-5. Para superfície de produto: `manifesto/06-universalidade.md`, `manifesto/22-universalidade-em-produto.md`.
+5. Para superfície de produto: `manifesto/06-universalidade.md`, `manifesto/22-universalidade-em-produto.md`, `manifesto/28-ergonomia.md`.
 6. Para fronteira de confiança: `manifesto/07-confianca.md`, `manifesto/23-seguranca-operacional.md`.
-7. Para prova: `manifesto/19-catalogo-de-gates.md`, `manifesto/20-cli-e-operacao.md`.
+7. Para prova: `manifesto/19-catalogo-de-gates.md`, `manifesto/20-cli-e-operacao.md`, `manifesto/27-o-que-e-um-gate.md`.
 
 `repo ctx module=X --brief` é a porta de entrada. O agente em contexto limpo deve responder em no máximo cinco arquivos:
 

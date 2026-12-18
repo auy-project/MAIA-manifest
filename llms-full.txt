@@ -34,6 +34,8 @@
 - [manifesto/24-memoria-e-handoff.md](manifesto/24-memoria-e-handoff.md)
 - [manifesto/25-limites-e-verificacao-humana.md](manifesto/25-limites-e-verificacao-humana.md)
 - [manifesto/26-catalogo-historico.md](manifesto/26-catalogo-historico.md)
+- [manifesto/27-o-que-e-um-gate.md](manifesto/27-o-que-e-um-gate.md)
+- [manifesto/28-ergonomia.md](manifesto/28-ergonomia.md)
 - [manifesto/00-contrato-exemplos.md](manifesto/00-contrato-exemplos.md)
 - [exemplos/README.md](exemplos/README.md)
 - [exemplos/comparativos/README.md](exemplos/comparativos/README.md)
@@ -82,7 +84,7 @@ não em instrumento.
 | Passada | Arquivos | Objetivo |
 |---|---|---|
 | Essencial | `00-resumo` · `01` · `02` | Entender o manifesto e os princípios de forma |
-| Operacional | `03–07` | Saber construir, provar e julgar um módulo |
+| Operacional | `03–07` · `27` · `28` | Saber construir, provar e julgar um módulo |
 | Detalhamento | `08–17` | Comparar, implementar e medir |
 | Aprofundamento | `18–26` | Decisões, gates, operação, evidência, limites e rastreabilidade em profundidade |
 
@@ -121,6 +123,8 @@ e Java; Rust é a referência primária, não a dona da verdade.
 | [24-memoria-e-handoff.md](24-memoria-e-handoff.md) | Memória condicional, proposta→aceite e retomada byte-estável |
 | [25-limites-e-verificacao-humana.md](25-limites-e-verificacao-humana.md) | O que o manifesto não prova e como a verificação humana volta ao diff |
 | [26-catalogo-historico.md](26-catalogo-historico.md) | Catálogo histórico INV-01…INV-64 e reclassificações A/B/C como rastreabilidade |
+| [27-o-que-e-um-gate.md](27-o-que-e-um-gate.md) | O que é um gate, anatomia, veredito, anti-Goodhart, governança e implementação Rust |
+| [28-ergonomia.md](28-ergonomia.md) | Definição transversal de ergonomia: ator, tarefa, meios, custo medido e níveis E0–E4 |
 
 ## Propriedades observáveis
 
@@ -144,7 +148,7 @@ assistiva. Ele remove a necessidade de adaptar o que deveria ter nascido utiliz�
 
 ## Estado final
 
-Capítulos 00–26 (dois arquivos em 00: contrato dos exemplos e resumo executivo) e este README; 6
+Capítulos 00–28 (dois arquivos em 00: contrato dos exemplos e resumo executivo) e este README; 6
 exemplos comparativos, 3 sistemas completos em 5 linguagens e 15 implementações executáveis. Cada
 implementação roda `./run.sh all`, `./run.sh verify` e `./run.sh measure` com 14 gates de linha de
 base, `secrets.absent` quando há CLI e golden, e os três condicionais de superfície de produto quando
@@ -408,7 +412,7 @@ a leitura dos doze pelo custo do ator. Para cada superfície, nomeie o ator (age
 operador, pessoa usuária), a tarefa e os meios, e meça passos, ambiguidade, recuperação e adaptação
 imposta. "Intuitivo" e "simples" não são evidência; número com instrumento é. O eixo é equiparável à
 segurança em status: segurança restringe o que não pode acontecer, ergonomia compara quanto custa
-acontecer o que deve.
+acontecer o que deve. A definição operacional está em [28](28-ergonomia.md).
 
 **Relacionamento com a taxonomia histórica.** Os doze nomes acima são a lista normativa. Quatro
 nomes usados antes — baixo raio de explosão/reversibilidade, documentação como contexto executável,
@@ -2703,6 +2707,8 @@ contrato: falhas são acumuladas, não interrompem a execução no primeiro erro
 Nenhum ID de catálogo histórico entra em `verify` sem constar aqui; a decisão do corte está em
 [18 — Decisões registradas](18-decisoes-registradas.md).
 
+A definição conceitual do gate, a anatomia, o veredito e um esboço de implementação em Rust estão em [27](27-o-que-e-um-gate.md).
+
 ## 1. Como ler cada gate
 
 | Coluna | Pergunta que responde |
@@ -3986,6 +3992,602 @@ Golden é snapshot derivado do contrato, não verdade; o `golden_sha256` publica
 ---
 
 [18 — Decisões registradas](18-decisoes-registradas.md) · [19 — Catálogo de gates](19-catalogo-de-gates.md) · [25 — Limites e verificação humana](25-limites-e-verificacao-humana.md)
+
+---
+
+<!-- source: manifesto/27-o-que-e-um-gate.md -->
+
+# 27 — O que é um gate
+
+Um gate é uma **afirmação executável sobre um artefato**, com sinal observável, erro acionável,
+teto declarado e dono nomeado. Ele existe para falhar antes do erro que evita, não para carimbar
+um resultado. O catálogo fechado e a ordem estão em [19](19-catalogo-de-gates.md); este capítulo
+define o conceito que o catálogo instancia.
+
+## 1. Definição
+
+```text
+Gate      = (id, claim, artifact, signal, verdict, not_proven, owner, version)
+Gate      : Artifact × Context → Verdict
+Verdict   = Pass | Fail(Failure) | NotVerified(Reason) | Waived(Waiver)
+NotRun    ∉ Verdict
+```
+
+As consequências dessa forma:
+
+- **Não é booleano.** `Pass` não é `true`; é a observação de que a `claim` vale para aquele
+  artefato, naquele oráculo, com o teto declarado.
+- **Não é um teste.** Um teste pode ser a testemunha de um gate; o gate é a afirmação com
+  população, teto e dono. Vários testes podem sustentar um gate; um teste verde isolado não o
+  substitui.
+- **Não é um item de checklist.** Se desligar o gate não muda diff, erro ou custo, ele é cerimônia
+  e sai da matriz.
+- **Não é selo.** Verde é observação no teto, não certificado de correção, segurança ou uso real.
+
+## 2. O que ele resolve
+
+| Problema | O que o gate faz |
+|---|---|
+| Filosofia fica em prosa | Converte a invariante em sinal observável e comando reproduzível |
+| Falha distante do diff | Localiza em `file`/`line`, com `hint` e `reproduce` |
+| Agente varre o repositório | O erro é o próximo passo, não uma pista |
+| Boa intenção vira exceção oral | Waiver é dado no relatório, com dono, validade e risco residual |
+| Verde vira falsa completude | `not_proven` e teto são impressos por gate |
+| Gate apodrece sem ninguém | Dono, versão, ciclo de vida e métricas do catálogo |
+| População excluída fica invisível | O gate nomeia quem deixa de ser excluído e a que custo |
+
+O gate não decide o que é correto no domínio. Ele torna barato descobrir que algo deixou de ser
+observável, reproduzível ou honesto.
+
+## 3. Anatomia
+
+Cinco grupos, treze campos. Nenhum é decorativo.
+
+| Grupo | Campo | Regra |
+|---|---|---|
+| Identidade | `id` | Token estável, `grep`-friendly, único no catálogo |
+| Identidade | `claim` | Uma asserção atômica normalizada; se precisa de "e", são duas |
+| Identidade | `not_proven` | O que nenhuma execução prova, mesmo verde; texto do catálogo, não do autor do diff |
+| Semântica | `artifact` | O que é julgado: arquivo, módulo, índice, golden, relatório, diff |
+| Semântica | `signal` | O que muda quando a regra é violada; se nada muda, é opinião |
+| Semântica | `verdict` | O estado fechado da seção 4 |
+| Prova | `oracle` | Quem decide: `derived`, `expert` ou `requester` |
+| Prova | `counterexample` | Caso versionado que **deve** falhar, com `bad`/`good` |
+| Prova | `ceiling` | O que o oráculo não alcança; obrigatório |
+| Governança | `owner` | Quem responde por falso positivo, falso negativo e mudança |
+| Governança | `version` | Versão do gate no catálogo versionado |
+| Governança | `layer` / `trigger` | Onde é exigido: `core`, `system`, `critical`; sempre, condicional ou superfície |
+| Economia | `population` / `cost_avoided` | Quem deixa de ser excluído e qual custo some |
+
+O Contrato de Fronteira de [04](04-contrato-e-cli.md) §1.1 é a fonte de `claim` e `not_proven`
+para operações e invariantes. O catálogo não inventa uma segunda descrição da mesma verdade.
+
+## 4. O veredito
+
+| Estado | Quando | É verde? |
+|---|---|---|
+| `pass` | A `claim` foi observada e o contraexemplo não apareceu | Sim |
+| `fail` | A regra foi violada; há origem localizável ou razão nomeada | Não |
+| `not_verified` | O oráculo não decide ou a evidência falta; só em gate de evidência | Não |
+| `waived` | Exceção registrada, com dono, motivo, validade e risco residual | Não em `--strict` |
+| `not_run` | Não executado nesta camada ou neste gatilho; impresso com motivo | Não; nem é veredito |
+
+Regras do relatório:
+
+- `fail` exige `file` e `line` quando a origem é localizável; `null` caso contrário.
+- `not_verified` carrega dono e próximo comando. Nunca é promovido a verde.
+- `waived` mantém o achado visível. `manifest.valid` e `verify.only_gate` não aceitam waiver.
+- `not_run` aparece com `required_at` e motivo; nunca conta como `pass`.
+- O resumo conta por estado, e a afirmação composta não excede o teto do gate mais fraco que a
+  sustenta.
+- O relatório é dado, não verdade: quem libera é uma ADR humana, não um gate.
+
+## 5. Três estágios, um comando
+
+| Estágio | Gates | Como encerra |
+|---|---|---|
+| Forma | 14 de base, `secrets.absent`, `semantic.contract`, `semantic.exhaustive` | Correção ou waiver registrado |
+| Evidência | `evidence.semantic` | Nível E declarado ou `not_verified` com dono |
+| Liberação | Nenhum gate | ADR com riscos residuais, validade e responsável |
+
+Liberação não é gate: risco assumido não se automatiza. Ela é exigida quando há `not_verified` ou
+`waived`, e não transforma o relatório em verde.
+
+## 6. Anti-Goodhart
+
+Um gate fechado convida a "passar no gate" em vez de resolver o problema. O desenho se defende
+com sete mecanismos, não com confiança:
+
+1. **Par `bad`/`good`.** O `bad` é plausível e errado e deve falhar; o `good` deve passar. Gate que
+   aceita o `bad` não entra na matriz.
+2. **Mutação.** O artefato é perturbado de forma que deve mudar o veredito; mutação sobrevivente é
+   gate fraco.
+3. **Teste de remoção.** Desligar o gate precisa mudar diff, erro ou custo. Se não muda, é
+   cerimônia.
+4. **Independência.** O verificador lê o artefato selado por caminho próprio; não reusa a função
+   que o gerou.
+5. **Canário adversarial.** Em diff de fronteira, uma revisão amostrada tenta passar o gate sem
+   resolver o problema. Sucesso vira fixture `bad`; o autor do diff não executa o próprio canário.
+6. **Nenhum afrouxamento no diff que precisa do gate.** Mudança do gate e do artefato fiscalizado
+   no mesmo diff exige revisão do dono do gate, separada do autor.
+7. **Contraexemplo executável.** Falso positivo ou negativo se contesta com caso reproduzível,
+   nunca com desligamento silencioso.
+
+Métricas do processo — waivers ativos e sua idade, sobrevivência à mutação, canários bem-sucedidos
+e idade de `not_verified` — orientam a revisão. Nenhuma vira gate por si.
+
+## 7. Governança
+
+- **Dono.** O dono do módulo responde pela aplicação; o dono da ferramenta, pela regra global.
+- **Versão.** O catálogo tem `catalog_version`, impressa no relatório, e é versionado com o
+  manifesto que o publica.
+- **Ciclo de vida.** `active → deprecated → removed`, com `deprecated_at`, `replaced_by` e
+  `removed_at`. Gate deprecado continua rodando e emite aviso em `warnings[]`.
+- **Mudança.** Sinal, erro ou estado de gate é decisão registrada em
+  [18](18-decisoes-registradas.md), com teste de remoção e mutação.
+- **Waiver.** `{gate, owner, reason, expires, residual, next}` em `MODULE.md`; vencido, sem dono ou
+  de gate fora do catálogo falha `manifest.valid`.
+- **Camada.** `core`, `system` ou `critical` é declarada no `MODULE.md`; `--strict` exige o que a
+  camada cobre e imprime `not_run` para o resto. Superfície de produto e afirmação E2+ forçam o
+  gate acima da camada.
+
+## 8. Implementação em Rust
+
+O próprio sistema de gates deve obedecer ao manifesto: conjunto fechado, despacho por dado,
+falha alta, erro tipado, sem ferramenta aberta. Um `trait Gate` com `Box<dyn Gate>` seria um
+registro aberto e esconderia o conjunto; o catálogo é fechado, então o tipo também é.
+
+```rust
+use std::path::PathBuf;
+
+/// Conjunto fechado: um gate novo é uma variante nova, decidida no diff.
+#[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Debug)]
+pub enum GateId {
+    ManifestValid,
+    TokenUnique,
+    // ...
+    SecretsAbsent,
+    SemanticContract,
+    SemanticExhaustive,
+    EvidenceSemantic,
+}
+
+impl GateId {
+    pub const fn as_str(self) -> &'static str {
+        match self {
+            Self::ManifestValid => "manifest.valid",
+            Self::TokenUnique => "token.unique",
+            // ...
+            Self::SecretsAbsent => "secrets.absent",
+            Self::SemanticContract => "semantic.contract",
+            Self::SemanticExhaustive => "semantic.exhaustive",
+            Self::EvidenceSemantic => "evidence.semantic",
+        }
+    }
+}
+
+/// Metadado estático: a tabela é a autoridade do catálogo.
+pub struct GateMeta {
+    pub id: GateId,
+    pub claim: &'static str,
+    pub not_proven: &'static str,
+    pub owner: &'static str,
+    pub version: u16,
+    pub layer: Layer,
+    pub trigger: Trigger,
+    pub deprecated_at: Option<&'static str>,
+    pub replaced_by: Option<GateId>,
+    pub removed_at: Option<&'static str>,
+}
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub enum Layer { Core, System, Critical }
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub enum Trigger { Always, CliAndGolden, ProductSurface }
+
+/// A ordem do array é parte do contrato do relatório.
+pub static CATALOG: &[GateMeta] = &[
+    // manifest.valid, token.unique, ... na ordem congelada de 19.
+];
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub enum Status { Pass, Fail, NotVerified, Waived }
+
+impl Status {
+    pub const fn is_green(self) -> bool { matches!(self, Self::Pass) }
+}
+
+pub struct GateFailure {
+    pub code: GateCode,
+    pub message: String,
+    pub reproduce: String,
+    pub hint: String,
+    pub retryable: bool,
+    pub file: Option<PathBuf>,
+    pub line: Option<u32>,
+}
+
+pub enum Verdict {
+    Pass,
+    Fail(GateFailure),
+    NotVerified { reason: String, owner: String, next: String },
+    Waived(Waiver),
+}
+
+pub struct GateResult {
+    pub id: GateId,
+    pub status: Status,
+    pub claim: &'static str,
+    pub not_proven: &'static str,
+    pub file: Option<PathBuf>,
+    pub line: Option<u32>,
+    pub hint: String,
+    pub ms: u64,
+}
+
+pub struct GateReport {
+    pub schema: &'static str,          // "gate-report/1"
+    pub catalog_version: &'static str, // versão do manifesto/catálogo
+    pub adoption: Layer,
+    pub gates: Vec<GateResult>,
+    pub not_run: Vec<NotRun>,
+    pub waivers: Vec<Waiver>,
+    pub summary: Summary,
+}
+
+pub type Check = fn(&Artifact, &GateContext<'_>) -> Verdict;
+
+/// Registro de funções: o `match` é exaustivo por construção.
+pub fn check(id: GateId) -> Check {
+    match id {
+        GateId::ManifestValid => manifest_valid,
+        GateId::TokenUnique => token_unique,
+        // ...
+        GateId::EvidenceSemantic => evidence_semantic,
+    }
+}
+```
+
+O executor é um único caminho, com ordem fixa e falhas acumuladas:
+
+```rust
+pub fn run(artifact: &Artifact, ctx: &GateContext<'_>) -> GateReport {
+    let mut gates = Vec::with_capacity(CATALOG.len());
+    let mut not_run = Vec::new();
+    for meta in CATALOG {
+        if meta.removed_at.is_some() {
+            continue; // histórico: só aparece em 26
+        }
+        if !ctx.requires(meta) {
+            not_run.push(NotRun {
+                gate: meta.id,
+                required_at: meta.layer,
+                reason: "acima da camada declarada".into(),
+            });
+            continue;
+        }
+        let started = std::time::Instant::now();
+        let verdict = (check(meta.id))(artifact, ctx);
+        gates.push(GateResult::from_meta(meta, verdict, started.elapsed()));
+    }
+    GateReport::new(ctx.adoption, gates, not_run)
+}
+```
+
+Um gate concreto mantém a mesma forma: afirma, localiza, ensina.
+
+```rust
+fn manifest_valid(artifact: &Artifact, _ctx: &GateContext<'_>) -> Verdict {
+    let Some(module) = artifact.module() else {
+        return Verdict::Fail(GateFailure {
+            code: GateCode::ManifestMissing,
+            message: "MODULE.md ausente".into(),
+            reproduce: "repo verify module=X".into(),
+            hint: "declare o módulo antes de verificar".into(),
+            retryable: false,
+            file: None,
+            line: None,
+        });
+    };
+    for field in REQUIRED_FIELDS {
+        if module.missing(field) {
+            return Verdict::Fail(GateFailure::at(
+                module.path(),
+                field.line(),
+                format!("campo obrigatório ausente: {field}"),
+            ));
+        }
+    }
+    Verdict::Pass
+}
+```
+
+O auto-teste é parte do gate, não do relatório:
+
+```rust
+pub fn self_test() -> Result<(), Vec<SelfTestFailure>> {
+    let mut failures = Vec::new();
+    for meta in CATALOG {
+        let fixture = Fixture::load(meta.id);
+        let bad = (check(meta.id))(&fixture.bad, &fixture.ctx);
+        let good = (check(meta.id))(&fixture.good, &fixture.ctx);
+        if !matches!(bad, Verdict::Fail(_)) {
+            failures.push(SelfTestFailure::accepted_bad(meta.id));
+        }
+        if !matches!(good, Verdict::Pass) {
+            failures.push(SelfTestFailure::rejected_good(meta.id));
+        }
+        let mutated = fixture.mutate();
+        if matches!((check(meta.id))(&mutated, &fixture.ctx), Verdict::Pass) {
+            failures.push(SelfTestFailure::mutation_survived(meta.id));
+        }
+    }
+    if failures.is_empty() { Ok(()) } else { Err(failures) }
+}
+```
+
+Pontos de implementação que não são estilo:
+
+- `Status` não tem `NotRun`; `not_run` é lista separada, como no schema.
+- `is_green()` só é verdadeiro para `Pass`; `Waived` e `NotVerified` não são verde.
+- O relatório é serializado por um adaptador (`serde`), não pelo contrato. O schema
+  [`specs/gate-report.schema.json`](../specs/gate-report.schema.json) é a forma aceita.
+- `ms` é a única medida não determinística; ela não entra em golden.
+- O artefato entra por referência (`&Artifact`); nenhum gate clona a árvore.
+- Nenhum gate escreve. O runner relata; o efeito é de outro papel.
+- Um teste de totalidade garante que todo `GateId` tem exatamente um `GateMeta`, sem duplicata e
+  sem gate fora da ordem.
+- `GateId` e `CATALOG` são a mesma decisão em dois lugares; o teste os mantém juntos.
+
+Layout de módulo compatível com [03](03-modelo-de-modulo.md):
+
+```text
+gate/
+├── MODULE.md
+├── contract.rs              # GateId, GateMeta, Status, Verdict, GateReport
+├── catalog.rs               # CATALOG ordenado + teste de totalidade
+├── run_gates.rs             # o único run()
+├── self_test.rs             # bad/good + mutação
+├── check_manifest_valid.rs
+├── check_boundary_imports.rs
+└── ...
+```
+
+## 9. Critério de existência
+
+Um gate novo entra com oito artefatos:
+
+1. sinal observável;
+2. erro acionável com arquivo, linha e próximo passo;
+3. população beneficiada;
+4. teste de remoção;
+5. medição de linha de base;
+6. contraexemplo versionado (`bad`/`good`);
+7. teto de afirmação (`not_proven` e `ceiling`);
+8. dono e versão.
+
+Além deles: decisão em [18](18-decisoes-registradas.md) ligada ao diff, camada e gatilho
+declarados, e custo dentro do orçamento de `verify --strict`. Faltando qualquer um, o gate não está
+pronto; ele não vira verde por ausência de pergunta.
+
+## 10. O que ele nunca prova
+
+- que a regra de domínio é a correta para o mundo;
+- que todas as populações usam o produto;
+- que o sistema resiste a ataque real;
+- que a ergonomia é boa para todos;
+- que a intenção do requisitante foi cumprida;
+- que o próprio gate cobre todos os modos de falha.
+
+O que ele prova: a afirmação declarada, no artefato declarado, sob o oráculo declarado, com o teto
+declarado. O resto continua em [25](25-limites-e-verificacao-humana.md) e na liberação humana.
+
+---
+
+[02 — Princípios de forma](02-principios.md) · [04 — Contrato e CLI](04-contrato-e-cli.md) ·
+[19 — Catálogo de gates](19-catalogo-de-gates.md) · [20 — CLI e operação](20-cli-e-operacao.md) ·
+[25 — Limites e verificação humana](25-limites-e-verificacao-humana.md) · [28 — Ergonomia](28-ergonomia.md)
+
+---
+
+<!-- source: manifesto/28-ergonomia.md -->
+
+# 28 — Ergonomia
+
+Ergonomia é o **custo medido, para um ator nomeado, de chegar à ação correta em uma superfície
+nomeada, pelos meios declarados, sem adaptação imposta**. Ela não pergunta se a interface é bonita
+ou se "parece simples": pergunta quanto tempo, quantos passos, quantos erros, quanta assistência e
+quanta recuperação uma pessoa ou agente paga para fazer o que precisa ser feito.
+
+É o segundo eixo transversal do manifesto, equiparável à segurança em status e distinto em
+natureza: segurança restringe o que não pode acontecer; ergonomia compara quanto custa acontecer o
+que deve. Não é terceiro pilar e não é décimo terceiro princípio: é a leitura dos dois pilares e dos
+doze princípios pelo custo do ator ([02](02-principios.md), [06](06-universalidade.md)).
+
+## 1. A unidade
+
+```text
+Ergonomia = (Ator, Tarefa, Superfície, Meios, Custo, Resultado)
+```
+
+| Elemento | Pergunta | Exemplo |
+|---|---|---|
+| Ator | Quem age, com qual corpo, contexto e conhecimento? | Agente em contexto limpo; operador; pessoa que usa NVDA e teclado alternativo |
+| Tarefa | O que ele quer realizar, não o que o sistema quer que ele faça? | Cancelar uma nota; encontrar a prova de um gate; recuperar acesso |
+| Superfície | Onde a ação existe? | CLI, envelope JSON, erro, produto gerado, relatório, documentação |
+| Meios | Como ele percebe e opera? | Teclado, ponteiro, voz, leitor de tela, ampliador, Braille, switch, CLI |
+| Custo | O que ele paga para chegar à ação? | Tempo, passos, erros, assistência, recuperação, adaptação |
+| Resultado | Ele chegou à ação correta? O que ficou fora? | Sucesso com baseline; falha; abandono; `not_verified` |
+
+Atores não são intercambiáveis. O custo do agente é contexto por decisão correta; o custo do
+integrador é descobrir a fronteira; o custo do operador é diagnosticar e recuperar; o custo da
+pessoa usuária é realizar a tarefa com os meios que ela tem. Uma melhoria para um pode ser piora
+para outro: por isso a população e quem paga o custo são declarados.
+
+## 2. O que não é
+
+- **Não é estética.** Preferência visual não é custo medido.
+- **Não é "intuitivo".** Intuição sem tarefa, ator e número é adjetivo.
+- **Não é média.** A média esconde quem ficou de fora; use mediana, variância e estratos.
+- **Não é só caminho feliz.** Recuperação, erro e abandono contam.
+- **Não é só ponteiro.** Um fluxo que existe apenas no mouse não é ergonômico para teclado, voz ou CLI.
+- **Não é checklist de acessibilidade.** Contraste e alvo são piso; não provam tarefa concluída.
+- **Não é gate isolado.** Nenhum gate prova que a experiência é boa; ele prova forma declarada.
+- **Não é culpa do usuário.** Se a pessoa precisa se adaptar para participar, o ônus é do sistema.
+
+## 3. Custo: o que medir
+
+| Dimensão | Pergunta | Sinal ou instrumento |
+|---|---|---|
+| Passos | Quantas ações extras até a ação correta? | `steps_added` |
+| Tempo | Quanto tempo até a primeira ação correta? | `time_ms`, com baseline e variância |
+| Erros | Quantas tentativas erradas, e de que tipo? | `errors`, `barrier_codes` |
+| Assistência | Quanta ajuda humana foi necessária? | `assistance_needed` |
+| Recuperação | Depois do erro, quanto custa voltar? | Passos de recuperação; estado `recovery-available` |
+| Ambiguidade | Duas leituras competentes divergem? | Casos de aceite/recusa; erro de escolha |
+| Adaptação imposta | Quem mudou: o sistema ou a pessoa? | Mudança no contrato versus esforço do ator |
+| Carga de memória | O ator precisa lembrar o que o sistema poderia mostrar? | `turns`, `files_opened`, `ctx_bytes` |
+| Abandono | Ele desistiu? | `success: false`, `logged-out`, tarefa incompleta |
+
+Medição vem de execução real, no mesmo `git_sha`, com baseline declarado. Número sem instrumento,
+população e commit é opinião. A tabela não é um gate: é o que o registro de evidência precisa
+carregar para que a comparação seja possível ([21](21-medicao-do-agente.md)).
+
+## 4. Meios e equivalência
+
+A mesma operação deve poder ser percebida, operada e provada por mais de um meio, sem modo
+separado. Teclado, ponteiro, voz e CLI projetam a mesma `operations`; `visual`, `voice` e `cli`
+derivam de `semantic` ([06](06-universalidade.md) §4, [22](22-universalidade-em-produto.md) §2).
+
+Equivalência não é identidade de pixels nem de gesto: é a mesma operação, com o mesmo id, o mesmo
+efeito declarado e o mesmo resultado observável. Um handler paralelo de teclado que reimplementa a
+regra do ponteiro não é equivalência; é segunda verdade.
+
+Meios considerados: teclado, ponteiro, toque, voz, leitor de tela, ampliador, Braille, switch,
+controle por olhar quando declarado, CLI e saída textual. Preferências de idioma, contraste, escala,
+movimento e meio são dados determinísticos resolvidos no composition root antes da primeira
+pintura. `--brief` nunca remove informação necessária a um meio.
+
+Renunciar a um meio considerado padrão é exceção: população afetada, alternativas descartadas e
+decisão ligada ao diff. Nunca opção silenciosa.
+
+## 5. O ônus da adaptação
+
+**O ônus da adaptação é do sistema.** Quando a superfície precisa mudar para uma pessoa participar,
+a mudança é visível, inspecionável e reversível; a pessoa não é obrigada a justificar a adaptação
+nem a manter o custo dela ([06](06-universalidade.md) §7).
+
+Isso rejeita:
+
+- "modo acessível" como segunda verdade;
+- formulário de exceção para ter direito ao básico;
+- configuração que a pessoa precisa descobrir e sustentar sozinha;
+- correção que só existe no adaptador, depois que a semântica foi decidida tarde.
+
+Acomodação razoável é direito individual com limite de ônus demonstrável, não favor. O sistema
+adapta; o ator não paga a manutenção.
+
+## 6. Níveis de evidência
+
+O nível E mede o que a afirmação de ergonomia já provou. Ele é declarado, nunca presumido
+([22](22-universalidade-em-produto.md) §8):
+
+| Nível | Quem verificou | O que acrescenta | O que não prova |
+|---|---|---|---|
+| E0 | Ninguém | Sem superfície de produto | Nada sobre uso |
+| E1 | Automação | `SemanticNode`, projeções exaustivas, contraste, alvos, foco, ordem e `lang` | Que uma pessoa consegue operar |
+| E2 | Especialista em tecnologia assistiva | Tarefa fixa com NVDA/VoiceOver/TalkBack, divergência registrada e dono do achado | Diversidade de corpos e contextos |
+| E3 | Pessoas afetadas | Dataset pré-registrado, estrato nomeado, facilitador externo, sucesso/tempo/erros/assistência, baseline, mediana e variância | Generalização além da amostra |
+| E4 | Estudo longitudinal | Estratos múltiplos, reexecução em releases, delta publicado e achados reabertos | Que "todos" conseguem |
+
+Chamar E1 de universal é a falha que o nível existe para impedir.
+
+## 7. Forma declarada
+
+Toda superfície pública declara, no contrato ou no registro de evidência:
+
+```json
+{
+  "actor": "opaco:ator-01",
+  "task": "cancelar nota paga",
+  "surface": "produto-final/formulario-cancelamento",
+  "means": ["teclado", "leitor-de-tela", "voz"],
+  "cost": {"time_ms": 42000, "steps_added": 0, "errors": 0, "assistance_needed": 0},
+  "baseline": {"version": "v0.9.3", "time_ms": 61000, "success": false},
+  "level": "E3",
+  "ceiling": "não prova conforto nem equidade entre corpos",
+  "evidence": "exclusion-evidence/1:checkout/teclado-01",
+  "revalidate_at": "2027-06-30"
+}
+```
+
+Campos mínimos: ator, tarefa, superfície, meios, custo, baseline, nível E, teto e revalidação.
+Sem evidência, o estado é `not_verified`, com dono e próximo comando; nunca verde. Referências a
+pessoas são opacas, sem PII ([specs/exclusion-evidence.schema.json](../specs/exclusion-evidence.schema.json)).
+
+## 8. Relação com os gates
+
+Não existe gate `ergonomics.*`. Um gate que contasse campos ergonômicos mediria vocabulário, não
+custo. O que já existe:
+
+| Gate ou mecanismo | Ângulo ergonômico |
+|---|---|
+| `semantic.contract` | A operação tem contrato de meio? Nó com campos, alternativa de mídia, estado não só por cor |
+| `semantic.exhaustive` | As projeções derivam da mesma árvore, sem segunda verdade por meio |
+| `evidence.semantic` | O registro de exclusão existe, está pré-registrado e declara nível E |
+| `ctx.always_verifies` | O custo do agente termina com o comando de prova, não com uma varredura |
+| `errors.structured` | O erro diz onde, por quê e qual é o próximo passo |
+| `commands.live` | O `reproduce` existe e roda |
+| Waiver e `not_verified` | A exceção e a falta de prova ficam visíveis, com dono e validade |
+
+O gate prova a forma declarada. A experiência humana continua em amostragem e verificação humana
+([25](25-limites-e-verificacao-humana.md)).
+
+## 9. Anti-padrões
+
+| Anti-padrão | Por que falha | Correção |
+|---|---|---|
+| "É intuitivo" | Sem ator, tarefa ou número | Nomear ator, tarefa, meios e custo |
+| Média de tempo | Esconde cauda e quem precisa de assistência | Mediana, variância e estratos |
+| Teste só com especialista | Não representa a população afetada | E2 para forma; E3 para pessoas afetadas |
+| Só caminho feliz | Não mede erro nem recuperação | Incluir falha, abandono e retorno |
+| Um único meio | A operação não existe para os outros | Projetar a mesma `operations` por mais de um meio |
+| Adaptação imposta | Transfere o custo para quem já está excluído | Mudar o contrato e o gerador |
+| Gate verde como ergonomia | Prova forma, não experiência | Declarar teto; manter amostragem |
+| Velocidade sem recuperação | Rápido e sem saída não é melhor | Medir recuperação e abandono |
+| "Modo acessível" | Cria duas verdades | Uma semântica, várias projeções |
+
+## 10. Critério de saúde
+
+Uma superfície é ergonomicamente saudável quando:
+
+1. ator, tarefa, superfície e meios estão nomeados;
+2. o custo foi medido com baseline, mediana e variância;
+3. o nível E declarado corresponde ao que foi executado;
+4. não há adaptação imposta ao ator;
+5. o caminho de erro e recuperação é operável sem assistência não declarada;
+6. a falha não exclui: há alternativa de meio ou recuperação;
+7. teto e `not_verified` estão impressos, com dono e próximo comando;
+8. o achado está ligado ao diff que muda contrato ou gerador.
+
+Ela está bloqueada quando o ator não alcança a ação, alcança só com ajuda não declarada, ou paga
+custo acima do teto sem waiver e ADR de liberação.
+
+## 11. Limites
+
+Ergonomia medida não prova que a experiência é agradável, eficiente ou equitativa para todos. Uma
+amostra não generaliza; um especialista não substitui as pessoas afetadas; um número não substitui
+julgamento. O que se ganha é mais honesto: custo comparável, população nomeada, nível declarado e
+falha que volta ao contrato em vez de virar preferência.
+
+O horizonte continua sendo universal, e universal é horizonte, nunca selo.
+
+---
+
+[02 — Princípios de forma](02-principios.md) · [06 — Universalidade](06-universalidade.md) ·
+[21 — Medição do agente](21-medicao-do-agente.md) · [22 — Universalidade em produto](22-universalidade-em-produto.md) ·
+[25 — Limites e verificação humana](25-limites-e-verificacao-humana.md)
 
 ---
 
@@ -6849,8 +7451,9 @@ bad() { printf 'FALHA: %s\n' "$*" >&2; issues=$((issues + 1)); }
 mapfile -t docs < <(find . -name '*.md' -type f | sort)
 say "documentos markdown: ${#docs[@]}"
 
-# Capítulos canônicos 00–26, com README aceito como índice.
+# Capítulos canônicos 00–28, com README aceito como índice.
 expected_chapters='00-contrato-exemplos.md 00-resumo-executivo.md 01-manifesto.md 02-principios.md 03-modelo-de-modulo.md 04-contrato-e-cli.md 05-ciclo-de-decisao.md 06-universalidade.md 07-confianca.md 08-comparacao.md 09-padroes-criacionais.md 10-padroes-estruturais.md 11-padroes-comportamentais.md 12-construcao-como-ast.md 13-despacho-por-dado.md 14-implementacao.md 15-medicao.md 16-adocao-e-limites.md 17-glossario.md 18-decisoes-registradas.md 19-catalogo-de-gates.md 20-cli-e-operacao.md 21-medicao-do-agente.md 22-universalidade-em-produto.md 23-seguranca-operacional.md 24-memoria-e-handoff.md 25-limites-e-verificacao-humana.md 26-catalogo-historico.md'
+expected_chapters="$expected_chapters 27-o-que-e-um-gate.md 28-ergonomia.md"
 for chapter in $expected_chapters; do
   [ -f "$chapter" ] || bad "capítulo ausente: $chapter"
 done
@@ -6860,7 +7463,7 @@ for f in "${docs[@]}"; do
     *) bad "arquivo markdown fora do conjunto: $f";;
   esac
 done
-say "capítulos esperados: 00–26 (28 arquivos) + README"
+say "capítulos esperados: 00–28 (30 arquivos) + README"
 
 # Conjunto fechado de erros da AST em 12; schema.invalid é usado em 03 e documentado no README.
 ast_errors_doc=$(cat 12-construcao-como-ast.md)

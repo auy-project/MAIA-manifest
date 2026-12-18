@@ -188,6 +188,8 @@ Caminho gerado: `<dialog>` nativo com `showModal()`; `:user-invalid` e `aria-inv
 
 Gates condicionais: `semantic.contract`, `semantic.exhaustive`, `evidence.semantic`. Gate verde não prova uso real: amostragem com NVDA, VoiceOver, TalkBack, Braille, teclado alternativo e ampliador continua obrigatória quando a fronteira muda.
 
+Definição transversal de ergonomia, com ator, meios e custo medido: [28](manifesto/28-ergonomia.md).
+
 ## 9. Confiança por construção
 
 - Contrato nomeia; adaptador valida; destino autoriza por requisição.
@@ -224,6 +226,8 @@ gen.only_path, determinism.injected, errors.structured, dispatch.fail_loud
 Condicionais: `secrets.absent` (CLI + golden); `semantic.contract`, `semantic.exhaustive`, `evidence.semantic` (superfície de produto).
 
 Gate novo entra com: sinal observável, erro acionável, população beneficiada, teste de remoção, medição de linha de base, contraexemplo versionado, teto de afirmação e dono/versão. Nenhum ID histórico entra em `verify` sem constar em `manifesto/19-catalogo-de-gates.md`. Gate não é afrouxado no diff que precisa dele.
+
+Definição, anatomia, anti-Goodhart e esboço de implementação em Rust: [27](manifesto/27-o-que-e-um-gate.md).
 
 A camada de adoção (`adoption: core|system|critical`) está no `MODULE.md`; `--strict` exige a camada declarada e imprime `not_run`. Superfície de produto não desce com a camada.
 

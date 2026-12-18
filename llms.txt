@@ -6,7 +6,7 @@
 
 ## Núcleo normativo
 
-- [README — mapa canônico e propriedades observáveis](manifesto/README.md): índice dos 29 documentos (00–26, com dois em 00, + README) e critério de estado final.
+- [README — mapa canônico e propriedades observáveis](manifesto/README.md): índice dos 31 documentos (00–28, com dois em 00, + README) e critério de estado final.
 - [00 — Resumo executivo](manifesto/00-resumo-executivo.md): definição operacional de ótimo, dois pilares, dois eixos transversais, oito propriedades, orçamentos e critério de pronto.
 - [01 — Manifesto](manifesto/01-manifesto.md): tokens por decisão correta, três custos, teste do agente sem memória e paralelismo por módulo.
 - [02 — Princípios de forma](manifesto/02-principios.md): doze princípios, classes A/B/C e conversão sinal → gate → erro → medição.
@@ -40,6 +40,8 @@
 - [24 — Memória e handoff](manifesto/24-memoria-e-handoff.md): memória condicional, proposta→aceite e retomada byte-estável.
 - [25 — Limites e verificação humana](manifesto/25-limites-e-verificacao-humana.md): o que o manifesto não prova, o nível E declarado e como o achado volta ao diff.
 - [26 — Catálogo histórico](manifesto/26-catalogo-historico.md): INV-01…INV-64 como rastreabilidade, sem efeito em `verify`.
+- [27 — O que é um gate](manifesto/27-o-que-e-um-gate.md): definição, anatomia, veredito tri-estado, anti-Goodhart, governança e esboço de implementação em Rust.
+- [28 — Ergonomia](manifesto/28-ergonomia.md): definição transversal por ator, tarefa, superfície e meios; custo medido, níveis E0–E4 e ônus da adaptação.
 - [specs/](specs/README.md): padrões normativos em JSON Schema (Contrato de Fronteira, relatório de `verify`, evidência de exclusão).
 - [guideline/](guideline/README.md): leitura consultiva da saúde da implementação e dos problemas caros; não cria gate.
 

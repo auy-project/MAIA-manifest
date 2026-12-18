@@ -5,7 +5,7 @@
 **Manifesto de Arquitetura Inclusiva para Agentes/IA**
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-009739?style=for-the-badge)](./LICENSE)
-[![Manifesto](https://img.shields.io/badge/manifesto-00--26-2b3a42?style=for-the-badge)](manifesto/README.md)
+[![Manifesto](https://img.shields.io/badge/manifesto-00--28-2b3a42?style=for-the-badge)](manifesto/README.md)
 [![Gates](https://img.shields.io/badge/gates-14%2B4-6E56CF?style=for-the-badge)](manifesto/19-catalogo-de-gates.md)
 [![Linguagens](https://img.shields.io/badge/langs-Rust%20%7C%20TS%20%7C%20Go%20%7C%20PHP%20%7C%20Java-DEA584?style=for-the-badge)](exemplos/README.md)
 [![LLM](https://img.shields.io/badge/LLM-llms.txt-4B5563?style=for-the-badge)](llms.txt)
@@ -109,7 +109,7 @@ produto e time; C3 (crítico) só com gatilho medido. A camada é declarada em `
 
 | Caminho | Papel |
 |---|---|
-| [`manifesto/`](manifesto/README.md) | Manifesto oficial: capítulos 00–26, contrato dos exemplos e validador. |
+| [`manifesto/`](manifesto/README.md) | Manifesto oficial: capítulos 00–28, contrato dos exemplos e validador. |
 | [`exemplos/`](exemplos/README.md) | Implementações comparativas e sistemas completos em cinco linguagens. |
 | [`MANIFEST.md`](MANIFEST.md) | Ideia central do manifesto em uma página. |
 | [`AGENTS.md`](AGENTS.md) | Instruções operacionais para agentes que implementam o manifesto. |

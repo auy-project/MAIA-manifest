@@ -28,7 +28,7 @@ a leitura dos doze pelo custo do ator. Para cada superfície, nomeie o ator (age
 operador, pessoa usuária), a tarefa e os meios, e meça passos, ambiguidade, recuperação e adaptação
 imposta. "Intuitivo" e "simples" não são evidência; número com instrumento é. O eixo é equiparável à
 segurança em status: segurança restringe o que não pode acontecer, ergonomia compara quanto custa
-acontecer o que deve.
+acontecer o que deve. A definição operacional está em [28](28-ergonomia.md).
 
 **Relacionamento com a taxonomia histórica.** Os doze nomes acima são a lista normativa. Quatro
 nomes usados antes — baixo raio de explosão/reversibilidade, documentação como contexto executável,

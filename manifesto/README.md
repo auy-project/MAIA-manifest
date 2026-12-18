@@ -23,7 +23,7 @@ não em instrumento.
 | Passada | Arquivos | Objetivo |
 |---|---|---|
 | Essencial | `00-resumo` · `01` · `02` | Entender o manifesto e os princípios de forma |
-| Operacional | `03–07` | Saber construir, provar e julgar um módulo |
+| Operacional | `03–07` · `27` · `28` | Saber construir, provar e julgar um módulo |
 | Detalhamento | `08–17` | Comparar, implementar e medir |
 | Aprofundamento | `18–26` | Decisões, gates, operação, evidência, limites e rastreabilidade em profundidade |
 
@@ -62,6 +62,8 @@ e Java; Rust é a referência primária, não a dona da verdade.
 | [24-memoria-e-handoff.md](24-memoria-e-handoff.md) | Memória condicional, proposta→aceite e retomada byte-estável |
 | [25-limites-e-verificacao-humana.md](25-limites-e-verificacao-humana.md) | O que o manifesto não prova e como a verificação humana volta ao diff |
 | [26-catalogo-historico.md](26-catalogo-historico.md) | Catálogo histórico INV-01…INV-64 e reclassificações A/B/C como rastreabilidade |
+| [27-o-que-e-um-gate.md](27-o-que-e-um-gate.md) | O que é um gate, anatomia, veredito, anti-Goodhart, governança e implementação Rust |
+| [28-ergonomia.md](28-ergonomia.md) | Definição transversal de ergonomia: ator, tarefa, meios, custo medido e níveis E0–E4 |
 
 ## Propriedades observáveis
 
@@ -85,7 +87,7 @@ assistiva. Ele remove a necessidade de adaptar o que deveria ter nascido utiliz�
 
 ## Estado final
 
-Capítulos 00–26 (dois arquivos em 00: contrato dos exemplos e resumo executivo) e este README; 6
+Capítulos 00–28 (dois arquivos em 00: contrato dos exemplos e resumo executivo) e este README; 6
 exemplos comparativos, 3 sistemas completos em 5 linguagens e 15 implementações executáveis. Cada
 implementação roda `./run.sh all`, `./run.sh verify` e `./run.sh measure` com 14 gates de linha de
 base, `secrets.absent` quando há CLI e golden, e os três condicionais de superfície de produto quando
