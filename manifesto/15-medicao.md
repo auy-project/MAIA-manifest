@@ -69,7 +69,7 @@ cd exemplos
 ./medir.sh
 ```
 
-O agregador limpa `medicoes.jsonl`, executa `./run.sh measure` em cada uma das cinco linguagens de
+O agregador limpa `medicoes.jsonl`, executa `./run.sh measure` em cada uma das seis linguagens de
 cada sistema, valida JSON, `status=pass`, `tests>0`, `gates>=14` e a ausência de literais nas
 contagens, acrescenta `source_lines` e `module_bytes` e imprime uma tabela. A tabela abaixo é a
 última execução registrada no momento da redação; ela não é estimativa nem substitui reproduzir

@@ -1,0 +1,75 @@
+{
+  "schema": "boundary-contract/1",
+  "unit": "operation",
+  "id": "invoice.cancel",
+  "claim": "Cancelamento só passa com nota existente, versão atual, ator autorizado e motivo válido",
+  "oracle": "derived",
+  "adoption": "system",
+  "form": {
+    "input": "CancelRequest { invoice_id: u64, expected_version: u64, reason_len: usize, actor: Actor }",
+    "output": "Verdict { Pass(CancelPlan) | Fail(GateFailure) }",
+    "deps": ["InvoiceStore", "Clock", "IdSource"]
+  },
+  "limits": {
+    "requires": ["reason_len <= MAX_REASON", "invoice.version < u64::MAX para Pass"],
+    "ensures": [
+      "Pass implica status != Cancelled",
+      "Pass implica expected_version == invoice.version",
+      "Pass implica authorized(actor.role)",
+      "Pass implica effect == Consequential"
+    ],
+    "rejects": [
+      {
+        "when": "nota ausente",
+        "error": "invoice.not_found",
+        "effect": "none",
+        "test": "cancel_missing_must_fail"
+      },
+      {
+        "when": "nota já cancelada",
+        "error": "invoice.already_cancelled",
+        "effect": "none",
+        "test": "cancel_twice_must_fail"
+      },
+      {
+        "when": "versão divergente",
+        "error": "invoice.version_mismatch",
+        "effect": "none",
+        "test": "cancel_stale_must_fail"
+      },
+      {
+        "when": "ator não autorizado",
+        "error": "auth.unauthorized",
+        "effect": "none",
+        "test": "cancel_unauthorized_must_fail"
+      },
+      {
+        "when": "motivo vazio",
+        "error": "invoice.reason_empty",
+        "effect": "none",
+        "test": "cancel_empty_reason_must_fail"
+      },
+      {
+        "when": "motivo longo",
+        "error": "invoice.reason_too_long",
+        "effect": "none",
+        "test": "cancel_long_reason_must_fail"
+      },
+      {
+        "when": "versão esgotada",
+        "error": "invoice.version_exhausted",
+        "effect": "none",
+        "test": "cancel_exhausted_must_fail"
+      }
+    ]
+  },
+  "evidence": {
+    "witness": "cli self-test: cancel_ok",
+    "counterexample": "cli self-test: cancel_twice_must_fail",
+    "counterexample_kind": "runtime"
+  },
+  "relations": [],
+  "ceiling": "não prova uso real por pessoas nem correção contábil do estorno",
+  "adr": "decisions/0001-gate-verificado.md",
+  "revalidate_at": "2027-06-30"
+}

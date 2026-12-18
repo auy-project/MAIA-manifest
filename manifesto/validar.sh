@@ -80,7 +80,7 @@ done
 
 for system in ../exemplos/sistemas/*; do
   [ -d "$system" ] || continue
-  for lang in rust typescript go php java; do
+  for lang in rust typescript go php java dart; do
     impl="$system/$lang"
     [ -f "$impl/MODULE.md" ] || bad "$impl: MODULE.md ausente"
     [ -f "$impl/run.sh" ] || bad "$impl: run.sh ausente"
@@ -91,7 +91,7 @@ done
 
 if [ -f ../exemplos/medicoes.jsonl ]; then
   n=$(wc -l < ../exemplos/medicoes.jsonl | tr -d ' ')
-  [ "$n" -eq 15 ] || bad "medicoes.jsonl: esperadas 15 linhas, encontradas $n"
+  [ "$n" -eq 18 ] || bad "medicoes.jsonl: esperadas 18 linhas, encontradas $n"
   jq -e 'select(.status != "pass")' ../exemplos/medicoes.jsonl >/dev/null 2>&1 && bad "medicoes.jsonl: algum status diferente de pass"
   while IFS= read -r system; do
     case "$system" in 01-faturamento|02-pagamentos|03-calculo-universal) ;; *) bad "medicoes.jsonl: system inválido $system";; esac
@@ -101,13 +101,13 @@ else
 fi
 # Código sem documentação descritiva: contrato vive em MODULE.md.
 if grep -r -n -E '(/\*\*|^\s*\*\s|///|/\*|//\s)' ../exemplos \
-  --include='*.rs' --include='*.ts' --include='*.go' --include='*.php' --include='*.java' \
+  --include='*.rs' --include='*.ts' --include='*.go' --include='*.php' --include='*.java' --include='*.dart' \
   --exclude-dir=target --exclude-dir=node_modules --exclude-dir=obj \
   --exclude-dir=build --exclude-dir=out --exclude-dir=golden 2>/dev/null | head -20; then
   : # linhas acima são evidência
 fi
-if grep -r -l -E '(/\*\*|^\s*\*\s|///|/\*|//\s)' exemplos \
-  --include='*.rs' --include='*.ts' --include='*.go' --include='*.php' --include='*.java' \
+if grep -r -l -E '(/\*\*|^\s*\*\s|///|/\*|//\s)' ../exemplos \
+  --include='*.rs' --include='*.ts' --include='*.go' --include='*.php' --include='*.java' --include='*.dart' \
   --exclude-dir=target --exclude-dir=node_modules --exclude-dir=obj \
   --exclude-dir=build --exclude-dir=out --exclude-dir=golden 2>/dev/null | grep -q .; then
   bad 'exemplos: documentação descritiva em código (JSDoc/doc-comment/comentário de propósito)'

@@ -48,7 +48,7 @@
 ## Contrato executável dos exemplos
 
 - [00 — Contrato dos exemplos oficiais](manifesto/00-contrato-exemplos.md): linguagens, forma dos sistemas, `run.sh`, gates, medição e regras de conteúdo.
-- [Exemplos oficiais](exemplos/README.md): 6 comparativos, 3 sistemas completos, 5 linguagens e 15 implementações executáveis.
+- [Exemplos oficiais](exemplos/README.md): 6 comparativos, 3 sistemas completos, 6 linguagens nos sistemas, 18 implementações executáveis e 1 exemplo isolado em Rust/Verus.
 - [Verificador](exemplos/verificar.sh): sinais reais dos 15 gates por implementação de exemplo (14 de base + `secrets.absent`).
 - [Agregador de medição](exemplos/medir.sh): executa `measure`, valida e grava `medicoes.jsonl`.
 - [Medições](exemplos/medicoes.jsonl): resultados brutos de execução real.

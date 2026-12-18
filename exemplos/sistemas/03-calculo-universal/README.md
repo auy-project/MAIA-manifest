@@ -1,7 +1,7 @@
 # 03 — cálculo universal
 
 Este sistema demonstra uma operação única, `commit`, e sua reemissão verificável, `hydrate`, nas
-cinco linguagens do contrato de exemplos. A entrada é uma expressão algébrica com valor
+seis linguagens deste sistema. A entrada é uma expressão algébrica com valor
 `C = 10000`, taxa `j = 14,75%` e prazo `t = 3`. A aritmética é exata por racional:
 
 $$M = 10000 \times \left(1 + \frac{1475}{10000}\right)^3 = \frac{96702579}{6400} = 15109{,}77796875$$
@@ -81,7 +81,7 @@ reflete inicialização de imagem, não lógica do sistema.
 
 Para verificar que os 14 gates de base permanecem verdes sem `secrets.absent`, remova o token
 `secrets.absent` da variável `GATES` no `run.sh` de uma implementação e rode `./run.sh verify`.
-O envelope continua com `status: pass` e 14 gates; restaure o token em seguida. O teste foi executado nas cinco implementações em 2026-12-11: todas permaneceram verdes com 14 gates e voltaram a 15 após a restauração. O teste é
+O envelope continua com `status: pass` e 14 gates; restaure o token em seguida. O teste foi executado nas cinco implementações em 2026-12-11: todas permaneceram verdes com 14 gates e voltaram a 15 após a restauração. A implementação Dart foi adicionada em 2026-12-18 e passou em `./run.sh all`; o teste de remoção acima continua registrado para as cinco originais. O teste é
 registrado aqui porque nenhuma implementação deve desligar o gate em operação normal.
 
 ## Links internos

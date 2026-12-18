@@ -33,7 +33,7 @@ check_measure() {
 for system in "$root"/sistemas/*; do
   [ -d "$system" ] || continue
   sid="$(basename "$system")"
-  for impl in "$system"/{rust,typescript,go,php,java}; do
+  for impl in "$system"/{rust,typescript,go,php,java,dart}; do
     [ -x "$impl/run.sh" ] || { printf 'missing run.sh: %s\n' "$impl" >&2; fail=1; continue; }
     measure_tmp="$(mktemp)"
     if ! (cd "$impl" && ./run.sh measure 2>/dev/null) > "$measure_tmp"; then
@@ -53,7 +53,7 @@ for system in "$root"/sistemas/*; do
       fail=1
       continue
     fi
-    lines="$(find "$impl" -type f \( -name '*.rs' -o -name '*.ts' -o -name '*.go' -o -name '*.php' -o -name '*.java' \) \
+    lines="$(find "$impl" -type f \( -name '*.rs' -o -name '*.ts' -o -name '*.go' -o -name '*.php' -o -name '*.java' -o -name '*.dart' \) \
       -not -path '*/target/*' -not -path '*/node_modules/*' \
       -not -path '*/obj/*' -not -path '*/build/*' -not -path '*/out/*' -not -path '*/bin/*' -not -path '*/golden/*' \
       -exec cat {} + 2>/dev/null | grep -c '[^[:space:]]' || true)"

@@ -28,8 +28,8 @@ não em instrumento.
 | Aprofundamento | `18–26` | Decisões, gates, operação, evidência, limites e rastreabilidade em profundidade |
 
 [Exemplos](../exemplos/README.md) não são apêndice: são a forma de provar que a ideia sobrevive à
-mudança de linguagem, de domínio e de meio de uso. Todo exemplo aparece em Rust, TypeScript, Go, PHP
-e Java; Rust é a referência primária, não a dona da verdade.
+mudança de linguagem, de domínio e de meio de uso. Todo comparativo aparece em Rust, TypeScript, Go,
+PHP e Java; os sistemas completos têm também Dart. Rust é a referência primária, não a dona da verdade.
 
 ## Mapa canônico
 
@@ -88,7 +88,7 @@ assistiva. Ele remove a necessidade de adaptar o que deveria ter nascido utiliz�
 ## Estado final
 
 Capítulos 00–28 (dois arquivos em 00: contrato dos exemplos e resumo executivo) e este README; 6
-exemplos comparativos, 3 sistemas completos em 5 linguagens e 15 implementações executáveis. Cada
+exemplos comparativos, 3 sistemas completos em 6 linguagens e 18 implementações executáveis. Cada
 implementação roda `./run.sh all`, `./run.sh verify` e `./run.sh measure` com 14 gates de linha de
 base, `secrets.absent` quando há CLI e golden, e os três condicionais de superfície de produto quando
 aplicáveis ([19](19-catalogo-de-gates.md)).

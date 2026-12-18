@@ -1,0 +1,1 @@
+{"verdict":"pass","invoice_id":7,"new_version":4,"effect":"consequential","semantic":{"id":"invoice.7.status","name":"Situação da nota","nature":"status","value":"Cancelamento autorizado","lang":"pt-BR","status":"saved","alternative":[{"media":"text","kind":"description","text":"A nota será cancelada e o estorno registrado","lang":"pt-BR"}]}}

@@ -15,7 +15,7 @@ declare -A RESULT=()
 failures=()
 why=''
 
-mapfile -t SRC < <(find . -type f \( -name '*.rs' -o -name '*.ts' -o -name '*.go' -o -name '*.php' -o -name '*.java' \) \
+mapfile -t SRC < <(find . -type f \( -name '*.rs' -o -name '*.ts' -o -name '*.go' -o -name '*.php' -o -name '*.java' -o -name '*.dart' \) \
   ! -path './target/*' ! -path './node_modules/*' ! -path './build/*' ! -path './out/*' \
   ! -path './obj/*' ! -path './bin/*' ! -path './golden/*' | sort)
 mapfile -t TESTS < <(for f in "${SRC[@]}"; do case "$f" in *test*|*Test*) printf '%s\n' "$f";; esac; done)

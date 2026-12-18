@@ -1,0 +1,23 @@
+{
+  "actor": "desenvolvedor que mantém o gate",
+  "task": "decidir cancelamento e ler a recusa",
+  "surface": "cli + json + self-test",
+  "means": ["cli", "json", "editor", "test-runner"],
+  "cost": {
+    "status": "not_verified",
+    "time_ms": null,
+    "steps_added": null,
+    "errors": null,
+    "assistance_needed": null
+  },
+  "baseline": {
+    "version": "sem gate verificado",
+    "success": false
+  },
+  "level": "E1",
+  "ceiling": "não prova uso por pessoas com tecnologia assistiva",
+  "evidence": "not_verified",
+  "owner": "auy-maia",
+  "next": "sessão E2 de tarefa fixa com leitor de tela sobre a saída JSON",
+  "revalidate_at": "2027-06-30"
+}

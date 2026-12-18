@@ -80,7 +80,7 @@ caminho absoluto, timestamp gerado nem UUID.
 
 ## Verificação executada
 
-`./run.sh all` e `./run.sh measure` passaram nas cinco implementações; o agregador
+`./run.sh all` e `./run.sh measure` passaram nas seis implementações; o agregador
 `exemplos/medir.sh` produziu a tabela acima. O arquivo `exemplos/medicoes.jsonl` registra as
 medições brutas.
 

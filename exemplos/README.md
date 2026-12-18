@@ -2,8 +2,8 @@
 
 Exemplo aqui não é ilustração nem apêndice. É a prova de que uma decisão do manifesto sobrevive à
 troca de linguagem, de domínio e de meio de uso. Nenhuma ideia é apresentada em uma única linguagem:
-todo exemplo aparece em **Rust, TypeScript, Go, PHP e Java**, sempre na mesma ordem, com o mesmo
-comportamento observável e o mesmo contrato.
+todo comparativo aparece em **Rust, TypeScript, Go, PHP e Java**; os sistemas completos têm também
+**Dart**, sempre com o mesmo comportamento observável e o mesmo contrato.
 
 A norma completa está em [`00-contrato-exemplos.md`](../manifesto/00-contrato-exemplos.md). A medição é
 executada por [`medir.sh`](medir.sh) e registrada em [`medicoes.jsonl`](medicoes.jsonl), gerado por
@@ -28,7 +28,7 @@ execução real — nunca estimado.
 | [02-pagamentos](sistemas/02-pagamentos/README.md) | Recebimento originado por evento de outro módulo | Fronteira intermodular, idempotência, ausência de PII |
 | [03-calculo-universal](sistemas/03-calculo-universal/README.md) | Juros compostos com AST selada | Aritmética exata, quatro projeções, política selada e replay |
 
-Cada sistema contém cinco implementações executáveis, cada uma com `MODULE.md`, contrato público,
+Cada sistema contém seis implementações executáveis, cada uma com `MODULE.md`, contrato público,
 casos de uso nomeados por verbo, testes colocalizados, adaptador de mundo, composition root,
 golden normalizado e `run.sh`. Cada `golden/<verb>.json` tem um sidecar
 `golden/<verb>.meta.json`, derivado do mesmo `repo gen`; ferramentas de repo descobrem a origem do
@@ -52,9 +52,14 @@ cd exemplos
 ```
 
 O agregador acrescenta `source_lines` e `module_bytes` ao JSON de cada `run.sh measure` e grava
-`medicoes.jsonl`. Linguagens nativas (Rust, TypeScript) e linguagens executadas em contêiner com
+`medicoes.jsonl`. Linguagens nativas (Rust, TypeScript, Dart) e linguagens executadas em contêiner com
 imagem fixada (Go, PHP, Java) são distinguidas pelo campo `runner`. Nenhuma comparação ignora essa
 diferença.
+
+## Exemplo isolado
+
+[`isolados/01-gate-ergonomia`](isolados/01-gate-ergonomia/README.md) é Rust-only e verificado em
+Verus: prova um gate com superfície ergonômica, fora da matriz 5 × 3.
 
 ## Regra de leitura
 

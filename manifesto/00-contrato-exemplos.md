@@ -6,7 +6,8 @@ o que está em `manifesto/` é a forma final.
 
 ## 1. Linguagens e papéis
 
-Toda ideia apresentada como exemplo aparece nas cinco linguagens abaixo, sempre na mesma ordem:
+Toda ideia de comparativo aparece nas cinco primeiras linguagens abaixo, sempre na mesma ordem; os
+sistemas completos acrescentam Dart como sexta.
 
 | Ordem | Linguagem | Papel no manifesto | Execução |
 |---|---|---|---|
@@ -15,9 +16,10 @@ Toda ideia apresentada como exemplo aparece nas cinco linguagens abaixo, sempre 
 | 3 | **Go** | referência de simplicidade procedural com fronteiras explícitas | imagem fixa `docker.io/library/golang:1.25` |
 | 4 | **PHP** | referência de legado domesticado sem framework | imagem fixa `docker.io/concordia/php-fpm:local` |
 | 5 | **Java** | referência de verbosidade explícita e contratos formais | imagem fixa `docker.io/library/eclipse-temurin:25-jdk` |
+| 6 | **Dart** | referência de tipagem nominal e VM própria; sexta implementação dos sistemas completos | `dart run` |
 
-Nenhuma linguagem é "a implementação oficial" das outras. A referência oficial é o contrato; as
-cinco são projeções dele. Rust é a primeira porque torna as fronteiras visíveis no tipo.
+Nenhuma linguagem é "a implementação oficial" das outras. A referência oficial é o contrato;
+todas são projeções dele. Rust é a primeira porque torna as fronteiras visíveis no tipo.
 
 ## 2. Forma dos exemplos comparativos
 
@@ -25,7 +27,7 @@ Cada arquivo em `exemplos/comparativos/` contém:
 
 1. **Cenário único** — um caso curto, com entrada e saída determinísticas.
 2. **Contrato** — uma tabela com operação, entrada, saída, erro e fronteira de confiança.
-3. **Cinco blocos de código**, um por linguagem, com o mesmo comportamento observável.
+3. **Cinco blocos de código**, um por linguagem, com o mesmo comportamento observável (Dart entra só nos sistemas completos).
 4. **Tabela comparativa** — linhas por linguagem; colunas: bytes de contrato, linhas de código,
    mecanismo de fronteira, mecanismo de erro, mecanismo de teste, o que a linguagem torna grátis e
    o que exige disciplina.
@@ -43,6 +45,7 @@ typescript/            # Node 24+, type stripping, sem dependências externas
 go/                    # go.mod sem dependências externas
 php/                   # PHP puro, autoload próprio
 java/                  # javac direto, sem build system
+dart/                  # Dart 3.14+, sem dependências externas
 ```
 
 Cada implementação contém, na raiz da linguagem:

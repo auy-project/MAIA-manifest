@@ -41,7 +41,7 @@ pagamentos não muda. Essa é a fronteira: o fato publicado, não o módulo que 
 Cada implementação expõe `./run.sh all|test|verify|demo|golden|measure`. `stdout` é dado; `stderr`
 é log. `verify` imprime o envelope com os 14 gates de linha de base e `secrets.absent`. Os golden
 versionados estão em `golden/record_received.json`, `golden/replay.json` e `golden/unmatched.json`,
-com a mesma forma nas cinco linguagens.
+com a mesma forma nas seis linguagens.
 
 ## Comparação medida
 
