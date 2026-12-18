@@ -1,0 +1,20 @@
+{
+  "schema": "exclusion-evidence/1",
+  "task_id": "checkout/teclado-01",
+  "layer": "produto-final",
+  "population": "motor",
+  "assistive_tech": "NVDA 2025.1 + Chrome 150",
+  "level": "E3",
+  "success": true,
+  "time_ms": 42000,
+  "errors": 0,
+  "assistance_needed": 0,
+  "steps_added": 0,
+  "barrier_codes": ["focus_lost"],
+  "baseline": {"version": "v0.9.3", "success": false},
+  "facilitator": "fac-01",
+  "git_sha": "88a817a",
+  "consent_ref": "consent-2026-0042",
+  "status": "pass",
+  "notes": null
+}

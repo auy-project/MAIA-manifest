@@ -1,65 +1,65 @@
-# AIOA — corpus canônico completo
+# MAIA — corpus canônico completo
 
-> Fonte única: `tese/`. Gerado por concatenação determinística de documentos, contratos textuais e scripts normativos da tese. Não editar à mão.
+> Fontes: `manifesto/`, `specs/`, `guideline/`, `exemplos/` e os artefatos de agente na raiz. Gerado por concatenação determinística de documentos, contratos textuais e scripts normativos. Não editar à mão.
 
 > Índice compacto: [llms.txt](llms.txt). Instruções operacionais: [AGENTS.md](AGENTS.md). Sequência de implementação: [SKILL.md](SKILL.md).
 
 ## Sumário
 
-- [tese/README.md](tese/README.md)
-- [tese/00-resumo-executivo.md](tese/00-resumo-executivo.md)
-- [tese/01-tese.md](tese/01-tese.md)
-- [tese/02-principios.md](tese/02-principios.md)
-- [tese/03-modelo-de-modulo.md](tese/03-modelo-de-modulo.md)
-- [tese/04-contrato-e-cli.md](tese/04-contrato-e-cli.md)
-- [tese/05-ciclo-de-decisao.md](tese/05-ciclo-de-decisao.md)
-- [tese/06-universalidade.md](tese/06-universalidade.md)
-- [tese/07-confianca.md](tese/07-confianca.md)
-- [tese/08-comparacao.md](tese/08-comparacao.md)
-- [tese/09-padroes-criacionais.md](tese/09-padroes-criacionais.md)
-- [tese/10-padroes-estruturais.md](tese/10-padroes-estruturais.md)
-- [tese/11-padroes-comportamentais.md](tese/11-padroes-comportamentais.md)
-- [tese/12-construcao-como-ast.md](tese/12-construcao-como-ast.md)
-- [tese/13-despacho-por-dado.md](tese/13-despacho-por-dado.md)
-- [tese/14-implementacao.md](tese/14-implementacao.md)
-- [tese/15-medicao.md](tese/15-medicao.md)
-- [tese/16-adocao-e-limites.md](tese/16-adocao-e-limites.md)
-- [tese/17-glossario.md](tese/17-glossario.md)
-- [tese/18-decisoes-registradas.md](tese/18-decisoes-registradas.md)
-- [tese/19-catalogo-de-gates.md](tese/19-catalogo-de-gates.md)
-- [tese/20-cli-e-operacao.md](tese/20-cli-e-operacao.md)
-- [tese/21-medicao-do-agente.md](tese/21-medicao-do-agente.md)
-- [tese/22-universalidade-em-produto.md](tese/22-universalidade-em-produto.md)
-- [tese/23-seguranca-operacional.md](tese/23-seguranca-operacional.md)
-- [tese/24-memoria-e-handoff.md](tese/24-memoria-e-handoff.md)
-- [tese/25-limites-e-verificacao-humana.md](tese/25-limites-e-verificacao-humana.md)
-- [tese/26-catalogo-historico.md](tese/26-catalogo-historico.md)
-- [tese/00-contrato-exemplos.md](tese/00-contrato-exemplos.md)
-- [tese/exemplos/README.md](tese/exemplos/README.md)
-- [tese/exemplos/comparativos/README.md](tese/exemplos/comparativos/README.md)
-- [tese/exemplos/comparativos/01-contrato-minimo.md](tese/exemplos/comparativos/01-contrato-minimo.md)
-- [tese/exemplos/comparativos/02-builder-raiz.md](tese/exemplos/comparativos/02-builder-raiz.md)
-- [tese/exemplos/comparativos/03-composite-de-dados.md](tese/exemplos/comparativos/03-composite-de-dados.md)
-- [tese/exemplos/comparativos/04-despacho-por-dado.md](tese/exemplos/comparativos/04-despacho-por-dado.md)
-- [tese/exemplos/comparativos/05-evento-e-projecao.md](tese/exemplos/comparativos/05-evento-e-projecao.md)
-- [tese/exemplos/comparativos/06-segredos-e-golden.md](tese/exemplos/comparativos/06-segredos-e-golden.md)
-- [tese/exemplos/sistemas/01-faturamento/README.md](tese/exemplos/sistemas/01-faturamento/README.md)
-- [tese/exemplos/sistemas/02-pagamentos/README.md](tese/exemplos/sistemas/02-pagamentos/README.md)
-- [tese/exemplos/sistemas/03-calculo-universal/README.md](tese/exemplos/sistemas/03-calculo-universal/README.md)
-- [tese/validar.sh](tese/validar.sh)
-- [tese/exemplos/verificar.sh](tese/exemplos/verificar.sh)
-- [tese/exemplos/medir.sh](tese/exemplos/medir.sh)
-- [tese/exemplos/medicoes.jsonl](tese/exemplos/medicoes.jsonl)
+- [manifesto/README.md](manifesto/README.md)
+- [manifesto/00-resumo-executivo.md](manifesto/00-resumo-executivo.md)
+- [manifesto/01-manifesto.md](manifesto/01-manifesto.md)
+- [manifesto/02-principios.md](manifesto/02-principios.md)
+- [manifesto/03-modelo-de-modulo.md](manifesto/03-modelo-de-modulo.md)
+- [manifesto/04-contrato-e-cli.md](manifesto/04-contrato-e-cli.md)
+- [manifesto/05-ciclo-de-decisao.md](manifesto/05-ciclo-de-decisao.md)
+- [manifesto/06-universalidade.md](manifesto/06-universalidade.md)
+- [manifesto/07-confianca.md](manifesto/07-confianca.md)
+- [manifesto/08-comparacao.md](manifesto/08-comparacao.md)
+- [manifesto/09-padroes-criacionais.md](manifesto/09-padroes-criacionais.md)
+- [manifesto/10-padroes-estruturais.md](manifesto/10-padroes-estruturais.md)
+- [manifesto/11-padroes-comportamentais.md](manifesto/11-padroes-comportamentais.md)
+- [manifesto/12-construcao-como-ast.md](manifesto/12-construcao-como-ast.md)
+- [manifesto/13-despacho-por-dado.md](manifesto/13-despacho-por-dado.md)
+- [manifesto/14-implementacao.md](manifesto/14-implementacao.md)
+- [manifesto/15-medicao.md](manifesto/15-medicao.md)
+- [manifesto/16-adocao-e-limites.md](manifesto/16-adocao-e-limites.md)
+- [manifesto/17-glossario.md](manifesto/17-glossario.md)
+- [manifesto/18-decisoes-registradas.md](manifesto/18-decisoes-registradas.md)
+- [manifesto/19-catalogo-de-gates.md](manifesto/19-catalogo-de-gates.md)
+- [manifesto/20-cli-e-operacao.md](manifesto/20-cli-e-operacao.md)
+- [manifesto/21-medicao-do-agente.md](manifesto/21-medicao-do-agente.md)
+- [manifesto/22-universalidade-em-produto.md](manifesto/22-universalidade-em-produto.md)
+- [manifesto/23-seguranca-operacional.md](manifesto/23-seguranca-operacional.md)
+- [manifesto/24-memoria-e-handoff.md](manifesto/24-memoria-e-handoff.md)
+- [manifesto/25-limites-e-verificacao-humana.md](manifesto/25-limites-e-verificacao-humana.md)
+- [manifesto/26-catalogo-historico.md](manifesto/26-catalogo-historico.md)
+- [manifesto/00-contrato-exemplos.md](manifesto/00-contrato-exemplos.md)
+- [exemplos/README.md](exemplos/README.md)
+- [exemplos/comparativos/README.md](exemplos/comparativos/README.md)
+- [exemplos/comparativos/01-contrato-minimo.md](exemplos/comparativos/01-contrato-minimo.md)
+- [exemplos/comparativos/02-builder-raiz.md](exemplos/comparativos/02-builder-raiz.md)
+- [exemplos/comparativos/03-composite-de-dados.md](exemplos/comparativos/03-composite-de-dados.md)
+- [exemplos/comparativos/04-despacho-por-dado.md](exemplos/comparativos/04-despacho-por-dado.md)
+- [exemplos/comparativos/05-evento-e-projecao.md](exemplos/comparativos/05-evento-e-projecao.md)
+- [exemplos/comparativos/06-segredos-e-golden.md](exemplos/comparativos/06-segredos-e-golden.md)
+- [exemplos/sistemas/01-faturamento/README.md](exemplos/sistemas/01-faturamento/README.md)
+- [exemplos/sistemas/02-pagamentos/README.md](exemplos/sistemas/02-pagamentos/README.md)
+- [exemplos/sistemas/03-calculo-universal/README.md](exemplos/sistemas/03-calculo-universal/README.md)
+- [manifesto/validar.sh](manifesto/validar.sh)
+- [exemplos/verificar.sh](exemplos/verificar.sh)
+- [exemplos/medir.sh](exemplos/medir.sh)
+- [exemplos/medicoes.jsonl](exemplos/medicoes.jsonl)
 
 
 
 ---
 
-<!-- source: tese/README.md -->
+<!-- source: manifesto/README.md -->
 
-# Tese: Arquitetura Local-First para Agentes e Produtos Universais
+# MAIA: Manifesto de Arquitetura Inclusiva para Agentes/IA
 
-Esta é a tese oficial: uma forma de construir software cuja unidade é o módulo, cuja verificação é
+Este é o manifesto oficial: uma forma de construir software cuja unidade é o módulo, cuja verificação é
 executável e cujo produto nasce utilizável por quem difere de quem o escreveu.
 
 > A arquitetura ótima torna o próximo passo correto o mais barato de descobrir, executar e provar —
@@ -69,22 +69,24 @@ executável e cujo produto nasce utilizável por quem difere de quem o escreveu.
 > Texto é dado, efeito é declarado e proveniência é verificável: confiança também é construção, não
 > vigilância. Universal é horizonte, nunca selo; tecnologia assistiva continua necessária.
 
-A tese assenta em dois pilares co-iguais. O primeiro otimiza o **resultado gerado pelo agente** por
+O manifesto assenta em dois pilares co-iguais. O primeiro otimiza o **resultado gerado pelo agente** por
 meio de descoberta, decisão e verificação; a métrica é custo de contexto por decisão correta, não
 tamanho bruto de prompt. O segundo exige **produto universal por construção**: em cada camada, a
 decisão muda o contrato para quem lê, integra, opera ou usa com tecnologia assistiva. Segurança é a
 condição de ambos — linguagem é dado, efeito é declarado e limitado, proveniência é verificável.
+Ergonomia é a medida de ambos: custo do ator nomeado até a ação correta. Co-iguais em peso normativo,
+não em instrumento.
 
 ## Como ler
 
 | Passada | Arquivos | Objetivo |
 |---|---|---|
-| Essencial | [00](00-resumo-executivo.md) · [01](01-tese.md) · [02](02-principios.md) | Entender a tese e os princípios de forma |
-| Operacional | [03](03-modelo-de-modulo.md) · [04](04-contrato-e-cli.md) · [05](05-ciclo-de-decisao.md) · [06](06-universalidade.md) · [07](07-confianca.md) | Saber construir, provar e julgar um módulo |
-| Detalhamento | [08](08-comparacao.md) · [09](09-padroes-criacionais.md) · [10](10-padroes-estruturais.md) · [11](11-padroes-comportamentais.md) · [12](12-construcao-como-ast.md) · [13](13-despacho-por-dado.md) · [14](14-implementacao.md) · [15](15-medicao.md) · [16](16-adocao-e-limites.md) · [17](17-glossario.md) | Comparar, implementar e medir |
-| Aprofundamento | [18](18-decisoes-registradas.md) · [19](19-catalogo-de-gates.md) · [20](20-cli-e-operacao.md) · [21](21-medicao-do-agente.md) · [22](22-universalidade-em-produto.md) · [23](23-seguranca-operacional.md) · [24](24-memoria-e-handoff.md) · [25](25-limites-e-verificacao-humana.md) · [26](26-catalogo-historico.md) | Decisões, gates, operação, evidência, limites e rastreabilidade em profundidade |
+| Essencial | `00-resumo` · `01` · `02` | Entender o manifesto e os princípios de forma |
+| Operacional | `03–07` | Saber construir, provar e julgar um módulo |
+| Detalhamento | `08–17` | Comparar, implementar e medir |
+| Aprofundamento | `18–26` | Decisões, gates, operação, evidência, limites e rastreabilidade em profundidade |
 
-[Exemplos](exemplos/README.md) não são apêndice: são a forma de provar que a ideia sobrevive à
+[Exemplos](../exemplos/README.md) não são apêndice: são a forma de provar que a ideia sobrevive à
 mudança de linguagem, de domínio e de meio de uso. Todo exemplo aparece em Rust, TypeScript, Go, PHP
 e Java; Rust é a referência primária, não a dona da verdade.
 
@@ -92,8 +94,8 @@ e Java; Rust é a referência primária, não a dona da verdade.
 
 | Arquivo | Papel |
 |---|---|
-| [00-resumo-executivo.md](00-resumo-executivo.md) | A tese em uma página e o critério de pronto |
-| [01-tese.md](01-tese.md) | Os dois pilares, os três custos e o teste do agente sem memória |
+| [00-resumo-executivo.md](00-resumo-executivo.md) | O manifesto em uma página e o critério de pronto |
+| [01-manifesto.md](01-manifesto.md) | Os dois pilares, os três custos e o teste do agente sem memória |
 | [02-principios.md](02-principios.md) | Doze princípios de forma, com a falha que cada um evita |
 | [03-modelo-de-modulo.md](03-modelo-de-modulo.md) | Módulo, papéis obrigatórios, fronteiras e propriedade |
 | [04-contrato-e-cli.md](04-contrato-e-cli.md) | `MODULE.md`, manifesto, CLI, golden e gates |
@@ -117,7 +119,7 @@ e Java; Rust é a referência primária, não a dona da verdade.
 | [22-universalidade-em-produto.md](22-universalidade-em-produto.md) | Semântica, meios, adaptação reversível e amostragem com pessoas |
 | [23-seguranca-operacional.md](23-seguranca-operacional.md) | Ameaça, efeito, autenticação, detecção e plano adversarial |
 | [24-memoria-e-handoff.md](24-memoria-e-handoff.md) | Memória condicional, proposta→aceite e retomada byte-estável |
-| [25-limites-e-verificacao-humana.md](25-limites-e-verificacao-humana.md) | O que a tese não prova e como a verificação humana volta ao diff |
+| [25-limites-e-verificacao-humana.md](25-limites-e-verificacao-humana.md) | O que o manifesto não prova e como a verificação humana volta ao diff |
 | [26-catalogo-historico.md](26-catalogo-historico.md) | Catálogo histórico INV-01…INV-64 e reclassificações A/B/C como rastreabilidade |
 
 ## Propriedades observáveis
@@ -133,25 +135,29 @@ Se alguma falta, o resto é prosa:
    é log.
 6. **Produto universal por construção** — a resposta sobre exclusão está no contrato e no gerador.
 7. **Confiança por construção** — linguagem é dado, efeito é limitado, proveniência é verificável.
+8. **Ergonomia declarada** — toda superfície pública nomeia ator, tarefa e meios, e publica o
+   custo medido até a ação correta.
 
-Nenhuma propriedade é selo. A tese não elimina complexidade de domínio, não substitui revisão de
+Nenhuma propriedade é selo. O manifesto não elimina complexidade de domínio, não substitui revisão de
 efeito consequente, não garante segurança sem permissões mínimas e não dispensa tecnologia
-assistiva. Ela remove a necessidade de adaptar o que deveria ter nascido utilizável.
+assistiva. Ele remove a necessidade de adaptar o que deveria ter nascido utilizável.
 
 ## Estado final
 
-55 documentos Markdown (54 capítulos numerados e README), 6 exemplos comparativos, 3 sistemas completos em 5 linguagens e 15
-implementações executáveis. Cada implementação roda `./run.sh all`, `./run.sh verify` e
-`./run.sh measure` com 14 gates de linha de base mais `secrets.absent` quando há CLI e golden.
+Capítulos 00–26 (dois arquivos em 00: contrato dos exemplos e resumo executivo) e este README; 6
+exemplos comparativos, 3 sistemas completos em 5 linguagens e 15 implementações executáveis. Cada
+implementação roda `./run.sh all`, `./run.sh verify` e `./run.sh measure` com 14 gates de linha de
+base, `secrets.absent` quando há CLI e golden, e os três condicionais de superfície de produto quando
+aplicáveis ([19](19-catalogo-de-gates.md)).
 
 Verificação reproduzível:
 
 ```bash
-bash tese/validar.sh
-cd tese/exemplos && ./medir.sh
+bash manifesto/validar.sh
+cd exemplos && ./medir.sh
 ```
 
-Os resultados brutos estão em [`exemplos/medicoes.jsonl`](exemplos/medicoes.jsonl) e a leitura
+Os resultados brutos estão em [`exemplos/medicoes.jsonl`](../exemplos/medicoes.jsonl) e a leitura
 comparativa em [`15-medicao.md`](15-medicao.md). Nenhum número foi estimado; diferenças de tempo
 entre Rust/TypeScript nativos e Go/PHP/Java em contêiner são declaradas pelo campo `runner`.
 
@@ -162,10 +168,9 @@ Cada golden tem um sidecar `golden/<nome>.meta.json` gerado pelo mesmo `repo gen
 O catálogo histórico em [26](26-catalogo-historico.md) é rastreabilidade: nenhum ID lá entra em
 `verify` sem constar antes na matriz de [19](19-catalogo-de-gates.md).
 
-
 ---
 
-<!-- source: tese/00-resumo-executivo.md -->
+<!-- source: manifesto/00-resumo-executivo.md -->
 
 # 00 — Resumo executivo
 
@@ -187,7 +192,7 @@ O catálogo histórico em [26](26-catalogo-historico.md) é rastreabilidade: nen
 | População | Quem lê, integra, opera ou usa, nomeado por camada | Resposta escrita no diff e projetada em `SemanticNode` e `operations` |
 | Superfície de efeito | Operações executáveis, destinos nomeados e capacidades por requisição | Registro de funções e `invariants[]` no manifesto |
 
-Contraexemplo. Um pacote de 300 tokens que omite o contrato da operação parece mais barato na primeira leitura; o agente escolhe um nome plausível, relê três arquivos e edita duas vezes. O pacote de 2.000 tokens com contrato, teste e comando de prova produz a edição correta na primeira volta. Medir só o tamanho do primeiro pacote inverte a conclusão. Por isso a métrica-modelo é `tokens_to_first_correct_edit` combinada com `discovery_time` e `verification_latency` ([21 — Medição do agente](21-medicao-do-agente.md)); nenhuma das três é meta isolada e nenhuma é autorrelato.
+Contraexemplo. Um pacote de 300 tokens que omite o contrato da operação parece mais barato na primeira leitura; o agente escolhe um nome plausível, relê três arquivos e edita duas vezes. O pacote de 2.000 tokens com contrato, teste e comando de prova produz a edição correta na primeira volta. Medir só o tamanho do primeiro pacote inverte a conclusão. Por isso a métrica-modelo é o custo de contexto por decisão correta, observado por `tokens_to_first_correct_edit`, `discovery_time` e `verification_latency` ([21 — Medição do agente](21-medicao-do-agente.md)); nenhuma das três é meta isolada e nenhuma é autorrelato.
 
 Decisão registrada. Adota-se mínimo local dentro da fronteira declarada, não mínimo global: reduzir custo removendo a pergunta de exclusão ou a fronteira de autoridade é deslocar a conta, não pagá-la. A alternativa descartada é a otimização irrestrita de bytes, que falha no contraexemplo acima e em qualquer produto cuja saída dependa de meio único.
 
@@ -202,9 +207,14 @@ Independência de linguagem e framework é condição de portabilidade da verdad
 
 **Pilar 1 — caminho mais barato.** O mecanismo não é "documentar mais": é tornar a próxima ação correta descoberta por token canônico, decidida por contrato público e provada por teste colocalizado. O sinal que discrimina é a volta evitada. Contraexemplo de falha: dois nomes para o mesmo conceito em contrato e rótulo; o agente encontra o primeiro e integra contra o segundo, e `token.unique` falha com par `(id, token)` e dono. Consequência: o erro vira o próximo comando em vez de virar nova busca. Prova: `repo verify module=X --strict` com relatório acumulado.
 
-**Pilar 2 — resultado utilizável.** A pergunta "quem é excluído por esta decisão, nesta camada, para esta população?" é feita antes da primeira edição e respondida no contrato e no gerador. Não é checklist, não é campo `a11y.capabilities`, não é projeção paralela. Contraexemplo de falha: botão com `aria-label` correto, porém fora da ordem de foco e com alvo de 20 px; quem navega por teclado não alcança a operação e quem usa ponteiro não a aciona com segurança. A resposta altera `SemanticNode`, `operations` e a ordem do documento, não um relatório final. Prova: `semantic.contract`, `semantic.exhaustive` e amostragem com tecnologia assistiva, conforme [06](06-universalidade.md).
+**Pilar 2 — resultado utilizável.** A pergunta "quem é excluído por esta decisão, nesta camada, para esta população?" é feita antes da primeira edição e respondida no contrato e no gerador. Não é checklist, não é campo `a11y.capabilities`, não é projeção paralela. Contraexemplo de falha: botão com `aria-label` correto, porém fora da ordem de foco e com alvo de 20 px; quem navega por teclado não alcança a operação e quem usa ponteiro não a aciona com segurança. A resposta altera `SemanticNode`, `operations` e a ordem do documento, não um relatório final; o custo de interação do ator nomeado é medido, não presumido. Prova: `semantic.contract`, `semantic.exhaustive` e amostragem com tecnologia assistiva, conforme [06](06-universalidade.md).
 
 Os dois pilares são co-iguais e são feitos na mesma decisão. Resultado correto que exclui quem o consome não está pronto; ganho de custo que retira informação necessária a teclado, leitor de tela ou escala de texto não é ganho.
+
+Os pilares são co-iguais em peso normativo, não em instrumento. Segurança é a **condição** dos dois:
+restringe o que não pode acontecer. Ergonomia é a **medida** dos dois: compara quanto custa ao ator
+nomeado chegar à ação correta na superfície nomeada. Nenhuma das duas é terceiro pilar; ambas
+atravessam contrato, processo e produto.
 
 ## 3. Invariante de confiança
 
@@ -218,7 +228,7 @@ Segurança não é terceiro pilar, campo `security.*` nem projeção paralela. �
 
 `manifestsHash` prova derivação e freshness, não integridade adversária. Nenhuma ferramenta aberta aparece no registro de funções. O detalhe está em [07 — Invariante de confiança](07-confianca.md).
 
-## 4. Sete propriedades observáveis
+## 4. Oito propriedades observáveis
 
 Cada propriedade entra com gate que falha antes do erro, erro acionável e comando de prova. Propriedade sem esses três artefatos é credo.
 
@@ -231,8 +241,25 @@ Cada propriedade entra com gate que falha antes do erro, erro acionável e coman
 | 5 | Erro que ensina | `errors.structured` | Erro sem `code`, `message` ou `reproduce` | `repo run <op> --json` com entrada inválida | Agente volta a varrer o repositório após cada falha |
 | 6 | Produto universal por construção | `semantic.contract`, `semantic.exhaustive` | Nó sem `id`/`name`/`nature`/`value`/`lang`; `kind` sem projetor | `repo verify module=X`, amostragem com AT | Modo acessível separado diverge do caminho principal |
 | 7 | Confiança por construção | `dispatch.fail_loud`, `secrets.absent`, fronteira em `invariants[]` | Operação não declarada; segredo em golden; fronteira sem dono | `repo verify module=X --strict` | Texto recuperado escolhe destino de efeito consequente |
+| 8 | Ergonomia declarada | `evidence.semantic`, `ctx.always_verifies`, `errors.structured` | Superfície pública sem ator, tarefa ou custo medido | `repo verify module=X`; sessão de tarefa registrada | "Intuitivo" afirmado sem tarefa e sem pessoa |
 
 A quarta propriedade não diz que todo gate é útil para sempre: um gate cuja remoção não altera diff, erro ou custo sai do conjunto. A sexta e a sétima não provam uso real por todas as populações; dizem que a forma foi construída para isso e que a verificação com pessoas continua obrigatória.
+
+O nível de evidência de produto (E0–E4) é declarado, não presumido: `evidence.semantic` só fica
+`pass` com registro pré-registrado, verificador externo e baseline; `not_verified` nunca é verde
+([22](22-universalidade-em-produto.md) §8).
+
+Todo gate declara `claim` e `not_proven`; `waived` e `not_verified` não contam como verde em
+`--strict`. O relatório termina com o que não foi provado, e liberar com pendência é ADR com dono e
+validade, não gate ([19](19-catalogo-de-gates.md)).
+
+Adoção é em três camadas de escopo: C1 núcleo, C2 sistema e C3 crítico; a camada declarada
+seleciona o que `--strict` exige, e superfície de produto força gate acima dela
+([16](16-adocao-e-limites.md) §1).
+
+Cada operação pública e cada invariante têm um Contrato de Fronteira: identidade, forma, limites,
+evidência e oráculo. Afirmação acima do teto do oráculo fica `not_verified`, nunca verde
+([04](04-contrato-e-cli.md) §1.1).
 
 ## 5. Critério de pronto com orçamentos
 
@@ -244,24 +271,25 @@ A quarta propriedade não diz que todo gate é útil para sempre: um gate cuja r
 | Flake | Duas execuções consecutivas de `repo verify module=X --strict` verdes, mesmo resultado e mesmo golden | Repetição com mesmo commit e mesma imagem | Qualquer divergência converge para relógio, id ou aleatoriedade soltos: `determinism.injected` falha |
 | Efeito | Teto de contexto, tempo, custo e número de ações declarado no contrato | Envelope e registro de funções | Laço de agente não incrementa consumo além do teto sem decisão ligada ao diff |
 
-Decisão registrada. Os números são limites de engenharia para a unidade de mudança, não medição de desempenho da tese: abaixo de cinco arquivos a janela comporta o caso de uso com sua prova; acima de 12.288 bytes o custo de descoberta volta a crescer; 60 s preserva o loop de verificação. A alternativa descartada é "o menor número possível de arquivos", que fragmenta contrato e prova e aumenta o número de costuras.
+Decisão registrada. Os números são limites de engenharia para a unidade de mudança, não medição de desempenho do manifesto: abaixo de cinco arquivos a janela comporta o caso de uso com sua prova; acima de 12.288 bytes o custo de descoberta volta a crescer; 60 s preserva o loop de verificação. A alternativa descartada é "o menor número possível de arquivos", que fragmenta contrato e prova e aumenta o número de costuras.
 
-Critério de pronto, em ordem: o agente em contexto limpo responde as **oito** perguntas do teste canônico ([01 — Tese](01-tese.md)); `repo verify module=X --strict` fica verde duas vezes seguidas com os gates em ordem fixa e relatório acumulado; cada camada tocada respondeu a pergunta de exclusão no contrato; a fronteira de confiança de toda porta, evento, tabela e comando consequente está em `invariants[]` ou decisão ligada ao diff; nenhuma ferramenta aberta existe no registro de funções; `secrets.absent` passa quando há CLI e golden.
+Critério de pronto, em ordem: o agente em contexto limpo responde as **oito** perguntas do teste canônico ([01 — Manifesto](01-manifesto.md)); `repo verify module=X --strict` fica verde duas vezes seguidas com os gates em ordem fixa e relatório acumulado; cada camada tocada respondeu a pergunta de exclusão no contrato; a fronteira de confiança de toda porta, evento, tabela e comando consequente está em `invariants[]` ou decisão ligada ao diff; nenhuma ferramenta aberta existe no registro de funções; `secrets.absent` passa quando há CLI e golden.
 
-## 6. Como ler esta tese
+Nenhum waiver ativo conta como verde: waiver é exceção registrada, não desligamento ([19](19-catalogo-de-gates.md)).
 
-[01 — Tese](01-tese.md) fixa métrica, três custos e o teste do agente sem memória. [02 — Princípios de forma](02-principios.md) classifica os doze princípios em A/B/C e converte sinal em gate. [03 — Modelo de módulo](03-modelo-de-modulo.md) define papéis, índice e propriedade. [04 — Contrato e CLI](04-contrato-e-cli.md) congela manifesto, comandos e envelopes. [05 — Ciclo de decisão](05-ciclo-de-decisao.md) descreve estados, ADR e receitas. [06 — Universalidade](06-universalidade.md) e [07 — Invariante de confiança](07-confianca.md) tratam as condições transversais. Os capítulos [18 — Decisões registradas](18-decisoes-registradas.md) a [25 — Limites e verificação humana](25-limites-e-verificacao-humana.md) aprofundam decisões, gates, operação, medição, produto, segurança, memória e limites; [26 — Catálogo histórico](26-catalogo-historico.md) conserva a linhagem dos 64 IDs como rastreabilidade, não como gate.
+## 6. Como ler este manifesto
 
----
-
-[01 — Tese](01-tese.md) · [02 — Princípios de forma](02-principios.md) · [07 — Invariante de confiança](07-confianca.md)
-
+[01 — Manifesto](01-manifesto.md) fixa métrica, três custos e o teste do agente sem memória. [02 — Princípios de forma](02-principios.md) classifica os doze princípios em A/B/C e converte sinal em gate. [03 — Modelo de módulo](03-modelo-de-modulo.md) define papéis, índice e propriedade. [04 — Contrato e CLI](04-contrato-e-cli.md) congela manifesto, comandos e envelopes. [05 — Ciclo de decisão](05-ciclo-de-decisao.md) descreve estados, ADR e receitas. [06 — Universalidade](06-universalidade.md) e [07 — Invariante de confiança](07-confianca.md) tratam as condições transversais. Os capítulos [18 — Decisões registradas](18-decisoes-registradas.md) a [25 — Limites e verificação humana](25-limites-e-verificacao-humana.md) aprofundam decisões, gates, operação, medição, produto, segurança, memória e limites; [26 — Catálogo histórico](26-catalogo-historico.md) conserva a linhagem dos 64 IDs como rastreabilidade, não como gate.
 
 ---
 
-<!-- source: tese/01-tese.md -->
+[01 — Manifesto](01-manifesto.md) · [02 — Princípios de forma](02-principios.md) · [07 — Invariante de confiança](07-confianca.md)
 
-# 01 — Tese
+---
+
+<!-- source: manifesto/01-manifesto.md -->
+
+# 01 — Manifesto
 
 ## 1. Tokens por decisão correta
 
@@ -304,10 +332,10 @@ Abra um módulo em contexto limpo, sem histórico e com `repo ctx module=X --bri
 4. qual comando verifica;
 5. de quem o módulo depende;
 6. por quais meios a mesma verdade pode ser percebida, operada, compreendida e verificada;
-7. quem é excluído por esta decisão, nesta camada, para esta população;
+7. quem é excluído por esta decisão, nesta camada, para esta população — e qual o custo de chegar à ação correta para este ator nesta superfície;
 8. qual é a fronteira de confiança: o que é dado e o que pode virar autoridade, quem valida o efeito antes dele acontecer e de onde vieram prompt, ferramenta e dependência.
 
-Falha em qualquer uma impede o módulo de ser pronto. A sexta proíbe modo de uso paralelo: teclado, ponteiro, voz e CLI projetam a mesma `operations`. A sétima exige população nomeada e resposta executada no contrato e no gerador. A oitava é fronteira de confiança, não terceiro pilar: pergunta se o próprio contrato separa honestamente dado de autoridade e intenção de efeito. Sem ela, o teste verificaria conveniência de leitura e deixaria passar um módulo no qual `SemanticNode.value` decide destino de efeito consequente.
+Falha em qualquer uma impede o módulo de ser pronto. A sexta proíbe modo de uso paralelo: teclado, ponteiro, voz e CLI projetam a mesma `operations`. A sétima exige população nomeada e resposta executada no contrato e no gerador, com o custo de interação declarado para o ator que fica dentro. A oitava é fronteira de confiança, não terceiro pilar: pergunta se o próprio contrato separa honestamente dado de autoridade e intenção de efeito. Sem ela, o teste verificaria conveniência de leitura e deixaria passar um módulo no qual `SemanticNode.value` decide destino de efeito consequente.
 
 Decisão registrada. As oito perguntas são o critério canônico e viajam juntas; a alternativa descartada é fundir autoridade na pergunta de exclusão, que produziria resposta curta e perderia a distinção entre "quem fica de fora" e "quem pode agir". O glossário usa a mesma lista ([17 — Glossário](17-glossario.md)).
 
@@ -346,10 +374,9 @@ custo até primeira edição correta são instrumentos do mesmo resultado, não 
 
 [02 — Princípios de forma](02-principios.md) · [03 — Modelo de módulo](03-modelo-de-modulo.md) · [05 — Ciclo de decisão](05-ciclo-de-decisao.md)
 
-
 ---
 
-<!-- source: tese/02-principios.md -->
+<!-- source: manifesto/02-principios.md -->
 
 # 02 — Princípios de forma
 
@@ -372,9 +399,16 @@ Princípios de forma são regras com efeito observável, não invariantes de lin
 | 11 | **Derivado não é verdade** | B | Índice, golden, fakes, fixtures e handoff gerados, com hash e escritor único | Golden editado à mão | `index.fresh`, `gen.only_path` | Hash divergente ou marcador ausente | Saída gerada contradiz o contrato |
 | 12 | **Horizonte universal** | Fora de A/B/C | Cada camada responde quem é excluído; semântica e equivalentes nascem no contrato | `SemanticNode` ausente; meio único | `semantic.contract`, `semantic.exhaustive`, `evidence.semantic` | Nó sem `id`/`name`/`nature`/`value`/`lang`; `kind` sem projetor | Modo acessível separado e adaptação imposta depois |
 
-Classe A reduz custo diretamente e entra no caminho canônico. Classe B é disciplina que só vira garantia depois de sinal, gate, erro e medição. Classe C é julgamento com evidência e ADR ligada ao diff — nova porta, extração de serviço, domínio rico com invariante nomeada. Universalidade e confiança não são A, B ou C: entram no contrato e no gerador; renúncia a default seguro ou a meio considerado padrão é exceção com dono, população e decisão ligada ao diff.
+Classe A reduz custo diretamente e entra no caminho canônico. Classe B é disciplina que só vira garantia depois de sinal, gate, erro e medição. Classe C é julgamento com evidência e ADR ligada ao diff — nova porta, extração de serviço, domínio rico com invariante nomeada. Universalidade, confiança e ergonomia não são A, B ou C: entram no contrato e no gerador; renúncia a default seguro ou a meio considerado padrão é exceção com dono, população e decisão ligada ao diff.
 
 **Exceção do Pilar 2.** O teste de remoção não se aplica a recursos de uso como se fossem disciplina opcional. Se um botão deixa de ser alcançável por teclado quando o gate é desligado, a remoção muda o produto, não apenas o custo do time. Gates condicionais de produto entram quando há superfície e saem quando a superfície desaparece ou o teste mostra que não mudam erro nem uso; não saem porque "ninguém reclamou".
+
+**Ergonomia como eixo transversal.** Ergonomia não é décimo terceiro princípio nem terceiro pilar: é
+a leitura dos doze pelo custo do ator. Para cada superfície, nomeie o ator (agente, desenvolvedor,
+operador, pessoa usuária), a tarefa e os meios, e meça passos, ambiguidade, recuperação e adaptação
+imposta. "Intuitivo" e "simples" não são evidência; número com instrumento é. O eixo é equiparável à
+segurança em status: segurança restringe o que não pode acontecer, ergonomia compara quanto custa
+acontecer o que deve.
 
 **Relacionamento com a taxonomia histórica.** Os doze nomes acima são a lista normativa. Quatro
 nomes usados antes — baixo raio de explosão/reversibilidade, documentação como contexto executável,
@@ -389,6 +423,8 @@ um caminho de ouro, verificação como especificação, contrato público explí
 
 A conversão tem quatro passos obrigatórios: **sinal observável → gate barato → erro acionável → medição de linha de base e resultado**. Sem o primeiro e o terceiro há opinião; sem o quarto há cerimônia: o gate fica verde sem mudar diff, custo ou exclusão. A ordem importa. Gate escrito antes do sinal vira regra que todos cumprem e ninguém mede.
 
+O quarto passo inclui o contraexemplo: um gate que não reprova um artefato plausível e errado não completou a conversão, mesmo que esteja verde no caso bom.
+
 Conversão concreta. Sinal: dois tokens para o mesmo conceito em contrato e teste. Gate: `token.unique` falha com par `(id, token)` e dono. Erro: `{"code":"token.unique","message":"issue_invoice e invoice_id no mesmo par","reproduce":"repo verify module=billing","hint":"escolha um token no contrato e rode repo gen"}`. Medição: antes, três voltas até a edição correta; depois, uma; `tokens_to_first_correct_edit` cai e `verification_latency` não sobe. Se a medição não mostrar diferença, o gate sai.
 
 **Falso positivo e falso negativo.** Gate que falha em código correto custa confiança e incentiva desligamento: `token.unique` que trata alias legítimo declarado como duplicata é falso positivo. Gate que passa em código errado custa mais: `errors.structured` que aceita `message` sem `reproduce` é falso negativo. Por isso o erro carrega arquivo, linha e dicas verificáveis, e o teste de remoção acompanha casos positivos e negativos.
@@ -399,10 +435,12 @@ Antes de criar um gate, responda **seis** perguntas; a sexta é bloqueante para 
 2. Quem paga a violação — o agente, o operador ou a pessoa usuária?
 3. O erro resultante diz o próximo passo?
 4. Com o gate desligado por um run, o diff, o custo ou o uso mudam?
-5. Qual população deixa de ser excluída nesta camada?
+5. Qual população deixa de ser excluída nesta camada, e qual o custo de interação para ela?
 6. Quem ganha poder com este gate, e o texto lido é dado ou autoridade?
 
 Se a sexta resposta não mudar contrato, permissão ou destino, o texto é segurança declarativa, não mecanismo. Se a quarta for "não", o gate sai. Se a quinta for "ninguém", é cosmético. Se a primeira ou a terceira for "não", é opinião ou ruído de contexto.
+
+A resposta de um gate inclui o par `bad`/`good` e o teto de afirmação; sem eles, a conversão está incompleta e o verde não distingue evidência de ficção.
 
 Gates condicionais de produto seguem a mesma disciplina, mas não provam uso real:
 
@@ -410,7 +448,7 @@ Gates condicionais de produto seguem a mesma disciplina, mas não provam uso rea
 |---|---|---|---|
 | `semantic.contract` | Nó com significado sem `id`, `name`, `nature`, `value` ou `lang`; mídia sem `alternative` | Campo ausente, arquivo, linha e "declare `SemanticNode` em `MODULE.md`" | Existe contrato público com nó de significado |
 | `semantic.exhaustive` | `kind` novo sem projetor `semantic` | `kind`, registro de funções e próximo comando | Existe árvore selada com projetores registrados |
-| `evidence.semantic` | axe/sniff divergentes ou amostragem com leitor de tela ausente após mudança do contrato semântico | `reproduce` e golden semântico defasado | Existe superfície de produto derivada de `semantic` |
+| `evidence.semantic` | Registro ausente, incompleto, não pré-registrado, sem verificador externo ou sem baseline; `status` abaixo do nível E | `reproduce` e golden semântico defasado | Existe superfície de produto derivada de `semantic` |
 | `secrets.absent` | E-mail, ator, credencial, caminho absoluto, timestamp gerado ou UUID em golden e `ctx` | Arquivo, chave e dica sem repetir valor | Existem CLI e golden do módulo |
 
 Nenhum desses gates afirma que todas as populações usaram o produto. Contraste é arbitrado por ferramenta de medição; alvo, ordem de foco e movimento são observáveis; uso real exige amostragem com pessoas e tecnologia assistiva. Quando a amostragem muda a fronteira, volta ao diff como decisão.
@@ -419,12 +457,11 @@ A violação paga somente pelo time é disciplina fora do `ctx`: entra em proces
 
 ---
 
-[01 — Tese](01-tese.md) · [03 — Modelo de módulo](03-modelo-de-modulo.md) · [04 — Contrato e CLI](04-contrato-e-cli.md)
-
+[01 — Manifesto](01-manifesto.md) · [03 — Modelo de módulo](03-modelo-de-modulo.md) · [04 — Contrato e CLI](04-contrato-e-cli.md)
 
 ---
 
-<!-- source: tese/03-modelo-de-modulo.md -->
+<!-- source: manifesto/03-modelo-de-modulo.md -->
 
 # 03 — Modelo de módulo
 
@@ -434,7 +471,7 @@ O módulo é simultaneamente unidade de contexto, trabalho, verificação, paral
 
 | Papel | Conteúdo | Regra verificável |
 |---|---|---|
-| **Contrato** | Tipos, portas, DTOs, eventos, `SemanticNode` | Responde sozinho ao consumidor; estável e versionado |
+| **Contrato** | Tipos, portas, DTOs, eventos, `SemanticNode`, Contratos de Fronteira | Responde sozinho ao consumidor; estável, versionado e com limites declarados por operação |
 | **Caso de uso** | Uma operação por arquivo, nomeada por verbo | Lógica pura com portas injetadas; sem I/O direto |
 | **Mundo** | Relógio, id, persistência, rede, entrypoints | Traduz I/O; não contém regra de negócio |
 | **Prova** | Teste colocalizado com o caso de uso | Nome de comportamento; verifica também o uso do produto gerado |
@@ -569,10 +606,9 @@ Monólito modular é a linha de base: transação única, deploy único, contrat
 
 [02 — Princípios de forma](02-principios.md) · [04 — Contrato e CLI](04-contrato-e-cli.md) · [06 — Universalidade](06-universalidade.md)
 
-
 ---
 
-<!-- source: tese/04-contrato-e-cli.md -->
+<!-- source: manifesto/04-contrato-e-cli.md -->
 
 # 04 — Contrato e CLI
 
@@ -606,9 +642,13 @@ invariants:
   - id: invoice.immutable
     rule: "Nota emitida não pode ser alterada; cancelamento gera evento."
     test: issue-invoice.immutable
+    oracle: derived
+    counterexample: issue-invoice.mutated-must-fail
   - id: invoice.total-derived
     rule: "Total é derivado de itens; nunca persistido sem origem."
     test: money.test.*
+    oracle: derived
+    counterexample: invoice-total-manual-must-fail
 ---
 ```
 
@@ -632,6 +672,46 @@ invariants:
 
 `token` é único por par `(id, token)`: `billing.invoice` e `shipping.invoice` coexistem. O índice expõe `context.token`; alias não declarado falha com o token canônico. Campo obrigatório ausente é erro de schema, não aviso. A pergunta de exclusão muda o contrato descrito; não vira campo extra de metadado.
 
+`waivers` é opcional no front matter: lista de `{gate, owner, reason, expires, residual, next}`.
+Waiver não desliga o gate: o achado continua no relatório como `waived`, e `--strict` não o trata
+como `pass`. Waiver vencido, sem dono ou de gate fora do catálogo falha `manifest.valid`; `manifest.valid` e `verify.only_gate` não são waivable.
+
+`adoption` é opcional no front matter (`core`, `system` ou `critical`; default `core`). A camada de
+adoção declara o rigor que `--strict` exige; não reduz gate de superfície nem nível E. O mapa está
+em [16](16-adocao-e-limites.md) §1. Rebaixar a camada no mesmo diff que removeria um gate é decisão
+ligada ao diff.
+
+### 1.1 Contrato de Fronteira
+
+Cada operação pública e cada invariante nomeada tem um Contrato de Fronteira, cuja forma canônica é
+[`specs/boundary-contract.schema.json`](../specs/boundary-contract.schema.json):
+
+| Camada | Campos | Regra |
+|---|---|---|
+| Identidade | `id`, `claim`, `relations[]` | Um token grep-friendly e uma asserção atômica normalizada; `extends`, `contradicts`, `replaces` ou `same_as` explícitos |
+| Forma | `form.input`, `form.output`, `form.deps[]` | Tipo de entrada, tipo de saída incluindo erro e ausência, dependências injetadas; nada lido do ambiente |
+| Limites | `requires[]`, `ensures[]`, `rejects[]`, `invariants[]` | Obrigação do chamador, garantia do implementador, recusa nomeada com `effect: none` e invariantes |
+| Evidência | `witness`, `counterexample`, `counterexample_kind` | Um caso que passa e um que **deve falhar**; `compile_fail` quando o tipo impede o caso errado |
+| Julgamento | `oracle`, `oracle_ref`, `ceiling`, `adr`, `revalidate_at` | Quem julga (`derived`, `expert`, `requester`), o que não prova e quando reabre |
+
+`rejects` é recusa de contrato, não exceção: cada item nomeia o erro fechado, exige `effect: none` e
+aponta o teste que falha. `oracle` diferente de `derived` exige `oracle_ref` opaco, sem PII.
+Afirmação acima do teto do oráculo fica `not_verified`, nunca verde. O ADR registra o pedido, o
+oráculo e o contraexemplo ([05](05-ciclo-de-decisao.md)).
+
+A `claim` é normalizada (NFC, trim, colapso de whitespace) antes de comparar. Antes de declarar uma
+nova, o autor busca a mais próxima e registra `relations[]` ou por que não há relação. Duplicata
+semântica é recusada, não renomeada; atualização não apaga a antiga, ela usa `replaces`.
+
+O `id` aparece no contrato, no caso de uso, no teste, no erro e no ADR: um `grep` retorna a árvore.
+Ausência é falha de `token.unique`, não escolha de estilo.
+
+Duas leituras independentes do contrato produzem os mesmos aceites e as mesmas recusas. Divergência é
+ambiguidade medida e volta ao contrato; os casos resolvidos viram golden de contrato.
+
+Invariante que depende de interpretação declara `oracle: expert`; `derived` é reservado ao que um
+teste decide sem julgamento. O oráculo humano pré-registra casos antes de ver o resultado.
+
 ## 2. Superfície da CLI
 
 `repo` é o único caminho para gerar, indexar, contextar, testar e verificar.
@@ -642,7 +722,7 @@ invariants:
 | `repo index [--all]` | Único produtor do índice, com `manifestsHash` |
 | `repo ctx module=X [--brief\|--full-content]` | Pacote mínimo ordenado, orçado, terminando com `repo verify module=X` |
 | `repo test module=X` | Testes do módulo com nomes comportamentais |
-| `repo verify module=X [--all]` | Único sinal de pronto; gates em ordem fixa e relatório acumulado |
+| `repo verify module=X [--all\|--self-test] [--strict]` | Único sinal de pronto; gates em ordem fixa e relatório acumulado; `--self-test` verifica o par `bad`/`good` e a mutação dos gates, não um módulo |
 
 `stdout` contém apenas dado; `stderr` contém log. Com `--json`, `stdout` é sempre o mesmo envelope:
 
@@ -670,6 +750,7 @@ Toda entrada é dado, nunca autoridade. Nenhuma ferramenta aberta aparece no reg
 | `golden/<módulo>/<verbo>.json` | Snapshot derivado, normalizado e versionado pelo schema do contrato |
 | `golden/<módulo>/<verbo>.meta.json` | Sidecar derivado do mesmo `repo gen`: versão do formato, gerador, módulo, verbo, schema, `input_fingerprint`, marcador e `golden_sha256`; não é golden, não entra em `ctx` |
 | Fakes, fixtures e handoff | Gerados, byte-estáveis para os mesmos inputs; não são verdade |
+| Golden de contrato | Exemplo vindo do requisitante ou do especialista, com `oracle` e `counterexample`; não é projeção da implementação e não serve para regenerar o código |
 
 Cada sidecar acompanha seu payload: as oito chaves aparecem nesta ordem fixa
 (`format`, `generator`, `module`, `verb`, `contract_schema`, `input_fingerprint`, `marker`,
@@ -683,13 +764,21 @@ Golden não contém timestamp gerado, id aleatório, caminho absoluto, ator ou s
 vira `sha256` mais seed ou fixture mínima. Golden nunca entra em `ctx` e muda só com mudança
 intencional de contrato registrada em decisão ligada ao diff.
 
+Golden de contrato e golden derivado não são a mesma coisa: o derivado é projeção da implementação
+e herda seu erro; o de contrato vem do oráculo e pode refutar a implementação. Quando os dois
+divergem, a implementação está errada ou o contrato está incompleto; a decisão volta ao diff. O
+golden derivado nunca é usado como oráculo de intenção.
+
 ## 4. Os gates
 
-`verify` roda os gates em ordem fixa, acumula falhas, não para no primeiro erro e reporta arquivo, linha, tempo e dica.
+`verify` roda os gates em ordem fixa, acumula falhas, não para no primeiro erro e reporta arquivo, linha, tempo, dica, afirmação e o que não foi provado.
 
 ```json
-{"id":"boundary.imports","status":"fail","file":"issue-invoice.ts","line":12,"hint":"importe apenas do contrato público declarado; veja MODULE.md","ms":1}
+{"id":"boundary.imports","status":"fail","claim":"nenhum import direto fora do contrato publicado","not_proven":"que o contrato publicado é o correto para o domínio","file":"issue-invoice.ts","line":12,"hint":"importe apenas do contrato público declarado; veja MODULE.md","ms":1}
 ```
+`status` é `pass`, `fail`, `not_verified` ou `waived`; `not_proven` acompanha o gate inclusive quando ele está verde. O relatório termina com os `not_proven` distintos e com `data.waivers`.
+O relatório de `verify` imprime `adoption` e `data.not_run`, a lista `{gate, required_at, reason}`
+dos gates acima da camada; gate exigido pela superfície nunca aparece nela.
 
 Ordem dos 14 gates de base:
 
@@ -716,30 +805,33 @@ Ordem dos 14 gates de base:
 
 ---
 
-[01 — Tese](01-tese.md) · [05 — Ciclo de decisão](05-ciclo-de-decisao.md) · [07 — Invariante de confiança](07-confianca.md)
-
+[01 — Manifesto](01-manifesto.md) · [05 — Ciclo de decisão](05-ciclo-de-decisao.md) · [07 — Invariante de confiança](07-confianca.md)
 
 ---
 
-<!-- source: tese/05-ciclo-de-decisao.md -->
+<!-- source: manifesto/05-ciclo-de-decisao.md -->
 
 # 05 — Ciclo de decisão
 
 ## 1. Estados do ciclo
 
 ```text
-base vermelha → teste novo (vermelho) → edição mínima → teste do módulo (verde)
+pedido → reformulação aceita → base vermelha → teste novo (vermelho) → edição mínima → teste do módulo (verde)
 → repo verify module=X --strict → gate condicional → diff + comando + decisão ligada
+→ revisão contra o pedido → liberação assinada quando há não provado
 ```
 
 | Estado | Entrada | Saída | Comando de prova |
 |---|---|---|---|
+| Reformulação | Pedido recebido | Uma frase do pedido, aceita por quem pediu, com sucesso e não-objetivos | Registro no ADR ou no diff |
 | Base vermelha | `verify` falha antes de qualquer edição | Corrigir a base: constante errada, dependência ausente, fixture divergente | `repo verify module=X --strict` |
 | Teste novo | Comportamento novo ou fronteira nova | Teste nomeado por comportamento, com `reproduce` | `repo test module=X --grep <comportamento>` |
 | Edição mínima | Teste vermelho pelo motivo certo | Menor arquivo alterado no papel declarado | `repo gen --check` |
 | Verificação | Teste do módulo verde | Gates em ordem fixa, relatório acumulado, tempo por gate | `repo verify module=X --strict` |
 | Exceção | Gatilho de decisão | Página de ADR anexada ao diff | Diff contém `decisions/<id>.md` |
 | Entrega | Verificação verde e decisões ligadas | Diff mais o comando que provou | `repo verify module=X --strict` duas vezes |
+| Revisão de entrega | Diff pronto e gate verde | Confronto do diff com o `Pedido` e o `Contraexemplo`; desvio volta | Leitura registrada no ADR |
+| Liberação | Relatório com `not_verified` ou `waived` | ADR de liberação com riscos residuais, dono e validade | Diff contém `decisions/release-<id>.md` |
 
 Se `verify` começa vermelho, corrija a base antes de mudar comportamento: edição sobre base vermelha produz diff que ninguém consegue atribuir. Teste que passa fora de `verify` é informação, não pronto. Handoff é o envelope de `ctx` guardado no fim do turno, byte-estável para os mesmos inputs; a retomada usa os mesmos bytes e não refaz a busca ([24 — Memória e handoff](24-memoria-e-handoff.md)).
 
@@ -750,7 +842,7 @@ Exame de efeito consequente é freio, não gargalo a eliminar: `dry-run` e confi
 | Pergunta | Forma | Dono da resposta | Gatilho de reavaliação | Se falhar |
 |---|---|---|---|---|
 | Custo | Este mecanismo reduz descoberta, decisão ou verificação? | Autor do diff, com medição antes/depois | Medição mostra custo igual ou maior em dois lotes | É opinião ou cerimônia; sai do caminho canônico |
-| Exclusão | Quem é excluído por esta decisão, nesta camada, para esta população? | Dono do módulo, com população nomeada | Nova população, novo meio, mudança de jurisdição ou quebra de meio considerado padrão | A resposta muda contrato e gerador, não vira relatório |
+| Exclusão | Quem é excluído por esta decisão, nesta camada, para esta população — e qual o custo de interação para ela? | Dono do módulo, com população nomeada | Nova população, novo meio, mudança de jurisdição ou quebra de meio considerado padrão | A resposta muda contrato e gerador, não vira relatório; o custo entra no registro de evidência |
 | Autoridade | Quem pode agir, sobre qual dado, com que autoridade — e se este texto virar instrução, o que consegue fazer? | Dono da fronteira e sistema de destino | Nova porta, novo destino, nova capacidade ou afrouxamento de default | A fronteira entra em `invariants[]` ou ADR ligada ao diff |
 
 As três são feitas antes da primeira edição e respondidas no próprio diff. Nenhuma vira etapa final, checklist separado ou campo novo no manifesto. A resposta de exclusão aparece em `SemanticNode` e `operations`; a resposta de autoridade aparece em `invariants[]` com dono e gatilho. Quando a resposta muda, o diff mostra antes e depois — nó semântico atualizado, golden regenerado, comando que prova — e não apenas um parágrafo novo.
@@ -767,16 +859,23 @@ Uma página de ADR é obrigatória quando a mudança:
 - renuncia a meio de uso, idioma, ordem de foco ou contexto considerado padrão;
 - afrouxa default seguro;
 - cria camada global — resposta: não; fronteira é por módulo.
+- muda gate e artefato fiscalizado no mesmo diff;
+- publica ou entrega com gate `not_verified` ou `waived`;
+- muda a camada de adoção declarada;
 
 Modelo de página única:
 
 ```markdown
 # <id> — <título>
 Gatilho: <observação medível, comando e data>
+Pedido: <palavras de quem pediu, citadas; quem fica de fora>
 População afetada: <quem lê, integra, opera ou usa; quem fica de fora>
+Oráculo: <derived | expert/<opaco> | requester/<opaco>>
+Contraexemplo: <o que deve falhar se a intenção for violada>
 Alternativa real: <opção testável, custo medido, motivo da rejeição>
 Escolha: <o que entra no contrato e no gerador>
 Consequência: <custo assumido e quem o paga>
+Não provado: <teto da decisão>
 Gatilho de reavaliação: <condição que devolve o texto ao código>
 ```
 
@@ -830,12 +929,15 @@ id: <gate>
 sinal observável: <o que muda quando a regra é violada>
 erro acionável: <code, message, reproduce, hint, retryable?>
 população beneficiada: <quem deixa de pagar o custo, por camada>
-comando: <como provar, incluindo caso negativo>
+teto de afirmação: <o que o gate não prova, mesmo verde>
+contraexemplo: <fixture bad que deve falhar; good que deve passar>
+comando: <como provar, incluindo caso negativo e mutação>
 medição: <antes, depois, instrumento e amostra>
-dono e gatilho de reavaliação: <quem responde, quando volta ao código>
+dono, versão e gatilho de reavaliação: <quem responde, com que versão, quando volta ao código>
+waiver: <se houver: dono, motivo, validade, risco residual>
 ```
 
-Sequência: sinal → gate barato → erro com próximo passo → medição antes e depois. Nenhum ID de catálogo histórico entra em `verify` sem constar na matriz de gates de [19 — Catálogo de gates](19-catalogo-de-gates.md).
+Sequência: sinal → gate barato → erro com próximo passo → medição antes e depois. Nenhum ID de catálogo histórico entra em `verify` sem constar na matriz de gates de [19 — Catálogo de gates](19-catalogo-de-gates.md). Gate não é afrouxado no diff que precisa dele: mudança de gate e do artefato no mesmo diff exige revisão do dono do gate, separada do autor.
 
 | Verificação | Resultado | Ação |
 |---|---|---|
@@ -844,6 +946,9 @@ Sequência: sinal → gate barato → erro com próximo passo → medição ante
 | Com o gate desligado, diff, custo ou uso mudam? | Não | É cerimônia; remova |
 | Alguém deixa de ser excluído nesta camada? | Não | É cosmético |
 | Quem ganha poder, e o texto lido é dado ou autoridade? | Não muda contrato nem permissão | É texto de segurança, não mecanismo |
+| O gate reprova o contraexemplo versionado? | Não | Não distingue evidência de ficção |
+| O teto de afirmação está declarado? | Não | Verde vira certificado |
+| Há waiver ativo? | Sim | Não conta como pronto; exige dono, validade e risco residual |
 
 Gates de universalidade e de conteúdo seguem a mesma regra, com a exceção do Pilar 2: recursos de uso não são disciplina opcional. `semantic.contract`, `semantic.exhaustive`, `evidence.semantic` e `secrets.absent` entram condicionalmente conforme a superfície, golden e CLI existam, e provam forma e conteúdo — nunca uso real por todas as populações. Amostragem com pessoas e tecnologia assistiva continua necessária; quando muda a fronteira, volta ao diff como decisão.
 
@@ -851,12 +956,11 @@ Armadilhas de custo com sintoma verificável: pastas técnicas globais (quatro a
 
 ---
 
-[01 — Tese](01-tese.md) · [04 — Contrato e CLI](04-contrato-e-cli.md) · [06 — Universalidade](06-universalidade.md)
-
+[01 — Manifesto](01-manifesto.md) · [04 — Contrato e CLI](04-contrato-e-cli.md) · [06 — Universalidade](06-universalidade.md)
 
 ---
 
-<!-- source: tese/06-universalidade.md -->
+<!-- source: manifesto/06-universalidade.md -->
 
 # 06 — Universalidade
 
@@ -872,6 +976,11 @@ Universal é sempre situado por camada. A pergunta é a mesma; a população e o
 | **Produto final** | Usuários em diversidade situacional, etária, econômica, cultural e interseccional | Mesmo fluxo por mais de um meio, sem versão para deficientes, com participação real da população afetada? | Alvo ≥ 24 × 24 px, contraste ≥ 4,5:1 para texto, foco visível com ≥ 3:1 contra adjacente; prefers-reduced-motion respeitado |
 
 A resposta muda contrato e gerador em cada camada. Se a resposta só gera documento, a decisão ainda não virou arquitetura. Interseccionalidade é parte da pergunta, não apêndice: uma pessoa que usa leitor de tela, teclado alternativo e idioma minoritário ao mesmo tempo não é três populações separadas; excluí-la em uma interseção é excluí-la.
+
+Cada camada responde duas coisas, não uma: quem fica de fora e quanto custa, a quem ficou dentro,
+chegar à ação correta. A segunda é ergonomia: passos, ambiguidade, recuperação e adaptação imposta,
+medidas com o ator nomeado. Uma camada que não exclui ninguém, mas exige dez passos extras de quem
+usa leitor de tela, ainda não está pronta.
 
 Decisão registrada. Os limites são piso de engenharia para a unidade de mudança e para o produto gerado, não selo de conformidade. A alternativa descartada é tratar cada camada como checklist independente, que permite "passar" em código e falhar para quem usa o produto.
 
@@ -964,7 +1073,7 @@ Contraexemplo clínico: botão "Salvar" com `aria-label` correto, porém fora da
 
 ## 6. Por que não existe projeção `a11y` nem selo
 
-`aria-label` é remédio local: pode estar desatualizado, não traduzido ou mascarar `<label>` visível ausente. O defeito real é semântica decidida tarde. Criar projeção `a11y` ao lado das outras produziria "versão normal" e "versão acessível" divergentes, além de uma fila de trabalho que a tese rejeita. O mesmo raciocínio vale para campos `universal.*`, `a11y.capabilities`, seis camadas de maturidade ou selo de conformidade: medem disciplina ou forma, não resultado gerado.
+`aria-label` é remédio local: pode estar desatualizado, não traduzido ou mascarar `<label>` visível ausente. O defeito real é semântica decidida tarde. Criar projeção `a11y` ao lado das outras produziria "versão normal" e "versão acessível" divergentes, além de uma fila de trabalho que o manifesto rejeita. O mesmo raciocínio vale para campos `universal.*`, `a11y.capabilities`, seis camadas de maturidade ou selo de conformidade: medem disciplina ou forma, não resultado gerado.
 
 Renúncia a um meio considerado padrão é exceção com população afetada, alternativas descartadas e decisão ligada ao diff — nunca opção silenciosa. Universal permanece horizonte: gate nenhum prova uso real por todas as populações.
 
@@ -994,10 +1103,9 @@ Leitores de tela, saída Braille, comandos por voz e ampliadores permanecem nece
 
 [03 — Modelo de módulo](03-modelo-de-modulo.md) · [05 — Ciclo de decisão](05-ciclo-de-decisao.md) · [07 — Invariante de confiança](07-confianca.md)
 
-
 ---
 
-<!-- source: tese/07-confianca.md -->
+<!-- source: manifesto/07-confianca.md -->
 
 # 07 — Invariante de confiança
 
@@ -1118,16 +1226,15 @@ A forma é provada: verdade única, fronteiras declaradas, efeito limitado, gate
 
 ---
 
-[01 — Tese](01-tese.md) · [04 — Contrato e CLI](04-contrato-e-cli.md) · [06 — Universalidade](06-universalidade.md)
-
+[01 — Manifesto](01-manifesto.md) · [04 — Contrato e CLI](04-contrato-e-cli.md) · [06 — Universalidade](06-universalidade.md)
 
 ---
 
-<!-- source: tese/08-comparacao.md -->
+<!-- source: manifesto/08-comparacao.md -->
 
 # 08 — Comparação detalhada com abordagens estabelecidas
 
-A tese julga cada abordagem por uma pergunta: ela reduz descoberta, decisão e verificação sem
+O manifesto julga cada abordagem por uma pergunta: ele reduz descoberta, decisão e verificação sem
 transferir o custo para quem lê, integra, opera ou usa o produto? O veredito é normativo.
 **Incorpora** significa que o mecanismo entra no contrato; **condiciona** significa que entra só com
 gatilho observável e ADR ligada ao diff; **rejeita** significa que não entra na linha de base.
@@ -1143,9 +1250,9 @@ As quatro perguntas que separam as abordagens respondem a coisas diferentes e n�
 | Como minimizar descoberta, decisão e verificação? | Unidade de trabalho autocontida, manifesto, `ctx` orçado | Agente abre muitos arquivos e decide por convenção oral |
 | Quem é excluído nesta decisão, nesta camada? | Produto gerado com pergunta de exclusão respondida no contrato | Operação existe só por ponteiro, cor ou idioma único; a falha aparece só em relatório final |
 
-DDD tradicional responde à primeira, Hexagonal à segunda, a tese à terceira, e Design Universal à
+DDD tradicional responde à primeira, Hexagonal à segunda, o manifesto à terceira, e Design Universal à
 quarta. DDD sem fronteira física vira modelo rico espalhado; Hexagonal sem DDD vira portas ao redor
-de um CRUD anêmico; a tese sem contrato vira pasta organizada; a tese sem a quarta pergunta vira um
+de um CRUD anêmico; o manifesto sem contrato vira pasta organizada; o manifesto sem a quarta pergunta vira um
 produto correto que ninguém consegue usar plenamente.
 
 ## 1. Matriz de abordagens
@@ -1155,7 +1262,7 @@ Cada coluna é um custo deslocado. A coluna "Erro" nomeia o envelope estruturado
 abordagem é creditada com autoridade por declarar um contrato. A coluna "Prova" exige comando que
 falha com arquivo, linha e ação corretiva.
 
-| Abordagem | Unidade | Linguagem de modelagem | Estado | Fronteira | Erro | Prova | Custo de contexto | Universalidade | Segurança | Veredito da tese |
+| Abordagem | Unidade | Linguagem de modelagem | Estado | Fronteira | Erro | Prova | Custo de contexto | Universalidade | Segurança | Veredito do manifesto |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DDD tradicional | Contexto delimitado e agregado | Linguagem ubíqua, entidade, valor, invariante | Agregado consistente por transação | Mapa de contextos; ACL só quando upstream coage vocabulário | Violação de invariante no domínio | Teste do domínio e contract test entre contextos | Alto: modelo rico exige história compartilhada | Linguagem ubíqua inclui quem usa o produto só se for estendida | Fronteira de contexto não é autorização por requisição | **Condiciona** |
 | DDD-lite | Módulo com dono e contrato | Nome canônico, invariante nomeada quando real | Transação + constraint no caso de uso | Contrato público do módulo | Erro estruturado no limite do módulo | `repo verify module=X` e teste colocalizado | Baixo: uma unidade cabe na janela | Pergunta de exclusão no contrato e no gerador | Menor privilégio é do destino, não do módulo | **Incorpora** |
@@ -1181,14 +1288,14 @@ falha com arquivo, linha e ação corretiva.
 | DDD-lite | Nome canônico no manifesto, invariante nomeada com dono e teste | Dois casos de uso reimplementam a mesma regra; nenhum teste falha | Um campo de manifesto e um teste por invariante | Invariante sem dono ou sem teste falha `repo verify` |
 | Hexagonal-lite | Função injetada no root; config como valor, não serviço | Relógio lido com `now()` dentro do caso de uso; golden muda entre execuções | Uma costura por não-determinismo, orçada | Teste troca a costura e falha se o handler a importa diretamente |
 | Funcional | Regra pura, efeito no adaptador, envelope estruturado | Exceção sem `reproduce` força o agente a abrir três arquivos para refazer | Curva de leitura de funções puras | Erro sem `code` e `reproduce` falha o golden do envelope |
-| Procedural | Fluxo explícito no caso de uso; lote com `processed`, `failed`, `errors[]` | Lote termina "verde" com trabalho parcial porque uma exceção foi engolida | Um campo de resultado por lote | `--strict` falha quando `failed > 0`; nenhum `except` vira sucesso |
+| Procedural | Fluxo explícito no caso de uso; lote com `processed`, `failed`, `errors[]` | Lote termina "verde" com trabalho parcial porque uma exceção foi engolida | Um campo de resultado por lote | `--strict` falha com qualquer gate exigido pela camada que não seja `pass` (`fail`, `not_verified` ou `waived`); gate acima da camada aparece em `not_run`; nenhum `except` vira sucesso |
 | Monólito modular | Manifesto, fronteira fiscalizada, índice gerado | `use-cases/` importa tabela de outro módulo; contrato some do diff | `repo verify` em segundos e disciplina de dono | `boundary.imports` e `boundary.data` apontam arquivo e linha |
 | Microsserviço | ADR ligada ao diff, contrato versionado, runbook nomeado | Extração por estética multiplica jurisdições sem incidente medido | Deploy, e2e distribuído, propósito de dados por serviço | Sem gatilho medido, a extração é rejeitada no gate de decisão |
 
 
 ## 2. Sínteses
 
-### 2.1 O que a tese toma de cada uma
+### 2.1 O que o manifesto toma de cada uma
 
 Toda incorporação é condicionada: o mecanismo entra quando um sinal observável o exige, e a ADR
 registra gatilho, alternativa descartada, custo e consequência para quem integra, opera e usa.
@@ -1196,7 +1303,7 @@ Linha alguma cria gate de **forma**; várias criam obrigação de **decisão reg
 gatilho aparece. A decisão sem arquivo no diff falha com código, caminho esperado e gatilho que a
 tornou obrigatória.
 
-| Abordagem | O que entra no contrato da tese | Gatilho medível | Custo e quem paga | Alternativa descartada |
+| Abordagem | O que entra no contrato do manifesto | Gatilho medível | Custo e quem paga | Alternativa descartada |
 |---|---|---|---|---|
 | DDD tradicional | Linguagem compartilhada e fronteira explícita convertidas em nome canônico e contrato de módulo | Mesmo termo com dois significados em casos de uso diferentes | Reunião de nomeação e contrato testado; paga o dono do módulo | Modelo rico por dogma: custo de descoberta sem regra nova |
 | DDD-lite | Agregado só com invariante nomeada; persistência direta quando não há troca | Invariante que muda em dois casos de uso | Um teste e um dono; paga quem edita a regra | Repositório por agregado: interface sem troca real |
@@ -1213,7 +1320,7 @@ tornou obrigatória.
 | Monólito modular | Módulo com dono, transação única, fronteira fiscalizada, verificação em segundos | Linha de base: nenhum gatilho necessário | Gate de fronteira e índice gerado; paga o time do módulo | Monólito sem fronteira: dívida que some do diff |
 | SOA | Contrato formal e responsabilidade declarada | Contrato publicado com dono e versão | Governança; paga o integrador | Barramento central: decisão distante do módulo |
 
-### 2.2 O que a tese recusa e por quê
+### 2.2 O que o manifesto recusa e por quê
 
 Cada recusa nomeia o custo evitado, o contraexemplo que apareceria sem a recusa e a condição de
 saída. "Recusa" não significa proibição de discussão: significa que a forma não entra na linha de
@@ -1266,7 +1373,7 @@ aumenta os três custos e transfere para outras pessoas o custo da decisão. Cri
 | Extrair serviço | Exceção | ADR com escala, propriedade ou isolamento medidos e contrato versionado |
 | Renúncia a meio, idioma ou contexto padrão | Exceção | ADR com população afetada e alternativas descartadas |
 
-A combinação que a tese adota é: DDD-lite dá o vocabulário e a fronteira, Hexagonal-lite dá a
+A combinação que o manifesto adota é: DDD-lite dá o vocabulário e a fronteira, Hexagonal-lite dá a
 direção das setas e o orçamento de costuras, procedural e funcional dão o corpo do caso de uso,
 monólito modular dá a unidade de trabalho, e os dois pilares dão o critério de aceite. O resto é
 contexto de decisão, não mecanismo de execução.
@@ -1275,14 +1382,13 @@ contexto de decisão, não mecanismo de execução.
 
 [07 — Invariante de confiança](07-confianca.md) · [09 — Padrões criacionais](09-padroes-criacionais.md) · [16 — Adoção e limites](16-adocao-e-limites.md)
 
-
 ---
 
-<!-- source: tese/09-padroes-criacionais.md -->
+<!-- source: manifesto/09-padroes-criacionais.md -->
 
 # 09 — Padrões criacionais
 
-A criação entra na tese quando aparece no diff, tem dono, valida antes do efeito e não esconde
+A criação entra no manifesto quando aparece no diff, tem dono, valida antes do efeito e não esconde
 relógio, identidade ou aleatoriedade. Nenhum padrão entra por elegância. A forma canônica é o
 **builder possuído pelo composition root** quando há ordem, invariantes ou várias representações
 derivadas; para comando simples de poucos campos, uma **fábrica + root** basta e o dono continua
@@ -1347,14 +1453,13 @@ A forma estrutural que preserva o produto dessa construção está em
 
 [08 — Comparação](08-comparacao.md) · [10 — Padrões estruturais](10-padroes-estruturais.md) · [14 — Implementação](14-implementacao.md)
 
-
 ---
 
-<!-- source: tese/10-padroes-estruturais.md -->
+<!-- source: manifesto/10-padroes-estruturais.md -->
 
 # 10 — Padrões estruturais
 
-A estrutura da tese é uma árvore de dados com um único percurso, cercada por contratos. O
+A estrutura do manifesto é uma árvore de dados com um único percurso, cercada por contratos. O
 **Composite de dados imutável** dá a forma; o adaptador dá a borda; o contrato público dá o nome;
 o registro de projeções dá as saídas. Hierarquia de classes não é mecanismo de estrutura aqui.
 
@@ -1403,14 +1508,13 @@ eventos está em [13-despacho-por-dado.md](13-despacho-por-dado.md).
 
 [09 — Padrões criacionais](09-padroes-criacionais.md) · [11 — Padrões comportamentais](11-padroes-comportamentais.md) · [12 — Construção como AST](12-construcao-como-ast.md)
 
-
 ---
 
-<!-- source: tese/11-padroes-comportamentais.md -->
+<!-- source: manifesto/11-padroes-comportamentais.md -->
 
 # 11 — Padrões comportamentais
 
-Comportamento na tese precisa aparecer no contrato, na ordem de execução e na trilha. O que muda
+Comportamento no manifesto precisa aparecer no contrato, na ordem de execução e na trilha. O que muda
 deve mudar no diff. A variação não vira classe, herança ou assinatura escondida: vira entrada de
 tabela ligada pelo composition root a uma função pura.
 
@@ -1461,16 +1565,15 @@ vêm depois porque só pagam quando há árvore e várias saídas. Memento vem p
 O mecanismo unificado está em [13-despacho-por-dado.md](13-despacho-por-dado.md): quatro tabelas,
 um registro de funções e um único `run()`. A árvore percorrida por essas projeções está em
 [12-construcao-como-ast.md](12-construcao-como-ast.md); a prova comparativa, em
-[05-evento-e-projecao.md](exemplos/comparativos/05-evento-e-projecao.md).
+[05-evento-e-projecao.md](../exemplos/comparativos/05-evento-e-projecao.md).
 
 ---
 
 [10 — Padrões estruturais](10-padroes-estruturais.md) · [12 — Construção como AST](12-construcao-como-ast.md) · [13 — Despacho por dado](13-despacho-por-dado.md)
 
-
 ---
 
-<!-- source: tese/12-construcao-como-ast.md -->
+<!-- source: manifesto/12-construcao-como-ast.md -->
 
 # 12 — Construção como AST
 
@@ -1486,8 +1589,8 @@ leitura. A AST não reduz custo por si: ela troca um valor simples por um contra
 walker e uma bateria de projeções.
 
 A investida completa, com as cinco linguagens e o mesmo comportamento observável, está em
-[03-composite-de-dados.md](exemplos/comparativos/03-composite-de-dados.md) e
-[05-evento-e-projecao.md](exemplos/comparativos/05-evento-e-projecao.md).
+[03-composite-de-dados.md](../exemplos/comparativos/03-composite-de-dados.md) e
+[05-evento-e-projecao.md](../exemplos/comparativos/05-evento-e-projecao.md).
 
 ## 1. Schema canônico `domain-ast/1`
 
@@ -1591,10 +1694,9 @@ gate de conteúdo são detalhados em [14-implementacao.md](14-implementacao.md).
 
 [11 — Padrões comportamentais](11-padroes-comportamentais.md) · [13 — Despacho por dado](13-despacho-por-dado.md) · [14 — Implementação](14-implementacao.md)
 
-
 ---
 
-<!-- source: tese/13-despacho-por-dado.md -->
+<!-- source: manifesto/13-despacho-por-dado.md -->
 
 # 13 — Despacho por dado
 
@@ -1607,8 +1709,8 @@ explicável com auditoria, integração entre módulos ou pipeline de guardas co
 CRUD direto permanece como função nomeada; o kernel é **opt-in**, não obrigação universal.
 
 A forma comparada em cinco linguagens está em
-[04-despacho-por-dado.md](exemplos/comparativos/04-despacho-por-dado.md); a emissão e a projeção
-derivada, em [05-evento-e-projecao.md](exemplos/comparativos/05-evento-e-projecao.md).
+[04-despacho-por-dado.md](../exemplos/comparativos/04-despacho-por-dado.md); a emissão e a projeção
+derivada, em [05-evento-e-projecao.md](../exemplos/comparativos/05-evento-e-projecao.md).
 
 ## 1. Quatro tabelas canônicas
 
@@ -1722,18 +1824,17 @@ confirmação. A fronteira de confiança está em [07-confianca.md](07-confianca
 
 [12 — Construção como AST](12-construcao-como-ast.md) · [14 — Implementação](14-implementacao.md) · [19 — Catálogo de gates](19-catalogo-de-gates.md)
 
-
 ---
 
-<!-- source: tese/14-implementacao.md -->
+<!-- source: manifesto/14-implementacao.md -->
 
 # 14 — Implementação
 
-A implementação é a parte da tese que o agente executa e o gate verifica. Nenhum item deste capítulo
+A implementação é a parte do manifesto que o agente executa e o gate verifica. Nenhum item deste capítulo
 depende de disciplina oral: cada um vira schema, comando, erro estruturado ou arquivo gerado.
 A norma dos exemplos, incluindo a superfície `run.sh` e os gates, está em
 [00-contrato-exemplos.md](00-contrato-exemplos.md); a superfície viva está em
-[exemplos/README.md](exemplos/README.md).
+[exemplos/README.md](../exemplos/README.md).
 
 ## 1. Erro estruturado e códigos de saída
 
@@ -1758,7 +1859,7 @@ aceita repetição ou vírgula; forma por espaço não existe. Varredura global 
 termina com `0`. A saída longa é orçada e declara `included`, `dropped` e `reason`; `--brief` é o
 padrão e reduz custo de contexto sem remover informação necessária para teclado, leitor de tela ou
 escala de texto. A prova comparativa está em
-[01-contrato-minimo.md](exemplos/comparativos/01-contrato-minimo.md).
+[01-contrato-minimo.md](../exemplos/comparativos/01-contrato-minimo.md).
 
 ## 2. Tipos, schemas e fronteiras de dados
 
@@ -1806,7 +1907,7 @@ Ator em golden aparece só como rótulo curto fixo sob política selada (`actorH
 identidade, e-mail ou identificador pessoal; `event_id` é hash canônico determinístico, não dado de
 pessoa. Saída grande vira `sha256` mais seed e fixture mínima, sem corpo integral. Golden nunca
 entra no `ctx`; diverge só com mudança intencional de contrato, acompanhada de ADR ligada ao diff.
-A prova está em [06-segredos-e-golden.md](exemplos/comparativos/06-segredos-e-golden.md).
+A prova está em [06-segredos-e-golden.md](../exemplos/comparativos/06-segredos-e-golden.md).
 
 Cada `golden/<módulo>/<verbo>.json` tem um sidecar `golden/<módulo>/<verbo>.meta.json`, gerado pelo
 mesmo `repo gen`, com exatamente oito chaves nesta ordem: `format`, `generator`, `module`, `verb`,
@@ -1851,17 +1952,16 @@ O teste de remoção é o que impede cerimônia. A especificação do ciclo est�
 
 [13 — Despacho por dado](13-despacho-por-dado.md) · [15 — Medição](15-medicao.md) · [16 — Adoção e limites](16-adocao-e-limites.md)
 
-
 ---
 
-<!-- source: tese/15-medicao.md -->
+<!-- source: manifesto/15-medicao.md -->
 
 # 15 — Medição
 
 Medição existe para responder se a arquitetura tornou o próximo passo correto mais barato de
-descobrir, executar e provar. Nenhum número publicado nesta tese é estimado ou autorrelatado: cada
-valor em [`medicoes.jsonl`](exemplos/medicoes.jsonl) vem de uma execução registrada por
-[`medir.sh`](exemplos/medir.sh) sobre as implementações em [`exemplos/README.md`](exemplos/README.md).
+descobrir, executar e provar. Nenhum número publicado neste manifesto é estimado ou autorrelatado: cada
+valor em [`medicoes.jsonl`](../exemplos/medicoes.jsonl) vem de uma execução registrada por
+[`medir.sh`](../exemplos/medir.sh) sobre as implementações em [`exemplos/README.md`](../exemplos/README.md).
 O agregador falha se um `measure` devolver `status` diferente de `pass`, `tests` igual a zero,
 `gates` abaixo de 14 ou um literal detectável em `tests`, `assertions` ou `gates`.
 
@@ -1910,12 +2010,12 @@ atribuída à linguagem.
 | Não medir | Razão |
 |---|---|
 | Tamanho bruto de prompt como proxy de qualidade | Um prompt curto e ambíguo exige mais rodadas que um prompt longo com contrato e teste certos. |
-| Número escrito à mão em `run.sh` | Não é evidência de execução; o agregador o rejeita e a tese o descarta. |
+| Número escrito à mão em `run.sh` | Não é evidência de execução; o agregador o rejeita e o manifesto o descarta. |
 | Cobertura como prova de universalidade | Cobertura não pergunta quem é excluído nem substitui uso com tecnologia assistiva. |
 | Gate verde sem teste de remoção | Gate que não muda diff ou custo é cerimônia. |
-| Autorrelato de ganho de produtividade | Não é observável, não reproduz e não entra na tese. |
+| Autorrelato de ganho de produtividade | Não é observável, não reproduz e não entra no manifesto. |
 | Benchmark isolado fora do runner | Não reflete teste, verificação e golden juntos; muda a base de comparação. |
-| Números de uma execução anterior reutilizados em outro capítulo | A tese exige execução real registrada pelo agregador. |
+| Números de uma execução anterior reutilizados em outro capítulo | O manifesto exige execução real registrada pelo agregador. |
 
 A medição não concede selo de universalidade nem de segurança. Ela informa decisão; a pergunta de
 exclusão e as fronteiras de confiança são respondidas no contrato.
@@ -1923,7 +2023,7 @@ exclusão e as fronteiras de confiança são respondidas no contrato.
 ## 4. Reprodução
 
 ```bash
-cd tese/exemplos
+cd exemplos
 ./medir.sh
 ```
 
@@ -1935,42 +2035,90 @@ contagens, acrescenta `source_lines` e `module_bytes` e imprime uma tabela. A ta
 
 | Sistema | Linguagem | Status | Testes | Asserções | Gates | Linhas | Bytes de módulo | Tempo (ms) | Runner |
 |---|---|---|---|---|---|---|---|---|---|
-| [01-faturamento](exemplos/sistemas/01-faturamento/README.md) | rust | pass | 9 | 30 | 15 | 532 | 4073 | 690 | native |
-| [01-faturamento](exemplos/sistemas/01-faturamento/README.md) | typescript | pass | 3 | 35 | 15 | 385 | 3826 | 735 | native |
-| [01-faturamento](exemplos/sistemas/01-faturamento/README.md) | go | pass | 4 | 23 | 15 | 465 | 3911 | 21469 | podman |
-| [01-faturamento](exemplos/sistemas/01-faturamento/README.md) | php | pass | 3 | 30 | 15 | 383 | 4015 | 1372 | podman |
-| [01-faturamento](exemplos/sistemas/01-faturamento/README.md) | java | pass | 3 | 31 | 15 | 376 | 3971 | 5868 | podman |
-| [02-pagamentos](exemplos/sistemas/02-pagamentos/README.md) | rust | pass | 6 | 8 | 15 | 574 | 3920 | 272 | native |
-| [02-pagamentos](exemplos/sistemas/02-pagamentos/README.md) | typescript | pass | 5 | 12 | 15 | 305 | 3907 | 469 | native |
-| [02-pagamentos](exemplos/sistemas/02-pagamentos/README.md) | go | pass | 5 | 9 | 15 | 322 | 3896 | 11808 | podman |
-| [02-pagamentos](exemplos/sistemas/02-pagamentos/README.md) | php | pass | 5 | 9 | 15 | 369 | 3839 | 872 | podman |
-| [02-pagamentos](exemplos/sistemas/02-pagamentos/README.md) | java | pass | 5 | 9 | 15 | 363 | 3856 | 2790 | podman |
-| [03-calculo-universal](exemplos/sistemas/03-calculo-universal/README.md) | rust | pass | 8 | 20 | 15 | 776 | 4410 | 277 | native |
-| [03-calculo-universal](exemplos/sistemas/03-calculo-universal/README.md) | typescript | pass | 8 | 23 | 15 | 385 | 4198 | 343 | native |
-| [03-calculo-universal](exemplos/sistemas/03-calculo-universal/README.md) | go | pass | 6 | 23 | 15 | 572 | 4211 | 6839 | podman |
-| [03-calculo-universal](exemplos/sistemas/03-calculo-universal/README.md) | php | pass | 8 | 26 | 15 | 530 | 4137 | 499 | podman |
-| [03-calculo-universal](exemplos/sistemas/03-calculo-universal/README.md) | java | pass | 8 | 28 | 15 | 629 | 4540 | 1449 | podman |
+| [01-faturamento](../exemplos/sistemas/01-faturamento/README.md) | rust | pass | 9 | 30 | 15 | 532 | 4073 | 690 | native |
+| [01-faturamento](../exemplos/sistemas/01-faturamento/README.md) | typescript | pass | 3 | 35 | 15 | 385 | 3826 | 735 | native |
+| [01-faturamento](../exemplos/sistemas/01-faturamento/README.md) | go | pass | 4 | 23 | 15 | 465 | 3911 | 21469 | podman |
+| [01-faturamento](../exemplos/sistemas/01-faturamento/README.md) | php | pass | 3 | 30 | 15 | 383 | 4015 | 1372 | podman |
+| [01-faturamento](../exemplos/sistemas/01-faturamento/README.md) | java | pass | 3 | 31 | 15 | 376 | 3971 | 5868 | podman |
+| [02-pagamentos](../exemplos/sistemas/02-pagamentos/README.md) | rust | pass | 6 | 8 | 15 | 574 | 3920 | 272 | native |
+| [02-pagamentos](../exemplos/sistemas/02-pagamentos/README.md) | typescript | pass | 5 | 12 | 15 | 305 | 3907 | 469 | native |
+| [02-pagamentos](../exemplos/sistemas/02-pagamentos/README.md) | go | pass | 5 | 9 | 15 | 322 | 3896 | 11808 | podman |
+| [02-pagamentos](../exemplos/sistemas/02-pagamentos/README.md) | php | pass | 5 | 9 | 15 | 369 | 3839 | 872 | podman |
+| [02-pagamentos](../exemplos/sistemas/02-pagamentos/README.md) | java | pass | 5 | 9 | 15 | 363 | 3856 | 2790 | podman |
+| [03-calculo-universal](../exemplos/sistemas/03-calculo-universal/README.md) | rust | pass | 8 | 20 | 15 | 776 | 4410 | 277 | native |
+| [03-calculo-universal](../exemplos/sistemas/03-calculo-universal/README.md) | typescript | pass | 8 | 23 | 15 | 385 | 4198 | 343 | native |
+| [03-calculo-universal](../exemplos/sistemas/03-calculo-universal/README.md) | go | pass | 6 | 23 | 15 | 572 | 4211 | 6839 | podman |
+| [03-calculo-universal](../exemplos/sistemas/03-calculo-universal/README.md) | php | pass | 8 | 26 | 15 | 530 | 4137 | 499 | podman |
+| [03-calculo-universal](../exemplos/sistemas/03-calculo-universal/README.md) | java | pass | 8 | 28 | 15 | 629 | 4540 | 1449 | podman |
 
-Fonte dos resultados: [`medicoes.jsonl`](exemplos/medicoes.jsonl), gerado por
-[`medir.sh`](exemplos/medir.sh). A leitura dos exemplos comparativos e dos sistemas completos está
-em [`exemplos/README.md`](exemplos/README.md).
+Fonte dos resultados: [`medicoes.jsonl`](../exemplos/medicoes.jsonl), gerado por
+[`medir.sh`](../exemplos/medir.sh). A leitura dos exemplos comparativos e dos sistemas completos está
+em [`exemplos/README.md`](../exemplos/README.md).
 
 ---
 
 [14 — Implementação](14-implementacao.md) · [16 — Adoção e limites](16-adocao-e-limites.md) · [21 — Medição do agente](21-medicao-do-agente.md)
 
-
 ---
 
-<!-- source: tese/16-adocao-e-limites.md -->
+<!-- source: manifesto/16-adocao-e-limites.md -->
 
-# 16 — Adoção, decisões condicionais e limites honestos
+# 16 — Adoção e limites
 
 A adoção é incremental por decisão, não por reforma. Cada fase entrega um artefato verificável,
 estabelece a condição de saída antes da próxima e nomeia quem paga o custo. Nenhuma fase introduz
 gate órfão, camada global ou mecanismo que não mude diff, erro ou custo de contexto.
 
-## 1. Fases de adoção
+## 1. Três camadas de adoção
+
+Camada de adoção é escopo declarado de rigor, não selo de qualidade. Ela decide o que
+`repo verify --strict` exige no módulo e nada mais: artefato que aparece força o gate
+correspondente em qualquer camada. Sem declaração em `MODULE.md` (`adoption: core|system|critical`),
+vale `core`: o default é a afirmação mais fraca, não a licença mais ampla.
+
+| Camada de adoção | Caso de uso | Teto de evidência | Alvo de maturidade | Contraindicação |
+|---|---|---|---|---|
+| C1 Núcleo (`core`) | Script pessoal, protótipo, módulo único, biblioteca pequena, uma pessoa, erro barato | E0–E1; E2+ só se declarado, pago e com `evidence.semantic` | L1–L2 | Usuários externos, dado de pessoa, efeito consequente, segundo contribuidor, obrigação regulatória ou superfície de produto: a camada não é licença |
+| C2 Sistema (`system`) | Produto real, pequeno time, vários módulos, usuários externos, integração, dado de terceiros | E1–E2; E3 se declarado e pago | L3 | Custo de erro que exige auditoria, regulação, população vulnerável sem recrutamento possível ou contrato versionado entre times: suba para C3 ou declare `not_verified` |
+| C3 Crítico (`critical`) | Domínio regulado, infraestrutura crítica, biblioteca muito consumida, vida longa, vários times, população vulnerável, auditoria | E2–E4 conforme a afirmação | L4 | Protótipo, script, domínio instável, time sem dono por módulo ou sem capacidade de recrutar: a cerimônia custa mais que a falha |
+
+**C1 Núcleo exige** `MODULE.md` com dono, token e comandos; um caso de uso por verbo com teste
+colocalizado; erro com `reproduce`; índice e golden gerados, nunca editados à mão; resposta de
+exclusão no contrato, mesmo que a resposta seja "só integrador e operador". Gates obrigatórios:
+`manifest.valid`, `token.unique`, `surface.exports`, `test.located`, `commands.live`,
+`errors.structured`, `ctx.always_verifies`, `index.fresh`, `gen.only_path`, `verify.only_gate` e
+`determinism.injected`;
+`secrets.absent` quando há CLI e golden; `semantic.contract` quando há superfície de produto. Não
+exige fronteira entre módulos, despacho por dado, AST com replay, amostragem com pessoas nem
+auditoria.
+
+**C2 Sistema exige** C1 mais `boundary.imports`, `boundary.data` quando há dado,
+`dispatch.fail_loud` quando há variação, `semantic.exhaustive` quando há projeções e
+`evidence.semantic` quando há superfície de produto; liberação assinada quando há `not_verified` ou
+`waived`. Não exige estudo longitudinal, E3–E4 nem auditoria externa independente.
+
+**C3 Crítico exige** C2 mais `evidence.semantic` com nível E declarado quando há superfície de
+produto; E3+ com amostragem de [22](22-universalidade-em-produto.md) §8 quando a afirmação é sobre
+população; AST, trilha e replay quando o gatilho existe; plano adversarial, runbook, rollback e
+proveniência de dependência; liberação assinada em toda entrega. E4 só quando a afirmação exigir.
+
+As três camadas não substituem as duas escadas já existentes. Cada escada responde uma pergunta
+diferente:
+
+| Escada | Pergunta | Quem declara |
+|---|---|---|
+| C1–C3 | Quanto rigor eu adoto agora? | `MODULE.md`, campo `adoption` |
+| L0–L4 | Onde o módulo está hoje? | `repo verify` observa |
+| E0–E4 | O que posso afirmar sobre uso real? | Registro de evidência, no nível declarado |
+
+Regras que impedem a camada de virar escotilha:
+
+- artefato que aparece força o gate, mesmo em C1: segundo módulo força `boundary.*`; despacho força `dispatch.fail_loud`; superfície de produto força `semantic.contract` e `evidence.semantic`; afirmação E2+ força `evidence.semantic`;
+- rebaixar `adoption` no mesmo diff que removeria um gate exige decisão ligada ao diff e revisão do dono do gate;
+- `--strict` fiscaliza a camada declarada e imprime `not_run` com `{gate, required_at, reason}` para o que ficou acima dela; gate exigido pela superfície nunca entra em `not_run`;
+- `--self-test` não depende de camada: o par `bad`/`good` de cada gate é o mesmo em C1, C2 e C3.
+
+## 2. Fases de adoção
 
 | Fase | Dono | Artefato | Comando | Evidência de saída |
 |---|---|---|---|---|
@@ -1981,13 +2129,14 @@ gate órfão, camada global ou mecanismo que não mude diff, erro ou custo de co
 | 5. Despacho por dado | Dono do módulo, se houver variação | Quatro tabelas, `edge.in/out` como sequência, `unmatched.error`, cadeia terminal, listeners declarados | `repo run op=<id>` e `repo verify module=X` | `unmatched.operation` é o único código de operação ausente; dupla emissão não gera segundo efeito |
 | 6. AST e trilha | Dono da decisão, se houver gatilho | Schema `domain-ast/1`, política selada, projeções exaustivas, `hydrate` e `checkPolicy` | `repo replay module=X trace=<id>` | `policy.mismatch`, `ast.signature`, `ast.version` e PII barrado são testados |
 
-Critério de aceite de toda adoção: `repo verify module=X` verde duas vezes, teste de remoção
-executado para cada gate nova, medição vinda de execução real e produto gerado que responde em cada
-camada quem ficaria de fora. Universalidade não ganha fase própria: é construída nas fases 1 a 4.
+Critério de aceite de toda adoção: `repo verify module=X --strict` verde duas vezes na camada de
+adoção declarada, teste de remoção executado para cada gate nova, medição vinda de execução real e
+produto gerado que responde em cada camada de produto quem ficaria de fora. Universalidade não ganha
+fase própria: é construída nas fases 1 a 4.
 A oitava pergunta do agente sem memória — dado versus autoridade, quem valida o efeito e qual a
 proveniência do texto lido — é parte do critério da fase 2, não apêndice.
 
-## 2. Decisões condicionais
+## 3. Decisões condicionais
 
 Cada linha registra gatilho medido, decisão permitida, custo, quem paga e alternativa descartada.
 Uma decisão condicional sem gatilho observável não entra. Regra de conversão: sinal observável →
@@ -2011,7 +2160,7 @@ Toda ADR é uma página anexada ao diff: gatilho, evidência, alternativa testá
 consequência para integrador, operador e pessoa usuária, e quem paga. Decisão exigida sem arquivo no
 diff falha com código, caminho esperado e gatilho que a tornou obrigatória.
 
-## 3. Maturidade L0–L4 e o monólito transitório
+## 4. Maturidade L0–L4 e o monólito transitório
 
 | Nível | Estado observável | Comando de evidência | O que ainda não promete |
 |---|---|---|---|
@@ -2020,6 +2169,10 @@ diff falha com código, caminho esperado e gatilho que a tornou obrigatória.
 | L2 | Caso de uso por verbo, root, relógio/id injetados, teste colocalizado | `repo test module=X` verde duas vezes | Derivação e verificação de fronteira |
 | L3 | Gerador, índice, gates de fronteira, `ctx` orçado | `repo verify module=X` aponta arquivo e linha | Variação declarada e trilha reidratável |
 | L4 | Despacho por dado e AST com projeções exaustivas quando há gatilho | `repo run`, `repo replay` e matriz de projeções | Auditoria humana dispensável: nunca prometida |
+
+O perfil declarado fixa o alvo de rigor; este estado observado diz onde o módulo está. Um módulo C1
+pode chegar a L4, e um módulo C3 pode estar em L1: a camada é promessa de escopo, o nível é leitura
+do presente.
 
 O monólito clássico é forma transitória de L0 para L1: sem dono de contrato e sem fronteira
 fiscalizada, serve como ponto de partida, não como meta. A meta é o monólito modular: deploy único,
@@ -2045,9 +2198,9 @@ Cada extração acrescenta descoberta de contrato, superfície de falha, verific
 jurisdições operacionais. A ADR torna esse custo explícito e nomeia quem o paga; vai anexada ao
 diff que cria o serviço, não a um relatório posterior.
 
-## 4. Riscos e limites honestos
+## 5. Riscos e limites honestos
 
-| Limite | O que a tese não faz | Plano de verificação | Consequência prática |
+| Limite | O que o manifesto não faz | Plano de verificação | Consequência prática |
 |---|---|---|---|
 | Complexidade de domínio | Não a elimina nem substitui modelagem | Invariante nomeada, testada e revisada por especialista | Decisão e teste continuam exigindo dono |
 | Efeito consequente | Não substitui apreciação humana | Plano adversarial: ameaça, comando, resultado esperado, ADR quando muda fronteira; análise de permissões por requisição | Publicar, cobrar, apagar, alterar permissão e deploy exigem nome, `dry-run`, diff e confirmação; destino autoriza |
@@ -2059,7 +2212,7 @@ diff que cria o serviço, não a um relatório posterior.
 | Golden e índice | Não são verdade | `index.fresh` e `gen.only_path`; mudança intencional atualiza os dois com ADR | Derivados não viram segunda fonte de verdade |
 | Humanos e automação | Não substitui julgamento por cobertura automática | Amostragem registrada com participante, tarefa, tecnologia, divergência e decisão | Gate verde prova forma; resultado de uso precisa de pessoas |
 
-## 5. O que não copiar
+## 6. O que não copiar
 
 | Item | Por que não copiar | Critério para reconsiderar |
 |---|---|---|
@@ -2070,25 +2223,46 @@ diff que cria o serviço, não a um relatório posterior.
 | Aparelho de padrões por elegância | Mônada, hierarquia preventiva, cache mutável e Interpretador com laço acrescenta custo sem novo comportamento | Gatilho medido, contraexemplo e teste de remoção |
 | Auditoria humana dispensável por selo automático | Assinatura prova integridade de forma, não uso real nem autorização de efeito | Evidência de amostragem com pessoas e análise de permissões |
 
-A tese reduz o custo de encontrar, decidir e provar. Ela estreita o caminho para quem entra depois e
-obriga a decisão a aparecer no diff. O que continua fora dela continua sendo engenharia: modelar o
+O manifesto reduz o custo de encontrar, decidir e provar. Ele estreita o caminho para quem entra depois e
+obriga a decisão a aparecer no diff. O que continua fora dele continua sendo engenharia: modelar o
 domínio, autorizar efeito, verificar com pessoas e operar sistema distribuído.
 
 Os detalhes executáveis estão em [14-implementacao.md](14-implementacao.md); a base de medição, em
 [15-medicao.md](15-medicao.md); o vocabulário, em [17-glossario.md](17-glossario.md).
 
+## 7. Quando não usar
+
+O manifesto não é universal como selo de aplicabilidade. Universal é horizonte do produto; adoção é
+decisão econômica, não prova de lealdade.
+
+| Situação | Por que não | Alternativa |
+|---|---|---|
+| Protótipo, exploração ou script pessoal | Contrato, golden e ADR custam mais que a falha que evitam | Núcleo só: `MODULE.md` curto, erro com `reproduce`, teste colocalizado |
+| Domínio instável, contrato muda a cada semana | Golden e gates viram manutenção de algo que vai mudar | L0–L1; congele o contrato quando houver segundo consumidor |
+| Time pequeno sem dono por módulo | Não há quem pague a decisão; a cerimônia vira burocracia | Um módulo, um dono, sem catálogo completo |
+| Erro barato e feedback em segundos | A verificação já custa mais que o erro | Teste comum e revisão |
+| Sistema descartável ou de uma sessão | Nada a preservar; derivados e handoff não pagam | Nenhum gate do manifesto |
+| Não há como recrutar a população afetada nem especialista em tecnologia assistiva | `evidence.semantic` fica `not_verified`; não há selo | Declare E1, o dono da lacuna e o próximo comando |
+
+O caso oposto é o da adoção plena: domínio regulado ou de vida longa, vários contribuidores (humanos e
+agentes), erro caro e auditoria exigida. Mesmo aí a subida é por fase; cada fase estabelece a condição
+de saída antes da próxima. Adoção parcial é o default, não uma falha.
+
+O nível E é custo de adoção, não troféu: E2 exige especialista em AT; E3 exige pessoas, consentimento e
+baseline; E4 é longitudinal. Declare o nível atingido e não o ultrapasse sem evidência; nenhuma fase
+obriga E4.
+
 ---
 
 [15 — Medição](15-medicao.md) · [17 — Glossário](17-glossario.md) · [25 — Limites e verificação humana](25-limites-e-verificacao-humana.md)
 
-
 ---
 
-<!-- source: tese/17-glossario.md -->
+<!-- source: manifesto/17-glossario.md -->
 
 # 17 — Glossário
 
-Vocabulário canônico da tese. Um termo, uma definição, uma falha que ele evita, um mecanismo e um portal de verificação. Sinônimos informais são dívida de contexto: use estes nomes em manifesto, contrato, código, teste e comando.
+Vocabulário canônico do manifesto. Um termo, uma definição, uma falha que ele evita, um mecanismo e um portal de verificação. Sinônimos informais são dívida de contexto: use estes nomes em manifesto, contrato, código, teste e comando.
 
 | Termo | Falha sem ele | Mecanismo | Gate/erro | Origem |
 |---|---|---|---|---|
@@ -2100,8 +2274,9 @@ Vocabulário canônico da tese. Um termo, uma definição, uma falha que ele evi
 | ADR | Decisão se torna preferência oral e ninguém sabe por que a fronteira mudou | Página única ligada ao diff com gatilho, população, alternativa real, escolha, consequência e reavaliação | Decisão exigida sem arquivo no diff falha com caminho esperado | [05 — Ciclo de decisão](05-ciclo-de-decisao.md) e [18 — Decisões registradas](18-decisoes-registradas.md) |
 | Adaptador | Regra de negócio herda detalhe de tecnologia externa | Implementação concreta que traduz tecnologia para porta declarada | `boundary.imports` | [10 — Padrões estruturais](10-padroes-estruturais.md) |
 | Aleatoriedade | Teste flaky e golden incomparável | Efeito controlado por porta injetada, nunca chamado diretamente no caso de uso | `determinism.injected` | [14 — Implementação](14-implementacao.md) |
-| Arquitetura local-first | "Local" confundido com rejeição de rede e distribuição | Unidade local é o módulo; verificação é executável sem contexto compartilhado; verdade portável antes de qualquer transporte | Teste do agente sem memória em cinco arquivos | [01 — Tese](01-tese.md) |
+| Localidade de verificação | "Local" confundido com rejeição de rede e distribuição | Unidade local é o módulo; verificação é executável sem contexto compartilhado; verdade portável antes de qualquer transporte. Não significa offline, sincronização ou posse local de dados | Teste do agente sem memória em cinco arquivos | [01 — Manifesto](01-manifesto.md) |
 | AST | Caminho da construção perdido; replay recomputa com política errada | Árvore de dados imutável que guarda o caminho antes do valor | `ast.signature`, `ast.version` | [12 — Construção como AST](12-construcao-como-ast.md) |
+| Auto-teste dos gates | Gate aceita um artefato plausível e errado e ainda fica verde | Execução do par `bad`/`good` e da mutação de cada gate por `repo verify --self-test`; aceitar o `bad` reprova o gate | `verify --self-test` | [19](19-catalogo-de-gates.md) §6 |
 | `actorHash` | Ator real ou PII entra no golden e na trilha | Rótulo curto e fixo sob política selada, não valor reversível | `secrets.absent` | [07 — Invariante de confiança](07-confianca.md) |
 | `boundary.data` | Integração resolvida por SQL cru invisível ao AST | Gate que proíbe dado de módulo alheio dentro do papel de contrato e verifica SQL e ORM | Falha com tabela, arquivo, linha e dono | [14 — Implementação](14-implementacao.md) |
 | `boundary.imports` | Consumidor lê implementação alheia para saber o que existe | Gate que restringe importações ao papel de contrato público declarado | Falha com arquivo, linha e contrato publicado | [03 — Modelo de módulo](03-modelo-de-modulo.md) |
@@ -2109,18 +2284,29 @@ Vocabulário canônico da tese. Um termo, uma definição, uma falha que ele evi
 | `build()` | Objeto inválido chega ao efeito | Limite de validação da construção, com erro estruturado | `errors.structured` | [09 — Padrões criacionais](09-padroes-criacionais.md) |
 | Cadeia terminal | Pipeline termina sem resposta e o chamador reinventa o fim | Pipeline com passo final obrigatório; cadeia sem resposta é erro de manifesto | `dispatch.fail_loud` | [11 — Padrões comportamentais](11-padroes-comportamentais.md) |
 | Caso de uso | Operação nomeada por verbo sem dono nem prova | Unidade de mudança com entrada, regra, prova colocalizada e dono | `test.located` | [03 — Modelo de módulo](03-modelo-de-modulo.md) |
-| Custo de contexto | Pacote curto ambíguo parece barato e custa três voltas | Informação que o agente precisa carregar para encontrar, decidir e provar | `ctx.always_verifies` | [01 — Tese](01-tese.md) |
-| Decisão | "Jeito certo" depende de conversa | Segundo custo da tese: qual é o jeito certo de fazer isso aqui | ADR ligada ao diff | [01 — Tese](01-tese.md) |
+| Co-igual | Igualdade retórica é lida como paridade de mecanismo entre agente e pessoa | Os dois pilares têm o mesmo peso de julgamento; o primeiro mede o agente, o segundo o produto | Nenhum gate; critério de leitura | [00](00-resumo-executivo.md) |
+| Camada de adoção (C1–C3) | A complexidade plena é exigida desde o primeiro módulo e o projeto pequeno fica de fora | Escopo declarado em `MODULE.md` (`adoption`: `core`, `system` ou `critical`) que seleciona o que `--strict` exige; `core` é default e não reduz gate de superfície | `manifest.valid`; `--strict` | [16](16-adocao-e-limites.md) §1 |
+| Contrato de Fronteira | A operação diz o que faz, mas não o que aceita, garante, recusa, quem julga e o que não prova | Forma canônica por operação/invariante: identidade, forma, limites, evidência e oráculo; schema em `specs/` | `manifest.valid`; `repo verify module=X` | [04](04-contrato-e-cli.md) §1.1 |
+| Contraexemplo | O gate prova que importa, mas não que distingue, e o contrato só testa o sucesso | Fixture ou teste que deve falhar: `bad/` no auto-teste, `rejects[].test` no Contrato de Fronteira, `compile_fail` quando o tipo impede o caso errado | Par `bad`/`good`; `repo verify --self-test` | [19](19-catalogo-de-gates.md) §2 e [04](04-contrato-e-cli.md) §1.1 |
+| Oráculo | A evidência é julgada por quem a produziu | Quem pode discordar da afirmação: `derived` (teste), `expert` (domínio) ou `requester` (intenção), com referência opaca | `oracle` no Contrato de Fronteira | [04](04-contrato-e-cli.md) §1.1 |
+| Testemunha | A afirmação tem só prosa, nenhum caso que a sustente | Caso que passa e corresponde a `ensures`; o contraexemplo é o caso que deve falhar | `witness` no Contrato de Fronteira | [04](04-contrato-e-cli.md) §1.1 |
+| Duas leituras | A clareza é afirmada pelo autor do contrato | Duas pessoas derivam, só com o contrato, os mesmos aceites e recusas; divergência é ambiguidade medida | Revisão de contrato | [04](04-contrato-e-cli.md) §1.1 |
+| Golden de contrato | O único golden é o derivado da implementação, e o contrato herda seu erro | Exemplo do requisitante ou especialista com `oracle`, usado para refutar a implementação | `oracle` no Contrato de Fronteira | [04](04-contrato-e-cli.md) §3 |
+| Custo de contexto | Pacote curto ambíguo parece barato e custa três voltas | Informação que o agente precisa carregar para encontrar, decidir e provar | `ctx.always_verifies` | [01 — Manifesto](01-manifesto.md) |
+| Decisão | "Jeito certo" depende de conversa | Segundo custo do manifesto: qual é o jeito certo de fazer isso aqui | ADR ligada ao diff | [01 — Manifesto](01-manifesto.md) |
 | `determinism.injected` | Relógio, id ou aleatoriedade soltos tornam o golden instável | Gate que falha quando esses efeitos são usados diretamente no caso de uso | Erro com arquivo, linha e porta do dono | [14 — Implementação](14-implementacao.md) |
-| Descoberta | Agente varre o repositório e lê sob carga cognitiva reconstrói o mapa | Primeiro custo da tese: onde está a informação necessária | `index.fresh`, `ctx.always_verifies` | [01 — Tese](01-tese.md) |
+| Descoberta | Agente varre o repositório e lê sob carga cognitiva reconstrói o mapa | Primeiro custo do manifesto: onde está a informação necessária | `index.fresh`, `ctx.always_verifies` | [01 — Manifesto](01-manifesto.md) |
 | `dispatch.declared` | Operação executável fora do contrato surge sem aviso | Exigência de que toda operação executável conste em `operations`; fiscalizada pelo gate de fail-loud | `dispatch.fail_loud` | [13 — Despacho por dado](13-despacho-por-dado.md) e [19 — Catálogo de gates](19-catalogo-de-gates.md) |
 | `edge.in` / `edge.out` | Guardas e efeitos aplicados em ordem implícita | Ordem declarada de guardas e efeitos no entrypoint, antes e depois do handler | `dispatch.fail_loud` | [13 — Despacho por dado](13-despacho-por-dado.md) |
 | Envelope único | Saída muda de forma entre verbos e `--json` não parseia | Forma `{success, command, data?, error, warnings?}` de toda saída com `--json` | `--json 2>/dev/null` parseia | [04 — Contrato e CLI](04-contrato-e-cli.md) |
+| Ergonomia | "Intuitivo" e "simples" viram adjetivo sem tarefa, ator ou número | Custo do ator nomeado para chegar à ação correta na superfície nomeada: passos, ambiguidade, recuperação e adaptação imposta | `evidence.semantic`, `ctx.always_verifies`, `errors.structured` | [00](00-resumo-executivo.md) e [22](22-universalidade-em-produto.md) |
 | Erro estruturado | Agente volta a explorar depois de cada falha | Erro com `code`, `message`, `reproduce`, `hint?` e `retryable?`, sem valor sensível repetido | `errors.structured` | [04 — Contrato e CLI](04-contrato-e-cli.md) |
+| Evidência de exclusão (E0–E4) | Amostragem vira ADR assinada sem tarefa, baseline ou verificador externo | Registro `exclusion-evidence/1` com nível, estrato, tarefa, tecnologia assistiva, sucesso, tempo, erros, assistência, baseline, facilitador e `status` tri-estado | `evidence.semantic` | [22](22-universalidade-em-produto.md) §8 |
 | `event/1` | Evento publicado sem emissor, ordem ou consumidor | Schema declarado com emissor, `listeners` que referenciam `operation.id` e `order` | `dispatch.fail_loud` | [11 — Padrões comportamentais](11-padroes-comportamentais.md) |
 | `event_id = trace.signature` | Reemissão produz segundo efeito | Chave de idempotência derivada da assinatura da trilha quando há trilha; sem trilha, `sha256(canonical(op.id + input))`. Nunca evento duplicado | Golden de dupla emissão | [13 — Despacho por dado](13-despacho-por-dado.md) |
 | Exclusão | "Para todos" apaga necessidades específicas | Pergunta feita em cada camada: quem não consegue ler, ouvir, navegar, pagar ou recuperar por causa desta decisão | `semantic.contract`, amostragem com AT | [06 — Universalidade](06-universalidade.md) |
 | Fail-loud | Ação padrão silenciosa esconde operação não declarada | Falha explícita e acionável no lugar de fallback | `dispatch.fail_loud` com `unmatched.error` | [13 — Despacho por dado](13-despacho-por-dado.md) |
+| Gate | Regra escrita vira ritual verde e ninguém sabe o que ela provou | Verificação executável com sinal, erro, população, teto, contraexemplo e dono; `status` `pass`, `fail`, `not_verified` ou `waived` | `repo verify module=X` | [19](19-catalogo-de-gates.md) |
 | Golden | Snapshot vira verdade editada à mão | Derivação pequena e normalizada do contrato, sem timestamp, id gerado, caminho local ou PII | `gen.only_path`, `secrets.absent` | [14 — Implementação](14-implementacao.md) |
 | `gen.only_path` | Arquivo gerado é editado e contradiz o gerador | Gate que fiscaliza arquivos gerados e marcador | Falha com arquivo e marcador ausente | [14 — Implementação](14-implementacao.md) |
 | `hydrate(trace)` | Replay recomputa com política corrente e divergente | Reabertura da trilha que lê a política selada nela, verifica assinatura e schema e nunca recomputa com a política corrente | `policy.mismatch`, `ast.signature`, `ast.version` | [12 — Construção como AST](12-construcao-como-ast.md) |
@@ -2128,14 +2314,16 @@ Vocabulário canônico da tese. Um termo, uma definição, uma falha que ele evi
 | `index.fresh` | Índice desatualizado mente ao agente | Gate que falha quando o índice gerado diverge dos manifestos e contratos | Falha com hash e manifesto de origem | [14 — Implementação](14-implementacao.md) |
 | Invariante de confiança | Segurança vira terceiro pilar ou checklist | Condição dos dois pilares: linguagem é dado, contrato nomeia, adaptador valida, destino autoriza, proveniência é verificável | Fronteira em `invariants[]` ou ADR | [07 — Invariante de confiança](07-confianca.md) |
 | Kernel de despacho | Variação vira hierarquia e fluxo invisível | Conjunto mínimo de quatro tabelas, registro de funções e único `run()` | `dispatch.fail_loud` | [13 — Despacho por dado](13-despacho-por-dado.md) |
-| Manifesto | Papel de contrato e dono ficam implícitos | `MODULE.md` com front matter legível por máquina e prosa curta: dono, token, contratos, eventos, comandos e invariantes | `manifest.valid` | [04 — Contrato e CLI](04-contrato-e-cli.md) |
+| Liberação | Waiver ou não verificado passa como se fosse verde | Decisão assinada, não gate: ADR com nível E, riscos residuais, dono e validade quando há `not_verified` ou `waived` | ADR de liberação ligada ao diff | [05](05-ciclo-de-decisao.md) e [25](25-limites-e-verificacao-humana.md) |
+| Manifesto de módulo (`MODULE.md`) | Papel de contrato e dono ficam implícitos | `MODULE.md` com front matter legível por máquina e prosa curta: dono, token, contratos, eventos, comandos e invariantes | `manifest.valid` | [04 — Contrato e CLI](04-contrato-e-cli.md) |
+| MAIA | O conjunto é confundido com framework ou com a sigla antiga AIOA | Manifesto de Arquitetura Inclusiva para Agentes/IA: forma de trabalho, produto universal e confiança como condição | Nenhum gate; documento | [README](../README.md) |
 | Microsserviço | Extração sem evidência aumenta descoberta e observação | Exceção de linha de base com escala, propriedade, isolamento ou residência medidos e ADR ligada ao diff | ADR com custo operacional medido | [16 — Adoção e limites](16-adocao-e-limites.md) |
 | Migração | Esquema alheio é alterado sem dono | Operação nomeada, versionada e declarada que move esquema sem efeito colateral de leitura | `boundary.data` | [14 — Implementação](14-implementacao.md) |
 | Modelo de módulo | Unidade de trabalho vira pasta técnica global | Unidade com papel de contrato, caso de uso, mundo e prova | `boundary.imports`, `test.located` | [03 — Modelo de módulo](03-modelo-de-modulo.md) |
 | Monólito modular | Deploy único é confundido com ausência de fronteira | Linha de base: um deploy, transação única, módulos com dono e fronteiras fiscalizadas | `boundary.data`, `boundary.imports` | [08 — Comparação](08-comparacao.md) |
 | Nome canônico | Sinônimo vira dívida de contexto | Token único por par `(id, token)`, usado em contrato, código, rota, tabela, evento e teste | `token.unique` | [02 — Princípios de forma](02-principios.md) |
 | `op.id` | Operação não tem chave estável entre AST, CLI e registro | Identificador da operação na tabela `operations` e no registro de funções | `dispatch.fail_loud` | [13 — Despacho por dado](13-despacho-por-dado.md) |
-| Oito perguntas | Teste verifica conveniência de leitura e deixa passar autoridade imprópria | Critério canônico do agente sem memória: entrada, operação, testes, comando, dependências, meios, exclusão e fronteira de confiança | `repo ctx module=X --brief` em cinco arquivos | [01 — Tese](01-tese.md) |
+| Oito perguntas | Teste verifica conveniência de leitura e deixa passar autoridade imprópria | Critério canônico do agente sem memória: entrada, operação, testes, comando, dependências, meios, exclusão e custo de interação, fronteira de confiança | `repo ctx module=X --brief` em cinco arquivos | [01 — Manifesto](01-manifesto.md) |
 | Papel de contrato público | Consumidor lê implementação alheia para usar a superfície | Superfície estável que outros módulos e agentes podem usar sem contexto oculto | `surface.exports`, `boundary.imports` | [03 — Modelo de módulo](03-modelo-de-modulo.md) |
 | `policy.mismatch` | Replay usa política diferente da que produziu a trilha | Falha quando a política corrente diverge da política selada em `trace.policy` | Erro no root de replay | [12 — Construção como AST](12-construcao-como-ast.md) |
 | Política | Literal no caso de uso muda comportamento entre execuções | Conjunto de valores injetados no root e selados na trilha; nunca literal no caso de uso | `policy.mismatch`, `ast.signature` | [12 — Construção como AST](12-construcao-como-ast.md) |
@@ -2154,28 +2342,32 @@ Vocabulário canônico da tese. Um termo, uma definição, uma falha que ele evi
 | `secrets.absent` | Credencial ou PII entra em golden e `ctx` | Gate condicional com classes de valor, whitelist de token de domínio e `value_echoed:false` | Falha com arquivo e chave; dica nunca repete valor | [07 — Invariante de confiança](07-confianca.md) |
 | SemanticNode | Semântica decidida tarde no adaptador gera modo acessível paralelo | Nó público com `id`, `name`, `nature`, `value`, `lang`, `status?` e `alternative?` por mídia, com enums fechados | `semantic.contract` | [06 — Universalidade](06-universalidade.md) |
 | `semantic` | Superfície é fonte de verdade e diverge entre meios | Projeção-base da qual `json`, `summary`, `trace` e formas verbal, visual e CLI derivam | `semantic.exhaustive` | [06 — Universalidade](06-universalidade.md) |
+| Taxa de resposta executada | O manifesto registra muitas respostas de exclusão e nenhuma muda contrato, gerador ou golden | Respostas que mudaram contrato/gerador/golden divididas pelas registradas; zero em N significa teatro | Revisão de ADR e diff | [22](22-universalidade-em-produto.md) §8 |
+| Teto do gate | Uma pilha de verdes é lida como afirmação mais forte do que qualquer gate sustenta | Campo `not_proven` do registro: o que o gate não prova mesmo verde; a afirmação composta não excede o teto do mais fraco | `claim`/`not_proven` no relatório | [19](19-catalogo-de-gates.md) §1 |
 | Teste de remoção | Regra escrita vira ritual que ninguém mede | Execução com um gate desligado para provar que muda diff, erro, custo ou uso | Se não muda, gate sai | [05 — Ciclo de decisão](05-ciclo-de-decisao.md) |
-| Teste do agente sem memória | Módulo "pronto" depende de histórico que o agente não tem | Leitura em contexto limpo que responde as oito perguntas em cinco arquivos | `repo ctx module=X --brief` | [01 — Tese](01-tese.md) |
-| Custo até primeira edição correta | Razão em lote é confundida com o custo de uma única edição | `tokens_to_first_correct_edit` com `files_opened` e `turns` até a edição que passa `repo verify` | Sinal componente, não meta isolada | [01 — Tese](01-tese.md) e [21 — Medição do agente](21-medicao-do-agente.md) |
+| Teste do agente sem memória | Módulo "pronto" depende de histórico que o agente não tem | Leitura em contexto limpo que responde as oito perguntas em cinco arquivos | `repo ctx module=X --brief` | [01 — Manifesto](01-manifesto.md) |
+| Custo até primeira edição correta | Razão em lote é confundida com o custo de uma única edição | `tokens_to_first_correct_edit` com `files_opened` e `turns` até a edição que passa `repo verify` | Sinal componente, não meta isolada | [01 — Manifesto](01-manifesto.md) e [21 — Medição do agente](21-medicao-do-agente.md) |
 | Trilha | Evidência reaberta sem política selada produz resultado diferente | Evidência append-only com AST, resultado, política e assinatura | `ast.signature`, `policy.mismatch` | [12 — Construção como AST](12-construcao-como-ast.md) |
 | Universalidade por construção | Acessibilidade vira checklist final e adaptação posterior | Propriedade do produto gerado: a resposta sobre quem é excluído entra no contrato e no gerador | `semantic.contract`, `evidence.semantic`, amostragem com AT | [06 — Universalidade](06-universalidade.md) |
 | `unmatched.error` | Entrada não casada cai em ação padrão silenciosa | Classe normativa do erro de operação sem casamento; o código observável nos exemplos é `unmatched.operation` | `dispatch.fail_loud` com opções válidas | [13 — Despacho por dado](13-despacho-por-dado.md) e [20 — CLI e operação](20-cli-e-operacao.md) |
 | `unmatched.operation` | Exemplos e texto usam códigos diferentes para a mesma falha | Código observável do erro `unmatched.error` nos exemplos e envelopes | Envelope `fail` com opções válidas | [20 — CLI e operação](20-cli-e-operacao.md) |
-| Verificação | "Ficou certo" é opinião até o gate | Terceiro custo da tese: como sei que ficou certo | `repo verify module=X --strict` | [01 — Tese](01-tese.md) |
+| Verificação | "Ficou certo" é opinião até o gate | Terceiro custo do manifesto: como sei que ficou certo | `repo verify module=X --strict` | [01 — Manifesto](01-manifesto.md) |
+| Verificador externo | O autor da mudança julga a própria evidência e o resultado é circular | Quem aplica o critério não é o autor nem o agente: facilitador ou especialista com critério executável antes da sessão | `evidence.semantic` | [21](21-medicao-do-agente.md) §6 e [22](22-universalidade-em-produto.md) §8 |
+| `not_run` | Gate acima da camada some do relatório e a lacuna vira silêncio | Lista `{gate, required_at, reason}` impressa no relatório; gate exigido pela superfície nunca entra nela | `repo verify` | [19](19-catalogo-de-gates.md) §1 e [20](20-cli-e-operacao.md) §4 |
+| Waiver | Exceção temporária vira gate desligado e some do relatório | Exceção registrada em `MODULE.md` com dono, motivo, validade, risco residual e próximo comando; o achado permanece `waived` | `manifest.valid`; `--strict` não conta como `pass` | [04](04-contrato-e-cli.md) e [19](19-catalogo-de-gates.md) §6 |
 | Walker único | Cada projeção percorre a árvore e diverge | Um único percurso da AST usado por todas as projeções, com checagem de exaustividade | `semantic.exhaustive` | [10 — Padrões estruturais](10-padroes-estruturais.md) |
 
 ---
 
 [16 — Adoção e limites](16-adocao-e-limites.md) · [18 — Decisões registradas](18-decisoes-registradas.md) · [26 — Catálogo histórico](26-catalogo-historico.md)
 
-
 ---
 
-<!-- source: tese/18-decisoes-registradas.md -->
+<!-- source: manifesto/18-decisoes-registradas.md -->
 
 # 18 — Decisões registradas
 
-Este apêndice é o índice de decisões da tese. Uma decisão não é opinião: ela nomeia o gatilho,
+Este apêndice é o índice de decisões do manifesto. Uma decisão não é opinião: ela nomeia o gatilho,
 registra as alternativas que poderiam ser testadas, escolhe uma, paga o custo e deixa um comando
 que prova a escolha. Nenhuma afirmação normativa dos capítulos [00](00-resumo-executivo.md) a
 [17](17-glossario.md) depende de concordância; cada uma aponta para um mecanismo, um erro e uma
@@ -2194,7 +2386,7 @@ como gate operacional.
 | Custo | o que se paga com a escolha: arquivos, bytes, indireção, latência, trabalho operacional | A escolha parece gratuita |
 | Escolha | forma canônica única, com nome e mecanismo | Duas formas corretas passam a coexistir |
 | Consequência | erro evitado, comportamento observável e população beneficiada | Gate fica verde sem mudar resultado |
-| Arquivos afetados | caminhos concretos em `tese/` e nos artefatos que a decisão altera | A decisão não aparece no diff |
+| Arquivos afetados | caminhos concretos em `manifesto/` e nos artefatos que a decisão altera | A decisão não aparece no diff |
 | Comando de prova | comando executável que distingue a escolha da alternativa | A decisão não pode ser reaberta |
 
 Uma alternativa é testável quando existe um comando que a tornaria observável. "Poderia ser mais
@@ -2222,9 +2414,12 @@ a página viaja com o diff que a introduziu, não com um relatório posterior
 | D13 | Superfície importada de outro sistema | Nomes e códigos conhecidos de um CLI externo | Contrato próprio, conjunto fechado e matriz por verbo | Copiar quinze verbos, códigos e IDs sem prova | §13 |
 | D14 | Rastreabilidade histórica | Catálogo de 64 IDs sem valor operacional | Catálogo em 26 como rastreabilidade; linha de base permanece a matriz de 19 | Promover os 64 IDs a gates de `verify` | §15 |
 | D15 | Remapeamento documental | Fontes antigas e capítulos atuais com numeração divergente | Remapeamento explicado nesta página; nenhuma fonte anterior é citada como autoridade | Manter dupla numeração sem ponte | §16 |
-| D16 | Nomes dos doze princípios | Quatro nomes históricos não correspondem à lista normativa atual | A tese mantém os doze nomes de [02](02-principios.md) e registra os mecanismos que substituem os quatro nomes antigos | Adotar os nomes históricos como quinto princípio | §17 |
+| D16 | Nomes dos doze princípios | Quatro nomes históricos não correspondem à lista normativa atual | O manifesto mantém os doze nomes de [02](02-principios.md) e registra os mecanismos que substituem os quatro nomes antigos | Adotar os nomes históricos como quinto princípio | §17 |
 | D18 | Duas métricas de custo | `tokens por decisão correta` e custo até primeira edição correta medem grandezas distintas | Razão agregada em lote em [21](21-medicao-do-agente.md); grandeza de primeira edição com nome próprio | Fundir as duas métricas em uma só | §18 |
 | D17 | Latência como alvo | Loop de edição caro | Orçamento declarado por verbo; medição por `run.sh measure` | Promessa de desempenho sem medição | §19 |
+| D20 | Definição de gate | Verde binário lido como certificado | Gate com teto, contraexemplo, waiver e liberação separada | Mais gates ou mais prosa de limite | §21 |
+| D21 | Camadas de adoção | Aparato pleno exigido desde o primeiro módulo | Três camadas declaradas (`core`, `system`, `critical`) com `--strict` por camada | Um conjunto único para todos | §22 |
+| D22 | Contrato de Fronteira e camada operacional | Especificação, domínio e intenção ficam em prosa; o gate não distingue evidência de ficção nem conformidade de intenção | Contrato por operação com oráculo, testemunha, contraexemplo e teto; `specs/` normativo e `guideline/` consultivo | Mais prosa de limites e mais gates | §23 |
 
 ## 3. D01 — De 64 invariantes para 14 de base, condicionais e diferidos
 
@@ -2237,7 +2432,7 @@ a página viaja com o diff que a introduziu, não com um relatório posterior
 | Escolha | 14 gates de base em ordem fixa; condicionais `secrets.absent`, `semantic.contract`, `semantic.exhaustive` e `evidence.semantic` com gatilho próprio; demais IDs diferidos ou históricos. Nenhum ID entra em `verify` sem entry na matriz de [19](19-catalogo-de-gates.md). |
 | Consequência | `verify` passa a ter custo previsível e erro acionável por gate. Regra de domínio deixa de ser gate de forma e passa a exigir invariante nomeada e teste. |
 | Arquivos afetados | [02](02-principios.md), [04](04-contrato-e-cli.md), [05](05-ciclo-de-decisao.md), [17](17-glossario.md), [19](19-catalogo-de-gates.md). |
-| Comando de prova | `repo verify module=X` imprime os gates em ordem fixa; `./run.sh verify` imprime o envelope com a lista; `bash tese/validar.sh` checa os documentos. |
+| Comando de prova | `repo verify module=X` imprime os gates em ordem fixa; `./run.sh verify` imprime o envelope com a lista; `bash manifesto/validar.sh` checa os documentos. |
 
 O corte segue a regra de conversão: sinal observável → gate barato → erro com próximo passo →
 medição antes e depois. Gate que muda diff mas não reduz custo também sai; gate que reduz custo
@@ -2255,7 +2450,7 @@ para o time mas não muda a exclusão da população não ganha selo de universa
 | Escolha | Um deploy, módulos com dono e token, fronteira verificada dentro do mesmo processo; monólito clássico é estágio transitório de adoção, não destino. |
 | Consequência | `repo test module=X` e `repo verify module=X` curtos; mudança de contrato é serializada e fiscalizada; nenhuma jurisdição nova aparece por preferência estética. |
 | Arquivos afetados | [03](03-modelo-de-modulo.md), [08](08-comparacao.md), [16](16-adocao-e-limites.md). |
-| Comando de prova | `repo verify module=X` com `boundary.imports` e `boundary.data` verdes; teste do agente sem memória em poucos arquivos, conforme [01 — Tese](01-tese.md). |
+| Comando de prova | `repo verify module=X` com `boundary.imports` e `boundary.data` verdes; teste do agente sem memória em poucos arquivos, conforme [01 — Manifesto](01-manifesto.md). |
 
 ## 5. D03 — `a11y` renomeado para `semantic`
 
@@ -2368,7 +2563,7 @@ para o time mas não muda a exclusão da população não ganha selo de universa
 | Gatilho | Nomes de comandos, códigos de saída e IDs de invariantes de um sistema externo são tentadores por já serem conhecidos. |
 | Contexto | Um CLI externo tem dono, histórico e semântica próprios; copiar a superfície sem copiar as provas produz vocabulário órfão. |
 | Alternativas testáveis | Importar os quinze verbos e seus códigos e medir quantos têm matriz de aceite e golden; manter IDs históricos como gates e medir `verify`. Nenhum passa no teste de remoção. |
-| Custo | Matriz verbo × entrada × saída × erro × exit × estado em disco precisa ser escrita para cada verbo que entra; nomes são escolhidos pelo contrato da tese. |
+| Custo | Matriz verbo × entrada × saída × erro × exit × estado em disco precisa ser escrita para cada verbo que entra; nomes são escolhidos pelo contrato do manifesto. |
 | Escolha | Conjunto fechado próprio, exits `2, 3, 4, 5, 6, 7, 8, 70`, nenhum código `9` ou `101` importado; `commit.staged` não existe como operação de memória; `why` só é fechado dentro do protocolo condicional de [24](24-memoria-e-handoff.md); IDs órfãos não entram em `verify`. |
 | Consequência | Exit novo exige matriz de aceite e golden; dica nunca repete valor sensível; nenhum módulo herda poder de pertencer ao repositório. |
 | Arquivos afetados | [04](04-contrato-e-cli.md), [14](14-implementacao.md), [17](17-glossario.md), [20](20-cli-e-operacao.md), [24](24-memoria-e-handoff.md). |
@@ -2385,7 +2580,7 @@ para o time mas não muda a exclusão da população não ganha selo de universa
 | Escolha | [26 — Catálogo histórico](26-catalogo-historico.md) contém os 64 IDs e as reclassificações A/B/C como rastreabilidade. A matriz operacional permanece a de [19](19-catalogo-de-gates.md), na ordem fixa do contrato. |
 | Consequência | Nenhum ID histórico entra em `verify` sem entrar antes na matriz de 19; a consulta ao passado não altera o sinal de pronto. |
 | Arquivos afetados | [18](18-decisoes-registradas.md), [19](19-catalogo-de-gates.md), [26](26-catalogo-historico.md), [README](README.md). |
-| Comando de prova | `bash tese/validar.sh` confere a ordem dos 14 gates em 19; `repo verify module=X` imprime só os gates da matriz. |
+| Comando de prova | `bash manifesto/validar.sh` confere a ordem dos 14 gates em 19; `repo verify module=X` imprime só os gates da matriz. |
 
 ## 16. D15 — Remapeamento entre numerções
 
@@ -2398,7 +2593,7 @@ para o time mas não muda a exclusão da população não ganha selo de universa
 | Escolha | A seção 6 antiga, de inventário de invariantes, corresponde hoje a [26](26-catalogo-historico.md) e à matriz de [19](19-catalogo-de-gates.md) §2; o capítulo 19 antigo, de correções, corresponde a esta página de decisões; o catálogo de 64 IDs vive em [26](26-catalogo-historico.md). |
 | Consequência | A consulta histórica encontra o destino oficial; nenhum texto atual apresenta uma fonte anterior como autoridade normativa. |
 | Arquivos afetados | [18](18-decisoes-registradas.md), [19](19-catalogo-de-gates.md), [26](26-catalogo-historico.md), [README](README.md). |
-| Comando de prova | `bash tese/validar.sh` verifica links locais e a presença dos capítulos 00–26. |
+| Comando de prova | `bash manifesto/validar.sh` verifica links locais e a presença dos capítulos 00–26. |
 
 ## 17. D16 — Nomes dos doze princípios
 
@@ -2411,7 +2606,7 @@ para o time mas não muda a exclusão da população não ganha selo de universa
 | Escolha | A lista normativa continua sendo a de [02](02-principios.md). Baixo raio de explosão/reversibilidade sobrevive em derivado não é verdade, erro que ensina, fronteira de propriedade e no orçamento de `[3]` costuras; documentação como contexto executável em metadados legíveis por máquina, um caminho de ouro e verificação como especificação; sem magia em contrato público explícito, derivado não é verdade e `determinism.injected`; ordem e previsibilidade em comandos determinísticos, verificação como especificação e `dispatch.fail_loud`. |
 | Consequência | Nenhum quinto princípio surge por sinônimo; a busca por nome histórico encontra o mecanismo verificável. |
 | Arquivos afetados | [02](02-principios.md), [17](17-glossario.md), [18](18-decisoes-registradas.md), [26](26-catalogo-historico.md). |
-| Comando de prova | `bash tese/validar.sh` confere o enum de `nature` e a lista de capítulos; a tabela de doze linhas em 02 permanece intacta. |
+| Comando de prova | `bash manifesto/validar.sh` confere o enum de `nature` e a lista de capítulos; a tabela de doze linhas em 02 permanece intacta. |
 
 ## 18. D18 — Razão agregada e custo até primeira edição correta
 
@@ -2423,7 +2618,7 @@ para o time mas não muda a exclusão da população não ganha selo de universa
 | Custo | Dois nomes distintos no glossário, em [21](21-medicao-do-agente.md) e nos sinais componentes. |
 | Escolha | `tokens por decisão correta` é a razão agregada em lote, com fórmula em [21](21-medicao-do-agente.md) §1; `custo até primeira edição correta` é grandeza distinta, observada por `tokens_to_first_correct_edit`, `turns` e `files_opened`. |
 | Consequência | Nenhuma das duas é confundida com tamanho bruto de prompt ou com `medicoes.jsonl`, que mede sinais do runner. |
-| Arquivos afetados | [00](00-resumo-executivo.md), [01](01-tese.md), [15](15-medicao.md), [17](17-glossario.md), [21](21-medicao-do-agente.md). |
+| Arquivos afetados | [00](00-resumo-executivo.md), [01](01-manifesto.md), [15](15-medicao.md), [17](17-glossario.md), [21](21-medicao-do-agente.md). |
 | Comando de prova | A fórmula em [21](21-medicao-do-agente.md) §1 e a linha `agent-measure/1` com `ctx_bytes`, `turns` e `correct_decisions` separados. |
 
 ## 19. D17 — Latência como alvo declarado
@@ -2437,16 +2632,67 @@ para o time mas não muda a exclusão da população não ganha selo de universa
 | Escolha | Alvos de projeto: `ctx` abaixo de um segundo, `test` em segundos, `verify --strict` abaixo de um minuto, `index` em segundos e geração de caso de uso abaixo de um segundo. São alvos, não medições publicadas. |
 | Consequência | `./run.sh measure` publica `elapsed_ms` para teste + verificação + golden dentro do runner; `runner: native|podman` declara o custo de inicialização. |
 | Arquivos afetados | [02](02-principios.md), [04](04-contrato-e-cli.md), [14](14-implementacao.md), [15](15-medicao.md), [20](20-cli-e-operacao.md), [21](21-medicao-do-agente.md). |
-| Comando de prova | `./run.sh measure` e `cd tese/exemplos && ./medir.sh`; nenhum número de latência é copiado de execução anterior. |
+| Comando de prova | `./run.sh measure` e `cd exemplos && ./medir.sh`; nenhum número de latência é copiado de execução anterior. |
+
+## 20. D19 — Ergonomia como eixo transversal e evidência de exclusão em níveis
+
+| Campo | Registro |
+|---|---|
+| Gatilho | O pilar 2 tinha gates de artefato e peso retórico igual ao pilar 1, sem instrumento nem nível de maturidade. |
+| Contexto | Experiência humana não é executável como runner; sem protocolo, `evidence.semantic` verifica presença de ADR, não resultado. |
+| Alternativas testáveis | (a) criar terceiro pilar de ergonomia; (b) manter dois pilares e tratar ergonomia como condição binária; (c) tratar ergonomia como eixo transversal medido, com níveis E0–E4 e gate tri-estado. (a) duplica mecanismos dos dois pilares; (b) não distingue grau; (c) preserva dois pilares e dá instrumento ao segundo. |
+| Custo | Protocolo de amostragem, registro `exclusion-evidence/1`, níveis E0–E4, gate tri-estado e leitura de 00, 02, 06, 16, 17, 19, 21, 22, 25. |
+| Escolha | Dois pilares; segurança é condição, ergonomia é medida; E0–E4 em [22](22-universalidade-em-produto.md) §8; `evidence.semantic` é tri-estado e exige mutação no teste de remoção. |
+| Consequência | "Universal" sem nível E é afirmação não verificada; adoção parcial é declarada; nenhuma amostra prova "todos". |
+| Arquivos afetados | [00](00-resumo-executivo.md), [02](02-principios.md), [06](06-universalidade.md), [16](16-adocao-e-limites.md), [17](17-glossario.md), [19](19-catalogo-de-gates.md), [21](21-medicao-do-agente.md), [22](22-universalidade-em-produto.md), [25](25-limites-e-verificacao-humana.md), [README](../README.md). |
+| Comando de prova | `bash manifesto/validar.sh`; registro `exclusion-evidence/1` com `not_verified` não promove gate a verde. |
+
+## 21. D20 — Definição rigorosa de gate
+
+| Campo | Registro |
+|---|---|
+| Gatilho | Verde binário é lido como certificado, e um ADR bem escrito fecha o gate de evidência. |
+| Contexto | Agente, integrador e operador precisam saber o que cada verde prova, o que ele não prova e o que foi apenas exceção. |
+| Alternativas testáveis | (a) acrescentar mais gates e medir o tempo de `verify`; (b) manter o booleano e pedir mais prosa de limites; (c) declarar teto, contraexemplo, waiver e liberação. (a) aumenta cerimônia; (b) deixa o verde ambíguo; (c) mantém o catálogo e torna a diferença observável. |
+| Custo | Campos `claim`/`not_proven` no relatório, um par de fixtures por gate, auto-teste, waiver estruturado e ADR de liberação quando há pendência. |
+| Escolha | Gate tem teto e contraexemplo; `waived` e `not_verified` nunca são `pass` em `--strict`; waiver vive em `MODULE.md` com validade; liberação é ADR, não gate; `repo verify --self-test` prova o par `bad`/`good` e a mutação. |
+| Consequência | Verde passa a significar observação no teto; o relatório termina com o não provado; um gate que aceita o `bad` falha o auto-teste. |
+| Arquivos afetados | [04](04-contrato-e-cli.md), [05](05-ciclo-de-decisao.md), [17](17-glossario.md), [19](19-catalogo-de-gates.md), [20](20-cli-e-operacao.md), [22](22-universalidade-em-produto.md), [25](25-limites-e-verificacao-humana.md). |
+| Comando de prova | `repo verify --self-test`; `repo verify module=X --strict` com waiver ativo deve dar não zero; `bash manifesto/validar.sh`. |
+
+## 22. D21 — Três camadas de adoção
+
+| Campo | Registro |
+|---|---|
+| Gatilho | O manifesto exige o aparato pleno desde o primeiro módulo; projeto pequeno não tem porta, e projeto grande não distingue o mínimo do pleno. |
+| Contexto | Um único conjunto de exigências trata script pessoal e sistema regulado como se tivessem o mesmo custo de erro; a barreira vira exclusão de quem adota. |
+| Alternativas testáveis | (a) um conjunto pleno para todos e medir adoção; (b) nenhum conjunto e medir regressão de garantia; (c) três camadas declaradas com `--strict` por camada. (a) exclui projeto pequeno; (b) perde a disciplina; (c) mantém o teto e reduz a porta. |
+| Custo | Um campo em `MODULE.md`, uma tabela de gates por camada, `data.not_run` no relatório e a regra de que superfície força gate acima da camada. |
+| Escolha | C1 Núcleo, C2 Sistema e C3 Crítico; default `core`; `--strict` fiscaliza a camada; artefato que aparece força o gate; rebaixar no diff que precisa do gate é decisão ligada ao diff. |
+| Consequência | Projeto pequeno usa o núcleo sem se dizer universal; projeto grande sobe sem perder gates; gate acima da camada é visível, nunca silencioso. |
+| Arquivos afetados | [04](04-contrato-e-cli.md), [05](05-ciclo-de-decisao.md), [16](16-adocao-e-limites.md), [17](17-glossario.md), [19](19-catalogo-de-gates.md), [20](20-cli-e-operacao.md), [22](22-universalidade-em-produto.md), [25](25-limites-e-verificacao-humana.md), [README](../README.md). |
+| Comando de prova | `repo verify module=X --strict` em módulo C1 sem superfície não falha por gate de C2/C3 e imprime `data.not_run`; com superfície de produto, falha se `semantic.contract` faltar; `bash manifesto/validar.sh`. |
+
+## 23. D22 — Contrato de Fronteira e camada operacional
+
+| Campo | Registro |
+|---|---|
+| Gatilho | Ambiguidade de especificação, julgamento de domínio e intenção continuam caros; um gate verde não distingue evidência de ficção. |
+| Contexto | knudge resolve ambiguidade de corpus por asserção atômica, normalização, dedup e relações explícitas; ADR-004 mostra o token grep-friendly; Verus mostra requires/ensures e o custo de uma spec fraca; a filosofia de função pede nome, retorno e dependências. |
+| Alternativas testáveis | (a) acrescentar gates e prosa e medir o tempo de verify; (b) exigir só ADR e medir quantas ambiguidades ela resolve; (c) um Contrato de Fronteira por operação, com specs normativas e guideline consultivo. (a) aumenta cerimônia sem oráculo; (b) registra julgamento sem testemunha; (c) mantém o catálogo e dá a cada afirmação um oráculo e um caso que deve falhar. |
+| Custo | Um template por operação/invariante, três schemas em `specs/`, sessões de oráculo expert/requester, testes negativos (`runtime` e `compile_fail`) e manutenção do guideline. |
+| Escolha | Contrato de Fronteira em [04](04-contrato-e-cli.md) §1.1; `specs/` normativo com JSON Schema; `guideline/` consultivo; oráculo `derived`, `expert` ou `requester`; `rejects` com `effect: none` e teste; teto obrigatório. |
+| Consequência | Afirmação acima do teto do oráculo fica `not_verified`; ambiguidade ganha teste de duas leituras; domínio e intenção passam a ter oráculo nomeado; nenhum gate novo. |
+| Arquivos afetados | [03](03-modelo-de-modulo.md), [04](04-contrato-e-cli.md), [05](05-ciclo-de-decisao.md), [17](17-glossario.md), [19](19-catalogo-de-gates.md), [README](../README.md), [specs](../specs/README.md), [guideline](../guideline/README.md). |
+| Comando de prova | `bash manifesto/validar.sh`; `repo verify --self-test`; `python3 -m json.tool specs/*.json`. |
 
 ---
 
 [05 — Ciclo de decisão](05-ciclo-de-decisao.md) · [19 — Catálogo de gates](19-catalogo-de-gates.md) · [20 — CLI e operação](20-cli-e-operacao.md)
 
-
 ---
 
-<!-- source: tese/19-catalogo-de-gates.md -->
+<!-- source: manifesto/19-catalogo-de-gates.md -->
 
 # 19 — Catálogo de gates
 
@@ -2467,6 +2713,44 @@ Nenhum ID de catálogo histórico entra em `verify` sem constar aqui; a decisão
 | População beneficiada | Quem deixa de ser excluído nesta camada — agente, integrador, operador ou pessoa que usa o produto |
 | Comando de prova | Como observar o gate verde e a falha |
 | Teste de remoção | O que muda quando o gate é desligado por um run isolado |
+
+### Anatomia de um gate
+
+Gate não é booleano e verde não é certificado. O registro de `verify` é
+`{id, status, claim, not_proven, file, line, hint, ms}`:
+
+| Campo | Regra |
+|---|---|
+| `claim` | Uma frase: a invariante observada neste artefato |
+| `not_proven` | O que nenhuma execução deste gate prova, mesmo verde; texto do catálogo, não do autor do diff |
+| `status` | Conjunto fechado: `pass`, `fail`, `not_verified`, `waived` |
+| `file`, `line` | Obrigatórios quando `status` é `fail` e a origem é localizável; `null` caso contrário |
+| `hint` | Próximo passo acionável, sem repetir valor sensível |
+| `ms` | Tempo medido do gate |
+
+`not_verified` só existe em gate de evidência. `waived` existe em qualquer gate, mantém o achado no
+relatório e nunca conta como `pass` em `--strict`. O relatório termina com a lista dos `not_proven`
+distintos: a afirmação composta não excede o teto do gate mais fraco que a sustenta.
+
+Três estágios, um só comando:
+
+| Estágio | Gates | Status possível | Como encerra |
+|---|---|---|---|
+| Forma | 14 de base, `secrets.absent`, `semantic.contract`, `semantic.exhaustive` | `pass`, `fail`, `waived` | Correção ou waiver registrado |
+| Evidência | `evidence.semantic` | `pass`, `fail`, `not_verified`, `waived` | Nível E declarado, ou não verificado com dono |
+| Liberação | Nenhum gate: é decisão | `accepted`, `refused` | ADR de liberação com dono, riscos residuais e validade |
+
+A liberação não é gate: risco assumido não se automatiza. Ela é exigida quando o relatório tem
+`not_verified` ou `waived` ([05 — Ciclo de decisão](05-ciclo-de-decisao.md)).
+
+O conjunto obrigatório por camada de adoção está em [16](16-adocao-e-limites.md) §1. `--strict`
+fiscaliza a camada declarada; gates acima dela aparecem em `data.not_run` com motivo e nunca como
+`pass`.
+
+O Contrato de Fronteira de [04](04-contrato-e-cli.md) §1.1 é a fonte de `claim` e `not_proven`;
+`token.unique` inclui token ausente de artefato obrigatório, `test.located` inclui testemunha e
+contraexemplo, e `errors.structured` inclui recusa nomeada com efeito nenhum. Nenhum gate novo: o
+sinal existente fica mais estrito.
 
 Gate que não muda diff, erro ou custo no teste de remoção sai da matriz. Gate de universalidade não
 ganha valor ao virar checklist: a pergunta de exclusão precisa alterar contrato e gerador
@@ -2490,6 +2774,11 @@ ganha valor ao virar checklist: a pergunta de exclusão precisa alterar contrato
 | 12 | `determinism.injected` | `now()`, `rand()`, `new`, `resolve()`, `Instance()` ou SQL direto no caso de uso | Caso de uso na linha da chamada | Golden e trilha deixam de mudar entre execuções | Quem compara resultados, reexecuta replay ou integra em paralelo | `repo verify module=X`; `repo replay module=X trace=<id>` | Sem ele, teste passa uma vez e falha na próxima; raiz do caso de uso some no diff |
 | 13 | `errors.structured` | Erro sem `code`, `message` ou `reproduce` | Ponto de emissão do erro | Agente deixa de voltar a explorar depois da falha | Operador, leitor de erro em outro idioma, usuário de leitor de tela | `repo run op=desconhecida --json 2>/dev/null` | Sem ele, erro diz "falhou" sem próximo passo e a mesma decisão é refeita |
 | 14 | `dispatch.fail_loud` | Operação não declarada; pipeline sem passo terminal; evento sem emissor, listener ou ordem | Manifesto ou registro de funções na entrada ausente | Ação padrão silenciosa deixa de mascarar decisão não tomada | Integrador, operador, pessoa que depende de efeito previsível | `repo run op=desconhecida`; `repo verify module=X` | Sem ele, comando passivo-agressivo vira fato e cadeia engole pedido sem resposta |
+
+Todo gate desta matriz traz, versionado com ele, um par de fixtures em
+`verify/fixtures/<gate>/`: `bad/` deve falhar e `good/` deve passar. O par não substitui o teste de
+remoção: remoção prova que o gate importa; o par prova que ele distingue um artefato plausível e
+errado de um correto. Gate sem par não entra na matriz.
 
 **Reconciliação de `root.owned`.** `determinism.injected` é o gate 12 e permanece o 12. Ele inclui,
 sem criar um décimo quinto gate de base, a proibição explícita de `new`, `resolve()` e
@@ -2515,6 +2804,8 @@ comparáveis entre módulos e linguagens porque o gate *n* é sempre o mesmo.
 | População beneficiada | Operador, pessoa cuja identidade apareceria em log, integrador que reproduz o snapshot |
 | Comando de prova | `repo verify module=X`; `./run.sh verify` com CLI e golden presentes |
 | Teste de remoção | Injetar e-mail e token falsos em cópia do `.json` ou do `.meta.json`: com o gate ativo `verify` falha; desligado, os 14 de base permanecem verdes. A falha registra `value_echoed:false`. |
+| Teto | Prova classes de valor no golden, no sidecar e no `ctx`; não prova ausência de segredo no repositório inteiro. |
+| Contraexemplo | E-mail e token falsos no par devem falhar com `value_echoed:false`; sem eles, o gate não distingue redação de omissão. |
 
 O gate casa padrões de valor, não nomes legítimos de domínio (`billing.invoice`, `contract_schema`,
 `input_fingerprint`). Sidecar fora das oito chaves prescritas, `input_fingerprint` fora de
@@ -2533,11 +2824,52 @@ amostragem com pessoas continua necessária
 |---|---|---|---|---|---|---|
 | `semantic.contract` | Nó com significado sem `id`, `name`, `nature`, `value`, `lang`; mídia sem `alternative`; estado representado só por cor, ícone ou posição; operação sem contrato de meio | Contrato público no nó; produto gerado no elemento | Decisão deixa de ser tomada no adaptador, onde não aparece no diff | Leitor de tela, teclado, ampliação, voz, pessoa em outro idioma | `./run.sh demo`; `repo verify module=X` | Sem ele, `aria-label` fora da ordem de foco passa e a operação existe só por ponteiro |
 | `semantic.exhaustive` | `kind` novo sem projetor; projeção que reconstrói regra em vez de ler a AST selada; `summary`, `json`, `trace`, `visual`, `voice` ou `cli` divergentes de `semantic` | Registro de projeções na entrada ausente | Várias saídas deixam de divergir na primeira mudança de contrato | Integrador, operador que usa CLI, pessoa que usa voz ou visualização | `./run.sh demo` comparado entre projeções; `repo verify module=X` | Sem ele, nova saída é implementada sem contrato e a divergência só aparece no produto |
-| `evidence.semantic` | Mudança de fronteira de uso sem evidência de amostragem: tarefa, participantes, tecnologia assistiva, divergência e decisão resultante ligadas ao diff | ADR ligada ao diff; registro de evidência referenciado | Achado de uso real deixa de ser tratado como relatório separado | Populações que usam NVDA, VoiceOver, TalkBack, Braille, teclado alternativo e ampliador | `repo verify module=X`; evidência citada na ADR do diff | Sem ele, gate fica verde e o produto continua excluindo quem a amostragem identificou |
+| `evidence.semantic` | Registro de evidência ausente, incompleto, não pré-registrado, sem verificador externo ou sem baseline; `status` abaixo do nível E declarado | Registro `exclusion-evidence/1` no diff, com tarefa, estrato, AT, facilitador e `git_sha` | Achado de uso real deixa de ser tratado como relatório separado | Populações que usam NVDA, VoiceOver, TalkBack, Braille, teclado alternativo e ampliador | `repo verify module=X`; mutação com registro fabricado deve falhar | Sem ele, gate fica verde e o produto continua excluindo quem a amostragem identificou |
+
+Teto de cada gate de produto: `semantic.contract` prova que a decisão semântica está no contrato,
+não que a regra de domínio está correta; `semantic.exhaustive` prova que as projeções derivam da
+mesma AST, não que a AST expressa a intenção; `evidence.semantic` prova uso no nível E declarado,
+nunca "todos". Os três têm par `bad`/`good`; em `evidence.semantic`, o `bad` é um registro plausível
+sem sessão e a mutação deve resultar em `not_verified` ou `fail`.
 
 `evidence.semantic` não substitui pessoas: ele exige que o achado volta ao contrato e ao gerador
-quando muda a fronteira. A tese não prova uso real por todas as populações
+quando muda a fronteira. O manifesto não prova uso real por todas as populações
 ([25 — Limites e verificação humana](25-limites-e-verificacao-humana.md)).
+
+`evidence.semantic` é tri-estado: `pass`, `fail` ou `not_verified`. `not_verified` nunca é verde e
+carrega dono e próximo comando. O teste de remoção inclui mutação: fabricar um registro plausível sem
+sessão; se o gate passar, o gate é fraco. Nível E0–E4 e protocolo em [22](22-universalidade-em-produto.md) §8. `semantic.contract` e `semantic.exhaustive` medem forma do produto; `evidence.semantic` mede o resultado declarado e é o único tri-estado.
+
+**Dono, versão e mudança.** Cada gate tem dono: o dono do módulo responde pela aplicação; o dono da
+ferramenta, pela regra global. O catálogo tem `catalog_version`, impressa no relatório, e é
+versionado com o manifesto que o publica: mudança de sinal, erro ou estado de gate é decisão
+registrada em [18](18-decisoes-registradas.md), com teste de remoção e mutação. Gate não sai em
+silêncio: segue `active → deprecated → removed`, com `deprecated_at`, `replaced_by` e `removed_at`;
+enquanto deprecado, continua rodando e o relatório emite aviso em `warnings[]`. Falso positivo ou
+negativo se contesta com contraexemplo executável, nunca com desligamento silencioso.
+
+**Waiver.** Waiver não desliga o gate: o achado continua no relatório como `waived`, com dono,
+motivo, validade e risco residual declarados em `MODULE.md`. Waiver vencido, sem dono ou de gate
+fora do catálogo falha `manifest.valid`. `manifest.valid` e `verify.only_gate` não aceitam waiver:
+eles validam o próprio waiver e o único sinal de pronto. `--strict` não trata waiver como verde, e
+waiver de `evidence.semantic` não eleva nível E.
+
+**Auto-teste dos gates.** `repo verify --self-test` roda o par `bad`/`good` e a mutação de cada
+gate. Um gate que aceita o `bad` falha o auto-teste e não pode ser usado para afirmar módulo pronto.
+
+**Independência.** O verificador lê o artefato selado por caminho próprio; não reusa a função que
+gerou o artefato. Reuso da projeção do gerador é erro de modo comum: o gate concorda com o bug.
+
+**Canário adversarial.** Em diff que muda fronteira, uma revisão amostrada tenta passar o gate sem
+resolver o problema. Sucesso vira fixture `bad` e o gate é corrigido antes do merge; o autor do diff
+não executa o próprio canário.
+
+**Nenhum gate é afrouxado no diff que precisa dele.** Mudança de gate e mudança do artefato
+fiscalizado no mesmo diff exigem revisão do dono do gate, separada do autor.
+
+**Métricas do catálogo.** Waivers ativos e sua idade, sobrevivência à mutação, canários bem-sucedidos
+e idade de `not_verified` são medidas sobre o processo. Nenhuma vira gate por si: elas apontam onde
+a revisão humana está pagando o que o gate deveria pagar.
 
 ## 5. Critério de entrada e saída
 
@@ -2546,29 +2878,34 @@ quando muda a fronteira. A tese não prova uso real por todas as populações
 | O sinal muda quando a regra é violada? | Não: é opinião |
 | O erro diz arquivo, linha e próximo passo? | Não: é ruído de contexto |
 | Com o gate desligado, diff, erro ou custo mudam? | Não: é cerimônia; remova |
-| Alguém deixa de ser excluído nesta camada? | Não: o gate prova forma, não resultado |
+| Alguém deixa de ser excluído nesta camada, a que custo de interação? | Não: o gate prova forma, não resultado |
 | Quem ganha poder com o gate, e o texto lido é dado ou autoridade? | Se o texto não mudar contrato ou permissão, é texto de segurança, não fronteira |
+| Existe contraexemplo versionado que o gate reprova? | Não: o gate não distingue evidência de ficção |
+| O teto de afirmação está declarado? | Não: verde será lido como certificado |
+| Dono e versão do gate estão nomeados? | Não: ninguém responde por falso positivo |
+| Há waiver ativo? | Sim: não conta como verde em `--strict`; exige dono, motivo, validade e risco residual |
 
-Um gate novo entra com cinco artefatos: sinal observável, erro acionável, população beneficiada,
-teste de remoção e medição de linha de base. A sequência é sinal → gate barato → erro com próximo
-passo → medição antes e depois ([02 — Princípios de forma](02-principios.md)). A decisão que cria o
-gate é registrada em [18](18-decisoes-registradas.md) e viaja com o diff.
+Um gate novo entra com oito artefatos: sinal observável, erro acionável, população beneficiada,
+teste de remoção, medição de linha de base, contraexemplo versionado, teto de afirmação e
+dono/versão. A sequência é sinal → gate barato → erro com próximo passo → medição antes e depois
+([02 — Princípios de forma](02-principios.md)). A decisão que cria o gate é registrada em
+[18](18-decisoes-registradas.md) e viaja com o diff; gate que estoura o orçamento de 60 s de
+`verify --strict` é fundido ou condicional, nunca aceito por acúmulo.
 
 ---
 
 [04 — Contrato e CLI](04-contrato-e-cli.md) · [18 — Decisões registradas](18-decisoes-registradas.md) · [20 — CLI e operação](20-cli-e-operacao.md)
 
-
 ---
 
-<!-- source: tese/20-cli-e-operacao.md -->
+<!-- source: manifesto/20-cli-e-operacao.md -->
 
 # 20 — CLI e operação
 
-`repo` é a superfície de máquina da tese e a superfície de operação do módulo. Um agente em contexto
+`repo` é a superfície de máquina do manifesto e a superfície de operação do módulo. Um agente em contexto
 limpo, um operador em terminal simples e uma pessoa usando leitor de tela leem o mesmo contrato:
 nome estável, entrada declarada, saída orçada, erro acionável e comando de prova
-([04 — Contrato e CLI](04-contrato-e-cli.md), [14 — Implementação](14-implementacao.md)). A tese
+([04 — Contrato e CLI](04-contrato-e-cli.md), [14 — Implementação](14-implementacao.md)). O manifesto
 não oferece uma segunda interface para "modo humano": a mesma verdade é percebida e operada por
 teclado, CLI, voz e projeção visual, derivada de `semantic`
 ([06 — Universalidade](06-universalidade.md)).
@@ -2591,7 +2928,7 @@ sistema por familiaridade ([18 — Decisões registradas](18-decisoes-registrada
 | `repo index [--all]` | Manifestos ordenados por `(id, token)`; `--all` para varredura global | `manifestsHash` e entradas por módulo; `data.index` | Escopo ausente sem `--all` (`2`), manifesto ausente (`3`) | `0`, `2`, `3` | Grava `index.json`; nenhum manifesto é editado |
 | `repo ctx module=X [--brief\|--full-content]` | `module`, orçamento, opção de revelação; conjuntos fechados | Pacote ordenado que termina com `repo verify module=X`; `included`, `dropped`, `reason` | Módulo fora do conjunto (`2`), orçamento impossível (`2`) | `0`, `2` | Nenhum; golden nunca entra no pacote, sidecar nunca entra |
 | `repo test module=X` | `module` declarado | Resumo de testes com nomes comportamentais; logs em `stderr` | Módulo desconhecido (`3`); falha de teste é sinal do runner, nunca promovida a "pronto" | `0`, `3` | Nenhum; pronto só com `verify` |
-| `repo verify module=X [--all] [--strict]` | `module` ou `--all`; gates em ordem fixa | Envelope com lista acumulada `{id,status,file,line,hint,ms}`; lote com `{processed, failed, errors[]}` | Gate falho com arquivo, linha e dica; variedade global sem `--all` (`2`) | `0`, `2`; com `--strict`, `failed > 0` dá não zero | Nenhum; relatório é dado, não verdade |
+| `repo verify module=X [--all\|--self-test] [--strict]` | `module` ou `--all`; `--self-test` roda o par `bad`/`good` e a mutação dos gates; gates em ordem fixa | Envelope com lista acumulada `{id,status,claim,not_proven,file,line,hint,ms}`, `catalog_version`, `adoption`, `data.not_run`, `data.waivers` e resumo por status; lote com `{processed, failed, errors[]}` | Gate falho com arquivo, linha e dica; `not_verified` com dono e próximo comando; variedade global sem `--all` (`2`) | `0`, `2`; com `--strict`, qualquer gate exigido pela camada que não seja `pass` dá não zero | Nenhum; relatório é dado, não verdade |
 | `repo run op=<id> [--projection <kind>] [--dry-run]` | `op.id` do registro fechado; projeção de conjunto fechado; preferências do root | Projeção `semantic` por padrão; `json`, `summary`, `trace`, `visual`, `voice` ou `cli` derivadas | `unmatched.error` com código observável `unmatched.operation` (`2`); schema (`8`) | `0`, `2`, `8` | Nenhum sem efeito declarado; efeito consequente exige `dry-run` com diff e confirmação |
 | `repo replay module=X trace=<id>` | Trilha selada com política assinada | Resultado reidratado comparado a golden normalizado | `policy.mismatch` (`4`), `ast.signature` (`8`), `ast.version` (`8`) | `0`, `4`, `8` | Nenhum; auditoria é projeção da trilha, não nova porta por omissão |
 | `./run.sh all\|test\|verify\|demo\|golden\|measure` | Subcomandos fixos da superfície de máquina dos exemplos | `all`: testes + verificação + demonstração; `demo`: `semantic`; `golden`: payload `.json`; `measure`: envelope de medição | Gate falho, comando ausente ou golden divergente | `0` ou não zero | `measure` lê derivados; nenhum subcomando imprime sidecar |
@@ -2612,7 +2949,7 @@ Quando o erro vai para humano, `lang` acompanha a superfície e o estado aparece
 Hierarquia de busca, em ordem: manifesto/token → AST ou símbolo → grep exato → semântica → pergunta
 ao humano como último recurso. Busca semântica primeiro desloca decisão para o modelo e aumenta
 voltas; a pergunta de exclusão não é etapa da busca, é resposta no contrato
-([01 — Tese](01-tese.md), [02 — Princípios de forma](02-principios.md)).
+([01 — Manifesto](01-manifesto.md), [02 — Princípios de forma](02-principios.md)).
 
 ## 3. Conjuntos fechados e sugestão
 
@@ -2639,9 +2976,10 @@ destino continua autorizando a operação por requisição
 Entrada com mais de um item devolve `{processed, failed, errors[]}` em schema fechado:
 `processed` conta sucessos, `failed` conta falhas e `errors[]` repete o erro estruturado de cada
 item com o identificador do item. Nenhum `except`, `catch` ou ramo de "melhor esforço" transforma
-trabalho parcial em sucesso. `repo verify --strict` falha com `failed > 0`; sem `--strict`, o
-relatório ainda expõe `failed` e `errors[]`, mas o exit pode ser `0` para inspeção. O modo estrito
-é decisão de operação, não afrouxamento de contrato.
+trabalho parcial em sucesso. `repo verify --strict` falha com qualquer gate exigido pela camada declarada que não seja `pass`: `fail`, `not_verified` ou `waived`. Gate acima da camada aparece em `data.not_run` e não faz `--strict` falhar, salvo se a superfície ou a afirmação E o exigir. Sem `--strict`, o relatório expõe `summary: {pass, fail, not_verified, waived}` e o exit pode ser `0` para inspeção. `failed` conta só `fail`; os outros estados têm contador próprio e nunca são somados a `pass`. O modo estrito é decisão de operação, não afrouxamento de contrato.
+
+`repo verify --self-test` não verifica módulo: roda o par `bad`/`good` e a mutação de cada gate;
+exit `0` só quando todo `bad` falha e todo `good` passa.
 
 | Situação | `processed` | `failed` | `--strict` | Consequência |
 |---|---|---|---|---|
@@ -2649,6 +2987,8 @@ relatório ainda expõe `failed` e `errors[]`, mas o exit pode ser `0` para insp
 | Um item com schema inválido | n−1 | `1` | não zero | Erro com `code`, `reproduce` e identificador do item |
 | Um item sem autorização no destino | n−1 | `1` | não zero | Efeito não acontece; destino autoriza por requisição |
 | Exceção capturada para "continuar" | não reportada | não reportada | — | Proibido: falha mascarada é pior que falha explícita |
+| Waiver ativo | n | `0` | não zero | Achado permanece `waived`; dono, validade e risco residual no relatório |
+| Evidência não verificada | n | `0` | não zero | `not_verified` com dono e próximo comando |
 
 ## 5. Latência-alvo e medição
 
@@ -2715,22 +3055,27 @@ dispara, a página permanece anexada ao diff que a introduziu, não a um relató
 
 [04 — Contrato e CLI](04-contrato-e-cli.md) · [18 — Decisões registradas](18-decisoes-registradas.md) · [19 — Catálogo de gates](19-catalogo-de-gates.md)
 
-
 ---
 
-<!-- source: tese/21-medicao-do-agente.md -->
+<!-- source: manifesto/21-medicao-do-agente.md -->
 
 # 21 — Medição do agente
 
-A métrica-modelo da tese é **tokens por decisão correta**: custo de contexto dividido pelas decisões
+A métrica-modelo do manifesto é **tokens por decisão correta**: custo de contexto dividido pelas decisões
 corretas no mesmo conjunto de tarefas. Um pacote de 2.000 tokens com contrato, caso de uso e prova
 certos pode ser mais barato que um pacote de 300 tokens ambíguo que exige três voltas
-([01 — Tese](01-tese.md), [15 — Medição](15-medicao.md)). A razão mede o agente; o resultado gerado
+([01 — Manifesto](01-manifesto.md), [15 — Medição](15-medicao.md)). A razão mede o agente; o resultado gerado
 continua sendo julgado por quem lê, integra, opera e usa o produto com tecnologia assistiva.
+
+Uma decisão que exclui população nomeada não é correta, mesmo que passe nos demais critérios. Quando a
+tarefa toca superfície de produto, a resposta de exclusão e o custo de interação são decisões nomeadas
+do dataset, com o protocolo de [22](22-universalidade-em-produto.md) §8.
+
+Uma decisão que contraria o `ensures` do Contrato de Fronteira também não é correta: passar em `verify` não a torna aceita pelo oráculo da intenção.
 
 
 `custo até primeira edição correta` é grandeza distinta da razão: observa `tokens_to_first_correct_edit`,
-`files_opened` e `turns` até a primeira edição que passa `repo verify`, sem dividir por decisões em lote.
+`files_opened` e `turns` até a primeira edição que passa `repo verify` e satisfaz o `ensures` declarado, sem dividir por decisões em lote.
 As duas grandezas não se substituem; a razão agregada em lote é a métrica-modelo, e o custo até
 primeira edição correta é sinal componente que explica por que um pacote maior pode ser mais barato
 ([18 — Decisões registradas](18-decisoes-registradas.md) §18).
@@ -2761,7 +3106,7 @@ Os custos do teste do agente sem memória continuam separados: descoberta (`file
 fronteira de confiança, dado versus autoridade e poder sobre efeito —, verificada por erro
 estruturado e fronteira declarada. Nenhuma é meta isolada: otimizar uma à custa de exclusão invalida
 o resultado
-([01 — Tese](01-tese.md), [18 — Decisões registradas](18-decisoes-registradas.md) §2).
+([01 — Manifesto](01-manifesto.md), [18 — Decisões registradas](18-decisoes-registradas.md) §2).
 
 ## 2. Sinais componentes
 
@@ -2777,7 +3122,7 @@ o resultado
 `runner`, `source_lines` e `module_bytes` para as quinze implementações dos exemplos
 ([15 — Medição](15-medicao.md)). Ele **não** mede tokens, decisões corretas, voltas nem
 `files_opened`: é instrumento de sinais componentes do runner, não a razão completa. Publicar a
-razão a partir dessas linhas seria falsificar a métrica-modelo. A tese não contém valor numérico para
+razão a partir dessas linhas seria falsificar a métrica-modelo. O manifesto não contém valor numérico para
 tokens por decisão correta até que o protocolo desta seção seja executado.
 
 ## 3. Dataset de tarefas fixas
@@ -2787,7 +3132,7 @@ tokens por decisão correta até que o protocolo desta seção seja executado.
 | `task_id` | Identificador estável por tarefa; nunca muda entre execuções |
 | `family` | Família da tarefa: contrato mínimo, builder com validação, composite com projeções, despacho com fail-loud, golden sem segredo |
 | `prompt` | Texto fixo, versionado, sem pista de solução e sem referência a arquivo fora do pacote |
-| `correct_decisions` | Lista nomeada de decisões com critério verificável por `repo verify` e asserções |
+| `correct_decisions` | Decisões corretas segundo o critério da tarefa, julgadas por `repo verify` e por asserções nomeadas, não por autorrelato; inclui a resposta de exclusão quando a tarefa toca superfície de produto | Dataset fechado |
 | `baseline` | Commit fixado do repositório medido; `git_sha` registrado |
 | `image_digest` | Digest da imagem quando há contêiner; `native` quando não há |
 | `expected_files` | Arquivos que a solução deve tocar, usados para contar raio de explosão sem exigir uma única forma de código |
@@ -2826,7 +3171,7 @@ grande vira `sha256` mais seed. Nenhum campo de autorrelato — "senti que ficou
 |---|---|
 | `medicoes.jsonl` mede custo de teste, verificação e golden por linguagem | Verdadeiro, com `runner` declarado |
 | `medicoes.jsonl` mede tokens por decisão correta | Falso; não há tokens nem decisões no arquivo |
-| A tese publica um valor medido de tokens por decisão correta | Falso até execução do instrumento descrito aqui |
+| O manifesto publica um valor medido de tokens por decisão correta | Falso até execução do instrumento descrito aqui |
 | A razão é a métrica-modelo do primeiro pilar | Verdadeiro como critério; a medição é obtida por protocolo, não por estimativa |
 | Menos `ctx_bytes` sempre melhora o resultado | Falso; pacote curto ambíguo aumenta `turns` e pode reduzir `correct_decisions` |
 
@@ -2860,23 +3205,24 @@ execução, e a correção é registrada — nunca aplicada ao resultado já pub
 | Cobertura como universalidade | Cobertura não pergunta quem fica de fora nem substitui uso com tecnologia assistiva |
 | Gate verde sem teste de remoção | Gate que não muda diff ou custo é cerimônia |
 | Autorrelato de produtividade | Não é observável nem reproduzível |
-| Número de uma execução anterior | A tese exige execução real registrada no mesmo `git_sha` |
+| Número de uma execução anterior | O manifesto exige execução real registrada no mesmo `git_sha` |
 | Razão com `output_tokens: null` publicada como tokens | A conversão por `ctx_bytes / 4` é aproximação declarada, não contagem |
 | Melhor de várias execuções como resultado único | Esconde variância e incentiva flake |
 | Amostragem com pessoas substituída por contador | Nenhum sinal de agente prova uso real por populações |
+| Sucesso de tarefa sem baseline | Não mostra melhora; pode ser dificuldade da tarefa |
+| Contagem de nós semânticos como universalidade | Mede artefato, não uso |
 
 ---
 
-[01 — Tese](01-tese.md) · [15 — Medição](15-medicao.md) · [18 — Decisões registradas](18-decisoes-registradas.md)
-
+[01 — Manifesto](01-manifesto.md) · [15 — Medição](15-medicao.md) · [18 — Decisões registradas](18-decisoes-registradas.md)
 
 ---
 
-<!-- source: tese/22-universalidade-em-produto.md -->
+<!-- source: manifesto/22-universalidade-em-produto.md -->
 
 # 22 — Universalidade em produto
 
-Universal, nesta tese, é sempre situado por camada. Não é selo, não é projeção paralela, não é plano
+Universal, neste manifesto, é sempre situado por camada. Não é selo, não é projeção paralela, não é plano
 de comunicação: é a resposta executada à pergunta "quem fica de fora por esta decisão, nesta camada,
 para esta população?". A resposta muda contrato e gerador; quando só gera documento, a decisão ainda
 não virou arquitetura ([06 — Universalidade](06-universalidade.md),
@@ -3022,14 +3368,101 @@ decisão.
 perdido entre a descoberta e o código. Gate verde sem amostragem é forma, não resultado
 ([25 — Limites e verificação humana](25-limites-e-verificacao-humana.md)).
 
+## 8. Protocolo de evidência
+
+Forma verificável não é resultado verificado. Este protocolo dá ao pilar 2 o mesmo contrato epistêmico
+que [21](21-medicao-do-agente.md) dá ao pilar 1: tarefa fixa, critério antes da execução, verificador
+externo, linha de base, variância e recusa de publicar o que não foi medido. O instrumento muda: aqui,
+pessoas e tecnologia assistiva; ali, runner e contador.
+
+### 8.1 Níveis de evidência
+
+| Nível | Instrumento | Evidência mínima | O que ainda não prova |
+|---|---|---|---|
+| E0 | Nenhum | Sem superfície de produto | Nada sobre uso |
+| E1 | Automação | `SemanticNode`, projeções exaustivas, contraste, alvos, foco, ordem e `lang` | Que uma pessoa consegue operar |
+| E2 | Especialista em tecnologia assistiva | Tarefa fixa com NVDA/VoiceOver/TalkBack, divergência registrada e dono do achado | Diversidade de corpos e contextos |
+| E3 | Pessoas afetadas | Dataset pré-registrado, estrato nomeado, facilitador externo, sucesso/tempo/erros/assistência, baseline, mediana e variância | Generalização além da amostra |
+| E4 | Estudo longitudinal | Estratos múltiplos, reexecução em releases, delta publicado e achados reabertos | Que "todos" conseguem; nenhuma amostra prova isso |
+
+`verify` declara o nível atingido, não o desejado. E1 é honesto se dito; chamar E1 de universal não é.
+
+### 8.2 Dataset de tarefas
+
+As regras são as de [21](21-medicao-do-agente.md) §3, porque a armadilha é a mesma:
+
+- `task_id` estável, `layer`, `population`, `means`, `prompt` fixo e versionado;
+- sucesso definido antes da sessão por asserção observável, não por impressão do facilitador;
+- nenhuma tarefa criada depois de ver o resultado; nenhuma descartada depois de falhar;
+- tarefas que dependem de julgamento estético não entram;
+- baseline fixado por versão e `git_sha`; mesma tarefa e, quando possível, mesma pessoa.
+
+### 8.3 Registro `exclusion-evidence/1`
+
+```json
+{"schema":"exclusion-evidence/1","task_id":"checkout/teclado-01","layer":"produto-final","population":"motor","assistive_tech":"NVDA 2025.1 + Chrome 150","level":"E3","success":true,"time_ms":0,"errors":0,"assistance_needed":0,"steps_added":0,"barrier_codes":["focus_lost"],"baseline":{"version":"<sha>","success":false},"facilitator":"<id>","git_sha":"<sha>","consent_ref":"<opaco>","status":"pass","notes":null}
+```
+
+Sem PII: participante é código, consentimento fica fora do repositório e entra só como referência
+opaca. `status` é `pass`, `fail` ou `not_verified`; `barrier_codes` usa conjunto fechado por camada,
+como `nature`.
+
+### 8.4 Gate tri-estado
+
+`evidence.semantic` deixa de verificar presença de ADR e passa a verificar qualidade de registro:
+
+- `pass`: registro completo e compatível com o nível E declarado; E2+ exige verificador externo, E3+ exige baseline e delta que sobrevive à variância;
+- `fail`: exclusão observada e não resolvida;
+- `not_verified`: sem registro ou amostra insuficiente para o nível declarado.
+
+`--strict` exige `pass` no nível E declarado; o modo normal imprime `not_verified` com dono e próximo
+comando. Nenhum estado é promovido a verde por texto.
+
+`waived` não é quarto estado do registro: o waiver é do gate, e `evidence.semantic` com waiver
+continua `not_verified` para efeito de afirmação. Waiver ativo não eleva o nível E e aparece em
+`data.waivers` com dono, validade e risco residual.
+
+A camada de adoção não reduz o gate de produto: superfície de produto força `semantic.contract`,
+`semantic.exhaustive` e `evidence.semantic` mesmo em C1.
+
+### 8.5 Meta-métricas
+
+$$\text{taxa de resposta executada} = \frac{\text{respostas de exclusão que mudaram contrato, gerador ou golden}}{\text{respostas de exclusão registradas}}$$
+
+| Métrica | O que denuncia |
+|---|---|
+| Taxa de resposta executada | Muitas respostas e nenhum diff: o pilar virou prosa |
+| Taxa de reabertura | Achado de amostragem que não volta ao contrato em N commits |
+| Cobertura de estratos | Estrato declarado e nunca amostrado |
+| Assistência acrescentada | Passos extras, segunda senha ou modo separado impostos a quem usa |
+| Mutação do gate | Registro plausível sem sessão que passa em `evidence.semantic`: gate fraco |
+| Registros sem facilitador independente | Evidência julgada pelo próprio autor; o critério não é independente |
+| Waiver de evidência | Waiver ativo, vencido ou sem dono: a evidência foi substituída por exceção |
+
+### 8.6 Desenho amostral
+
+| Decisão | Regra |
+|---|---|
+| Estrato | Nomeado pela camada e pela barreira esperada; interseção conta como estrato, não como soma de três populações separadas |
+| Recrutamento | Por organização, comunidade ou contato direto com a população afetada; nunca só colegas. Registrar recusas quando houver consentimento para isso |
+| N | Declarado e justificado antes da sessão. Qualitativo: até saturação nomeada. Percentual: só com N que sustente a variância. O manifesto não fixa N universal |
+| Consentimento | Informado, fora do repositório, referência opaca, retirada a qualquer momento |
+| Divergência | Participante e facilitador discordam: registrar as duas leituras; sobre a experiência, prevalece a do participante; empate não vira sucesso |
+| Compensação | Declarada; não condiciona o resultado |
+
+### 8.7 Limites
+
+Nenhuma amostra prova "todos"; N pequeno produz achado qualitativo, não percentual; a amostra também
+exclui quem não foi recrutado; consentimento e compensação são obrigatórios; E4 é caro e não é exigido
+de todo diff. O protocolo reduz evidência inventada, não substitui pessoas na decisão.
+
 ---
 
 [06 — Universalidade](06-universalidade.md) · [19 — Catálogo de gates](19-catalogo-de-gates.md) · [25 — Limites e verificação humana](25-limites-e-verificacao-humana.md)
 
-
 ---
 
-<!-- source: tese/23-seguranca-operacional.md -->
+<!-- source: manifesto/23-seguranca-operacional.md -->
 
 # 23 — Segurança operacional
 
@@ -3155,7 +3588,7 @@ O dono da decisão responde pelo resultado de quem consome o default. Afrouxamen
 corrigida voltam ao contrato que os introduziu: a causa-raiz entra na decisão ligada ao diff, não
 apenas o sintoma. Revisão de efeito consequente é freio, não gargalo a eliminar.
 
-## 8. O que a tese não prova
+## 8. O que o manifesto não prova
 
 A forma é provada: verdade única, fronteiras declaradas, efeito limitado, gate de conteúdo e
 autenticação utilizável no contrato. Não são provados resistência a ataque real, conformidade
@@ -3170,10 +3603,9 @@ quando mudam a fronteira, voltam ao diff como decisão ligada a ela
 
 [07 — Invariante de confiança](07-confianca.md) · [19 — Catálogo de gates](19-catalogo-de-gates.md) · [25 — Limites e verificação humana](25-limites-e-verificacao-humana.md)
 
-
 ---
 
-<!-- source: tese/24-memoria-e-handoff.md -->
+<!-- source: manifesto/24-memoria-e-handoff.md -->
 
 # 24 — Memória e handoff condicionais
 
@@ -3236,7 +3668,7 @@ mantém a fronteira de proveniência: derivado tem hash e escritor único, não 
 | Âncora e aresta | Toda memória aponta para arquivo, token, comando ou decisão; arestas declaram relação | Item órfão não entra no `ctx` e não vira verdade |
 | Idade como dado | Timestamp de observação é metadado da fonte, não id; expiração é política explícita | Idade não é usada para inventar autoridade |
 
-A tese não adota ID sequencial global, nem tabela de aliases paralela ao conteúdo. Nome canônico
+O manifesto não adota ID sequencial global, nem tabela de aliases paralela ao conteúdo. Nome canônico
 continua sendo o mecanismo de descoberta; id por conteúdo é mecanismo de identidade dentro do
 protocolo condicional ([02 — Princípios de forma](02-principios.md)).
 
@@ -3267,7 +3699,7 @@ Nada disso cria gate de módulo. Gate de memória só entra com gatilho observá
 erro acionável, população beneficiada, teste de remoção e medição antes e depois
 ([19](19-catalogo-de-gates.md) §5).
 
-## 7. Relação com replay e com a tese
+## 7. Relação com replay e com o manifesto
 
 | Artefato | Papel | Não confundir com |
 |---|---|---|
@@ -3287,37 +3719,45 @@ reabre decisão com política própria; memória organiza continuação de traba
 
 [05 — Ciclo de decisão](05-ciclo-de-decisao.md) · [18 — Decisões registradas](18-decisoes-registradas.md) · [20 — CLI e operação](20-cli-e-operacao.md)
 
-
 ---
 
-<!-- source: tese/25-limites-e-verificacao-humana.md -->
+<!-- source: manifesto/25-limites-e-verificacao-humana.md -->
 
 # 25 — Limites e verificação humana
 
-Esta tese reduz o custo de encontrar, decidir e provar. Ela estreita o caminho para quem entra depois
+Este manifesto reduz o custo de encontrar, decidir e provar. Ele estreita o caminho para quem entra depois
 e obriga decisão a aparecer no diff. Não elimina domínio, não autoriza efeito, não substitui pessoas
-nem concede selo. Os limites abaixo são parte do contrato: onde a tese não prova, ela nomeia quem
+nem concede selo. Os limites abaixo são parte do contrato: onde o manifesto não prova, ele nomeia quem
 verifica e quando o achado volta ao código
 ([16 — Adoção e limites](16-adocao-e-limites.md), [07 — Invariante de confiança](07-confianca.md)).
 
 ## 1. O que não é provado
 
-| Afirmação | O que a tese prova | O que não prova | Quem verifica |
+| Afirmação | O que o manifesto prova | O que não prova | Quem verifica |
 |---|---|---|---|
 | "O módulo está pronto" | `repo verify module=X` verde duas vezes, gates em ordem fixa, relatório acumulado | Que a regra de domínio é a correta para o mundo | Especialista do domínio, com invariante nomeada e teste |
-| "O produto é universal" | `SemanticNode`, projeções derivadas, gates `semantic.contract`, `semantic.exhaustive` e `evidence.semantic` | Uso real por todas as populações | Pessoas diversas, NVDA, VoiceOver, TalkBack, Braille, teclado alternativo, ampliador |
+| "O produto é universal no nível E declarado" | `SemanticNode`, projeções derivadas, gates de forma e registro `exclusion-evidence/1` no nível E | Uso real por todas as populações; ergonomia ótima para todas | Pessoas diversas, NVDA, VoiceOver, TalkBack, Braille, teclado alternativo, ampliador |
 | "O sistema é seguro" | Linguagem como dado, efeito declarado, destino autoriza, `secrets.absent`, autenticação utilizável no contrato | Resistência a ataque real, conformidade regulatória, segurança de infraestrutura e implantação | Teste adversarial, revisão de permissões, engenharia de infraestrutura |
 | "A métrica melhorou" | Sinais de `ctx_bytes`, `files_opened`, `turns`, `correct_decisions` e `verification_latency` executados no mesmo `git_sha` | Valor do produto para quem o usa | Amostragem com pessoas e observação de uso |
+| "A ergonomia é boa" | Custo medido em tarefa fixa para ator nomeado | Que é agradável, eficiente ou equitativa para todos | Pessoas em diversidade; operador |
 | "O derivado é confiável" | `manifestsHash`, marcador, escritor único, `repo gen --check` | Integridade adversária de assinatura criptográfica | Cadeia de suprimentos com hash/commit e rollback no pipeline real |
 | "A decisão foi registrada" | ADR ligada ao diff, fiscalizada por `verify.only_gate` | Que a consequência prevista se materializou | Reavaliação no gatilho registrado |
+| "O gate está correto" | Par `bad`/`good`, auto-teste e mutação | Que o gate cobre todos os modos de falha; que o artefato bom é bom | Dono do gate, com canário adversarial e contraexemplo executável |
 
 Nenhum gate converte inferência em prova. `opportunity` e `contrast: unknown` são human confirmation;
 facetas ausentes são silêncio, não verde. Medição fornece evidência para observar, nunca semântica e
 nunca conformance ([21 — Medição do agente](21-medicao-do-agente.md)).
 
+Gate verde é observação no teto declarado, não certificado. O relatório carrega, por gate, `claim`
+e `not_proven`; `waived` e `not_verified` não são verde; nenhuma afirmação composta excede o teto do
+gate mais fraco que a sustenta.
+
+A camada de adoção reduz o que se exige, não o que se afirma: artefato de superfície e afirmação
+E2+ forçam o gate correspondente mesmo em C1; o que fica acima da camada aparece em `not_run`.
+
 ## 2. Complexidade de domínio
 
-A tese não elimina complexidade de domínio nem substitui modelagem. Invariante complexa continua
+O manifesto não elimina complexidade de domínio nem substitui modelagem. Invariante complexa continua
 exigindo especialista, decisão nomeada e teste que capture o caso real. Regra legal ou normativa
 continua exigindo referência e interpretação; a AST guarda proveniência no nó, mas não decide qual
 norma se aplica. Domínio rico entra com invariante nomeada e testada, não com agregado por dogma
@@ -3334,9 +3774,9 @@ de revisão.
 |---|---|---|
 | Ataque real | Teste adversarial por ameaça: injeção em linguagem, ferramenta aberta, escalada de permissão, efeito sem confirmação, consumo ilimitado, envenenamento de memória | Cada ameaça tem comando, resultado esperado e decisão quando muda fronteira; nenhum "red team obrigatório" por módulo |
 | Permissões | Revisão de capacidade mínima por operação; identidade genérica privilegiada não é atalho; autorização conferida a cada requisição | Nenhuma operação herda poder de pertencer ao repositório; mudança de capacidade abre ADR |
-| Conformidade | Piso normativo tratado como versão fixada e verificada por evidência, não por selo da tese | Nenhuma afirmação de conformidade é feita a partir de gate interno |
+| Conformidade | Piso normativo tratado como versão fixada e verificada por evidência, não por selo do manifesto | Nenhuma afirmação de conformidade é feita a partir de gate interno |
 | Infraestrutura | Sandbox, banco descartável, fixtures determinísticas, segredo real fora do ambiente de edição; default seguro no gerador | Rollback executado; proveniência de dependência e imagem fixada por hash/commit; default seguro não depende de vigilância |
-| Distribuição | Consistência, particionamento e latência de rede são engenharia própria; extração de serviço exige ADR | Nenhuma promessa de consistência distribuída é derivada da tese |
+| Distribuição | Consistência, particionamento e latência de rede são engenharia própria; extração de serviço exige ADR | Nenhuma promessa de consistência distribuída é derivada do manifesto |
 
 Segurança que depende de vigilância humana não é arquitetura. Revisão de efeito consequente é freio,
 não gargalo a eliminar; quando o revisor aprova algo sem `dry-run` e diff, o processo voltou a ser
@@ -3359,6 +3799,9 @@ O efeito colateral de melhorar o default para todos é bem-vindo, mas não é me
 universalidade. Nenhuma tabela de gates afirma que ninguém ficou de fora
 ([22 — Universalidade em produto](22-universalidade-em-produto.md)).
 
+O nível E é declarado no registro: E1 prova forma, E2 um especialista em AT, E3 uma amostra de pessoas afetadas, E4
+o acompanhamento no tempo. Nenhum gate promove E1 a universal ([22](22-universalidade-em-produto.md) §8).
+
 ## 5. Plano adversarial e retorno ao diff
 
 | Ameaça ou achado | Comando de prova | Resultado esperado | Ação quando falha |
@@ -3379,27 +3822,29 @@ promovido a gate. Achado que muda fronteira sem diff é pendência de arquitetur
 
 | Verificação | Estado exigido |
 |---|---|
-| Código | `repo verify module=X` verde duas vezes seguidas, sem flake; gates em ordem fixa |
+| Código | `repo verify module=X --strict` verde duas vezes seguidas, sem flake, sem waiver ativo, com todo `not_verified` nomeado com dono e `not_run` impresso com motivo; gates em ordem fixa na camada de adoção declarada |
 | Derivados | `repo gen --check` e `index.fresh` verdes; golden e sidecar comparados por bytes |
 | Decisões | ADR ligada ao diff para todo gatilho; `verify.only_gate` fiscaliza presença |
 | Medição | Sinais executados no mesmo `git_sha`, com `runner` e variância declarados; razão publicada só com contador de tokens |
-| Produto | `SemanticNode` completo, projeções exaustivas, amostragem registrada quando a fronteira muda |
+| Produto | `SemanticNode` completo, projeções exaustivas, nível E declarado com dono e amostragem registrada quando a fronteira muda |
 | Segurança | Nenhuma ferramenta aberta; destino autoriza; teste adversarial executado; `secrets.absent` com teste de remoção |
 | Limites | Cada item não provado acima permanece nomeado, com dono e próximo comando, não transformado em selo |
+| Liberação | ADR de liberação com nível E, riscos residuais, dono e validade quando há `not_verified` ou `waived`; reavaliação no vencimento ou no gatilho registrado |
 
-Encerrar é declarar o que foi verificado e o que continua pendente por engenharia humana. A tese não
+Encerrar é declarar o que foi verificado e o que continua pendente por engenharia humana. O manifesto não
 termina em "pronto para todos": termina com o próximo passo correto mais barato de descobrir,
 executar e provar, e com a fronteira de quem ainda precisa verificar mais uma vez explicitada
-([00 — Resumo executivo](00-resumo-executivo.md), [01 — Tese](01-tese.md)).
+([00 — Resumo executivo](00-resumo-executivo.md), [01 — Manifesto](01-manifesto.md)).
+
+Gate verde no teto não é liberação: o que resta vai nomeado, e a decisão de publicar é assinada.
 
 ---
 
 [16 — Adoção e limites](16-adocao-e-limites.md) · [23 — Segurança operacional](23-seguranca-operacional.md) · [26 — Catálogo histórico](26-catalogo-historico.md)
 
-
 ---
 
-<!-- source: tese/26-catalogo-historico.md -->
+<!-- source: manifesto/26-catalogo-historico.md -->
 
 # 26 — Catálogo histórico
 
@@ -3542,22 +3987,21 @@ Golden é snapshot derivado do contrato, não verdade; o `golden_sha256` publica
 
 [18 — Decisões registradas](18-decisoes-registradas.md) · [19 — Catálogo de gates](19-catalogo-de-gates.md) · [25 — Limites e verificação humana](25-limites-e-verificacao-humana.md)
 
-
 ---
 
-<!-- source: tese/00-contrato-exemplos.md -->
+<!-- source: manifesto/00-contrato-exemplos.md -->
 
 # Contrato dos exemplos oficiais
 
-Este documento é a norma interna da pasta `exemplos/`. Ele não é lido como parte da tese; é o
+Este documento é a norma interna da pasta `exemplos/`, na raiz. Ele não é lido como parte do manifesto; é o
 contrato que torna cada exemplo comparável. Nenhum exemplo depende de documentação de contexto:
-o que está em `tese/` é a forma final.
+o que está em `manifesto/` é a forma final.
 
 ## 1. Linguagens e papéis
 
 Toda ideia apresentada como exemplo aparece nas cinco linguagens abaixo, sempre na mesma ordem:
 
-| Ordem | Linguagem | Papel na tese | Execução |
+| Ordem | Linguagem | Papel no manifesto | Execução |
 |---|---|---|---|
 | 1 | **Rust** | primária; referência de tipagem, imutabilidade e erro explícito | `cargo test`/`cargo run` |
 | 2 | **TypeScript** | referência de contrato estruturado e produto universal em Node | `node --experimental-strip-types` |
@@ -3681,7 +4125,7 @@ iniciar o contêiner e isso é declarado em `runner`. O agregador `exemplos/medi
 `source_lines` (linhas não vazias de `.rs|.ts|.go|.php|.java`, exceto `target`, `node_modules`,
 `bin`, `obj`, `build`, `out`, `golden`) e `module_bytes` (`wc -c` de `MODULE.md`).
 
-Toda medição publicada na tese vem de execução real registrada pelo agregador. Nenhum número é
+Toda medição publicada no manifesto vem de execução real registrada pelo agregador. Nenhum número é
 estimado ou copiado de execução anterior.
 
 ## 7. Regras de conteúdo
@@ -3700,19 +4144,18 @@ estimado ou copiado de execução anterior.
 
 [04 — Contrato e CLI](04-contrato-e-cli.md) · [14 — Implementação](14-implementacao.md) · [20 — CLI e operação](20-cli-e-operacao.md)
 
-
 ---
 
-<!-- source: tese/exemplos/README.md -->
+<!-- source: exemplos/README.md -->
 
 # Exemplos oficiais
 
-Exemplo aqui não é ilustração nem apêndice. É a prova de que uma decisão da tese sobrevive à
+Exemplo aqui não é ilustração nem apêndice. É a prova de que uma decisão do manifesto sobrevive à
 troca de linguagem, de domínio e de meio de uso. Nenhuma ideia é apresentada em uma única linguagem:
 todo exemplo aparece em **Rust, TypeScript, Go, PHP e Java**, sempre na mesma ordem, com o mesmo
 comportamento observável e o mesmo contrato.
 
-A norma completa está em [`00-contrato-exemplos.md`](../00-contrato-exemplos.md). A medição é
+A norma completa está em [`00-contrato-exemplos.md`](../manifesto/00-contrato-exemplos.md). A medição é
 executada por [`medir.sh`](medir.sh) e registrada em [`medicoes.jsonl`](medicoes.jsonl), gerado por
 execução real — nunca estimado.
 
@@ -3754,7 +4197,7 @@ O contrato de `run.sh` é fixo:
 Para reproduzir todas as medições:
 
 ```bash
-cd tese/exemplos
+cd exemplos
 ./medir.sh
 ```
 
@@ -3766,14 +4209,13 @@ diferença.
 ## Regra de leitura
 
 Compare o **contrato**, não a sintaxe. A sintaxe é o custo que cada linguagem cobra; o contrato é o
-que a tese exige. Quando uma linguagem torna uma fronteira grátis no tipo e outra exige disciplina,
+que o manifesto exige. Quando uma linguagem torna uma fronteira grátis no tipo e outra exige disciplina,
 a tabela comparativa diz isso explicitamente — sem transformar preferência estética em verdade
 arquitetural.
 
-
 ---
 
-<!-- source: tese/exemplos/comparativos/README.md -->
+<!-- source: exemplos/comparativos/README.md -->
 
 # Exemplos comparativos
 
@@ -3810,10 +4252,9 @@ Cada cenário imprime uma única linha JSON. A comparação usa a saída exata, 
 
 Comparativo prova mecanismo isolado, não produto universal. Nenhum dos exemplos desta pasta estabelece sozinho adoção, ganho de desempenho, segurança de fronteira em produção ou correção de um sistema completo. Para isso valem o sistema completo, os gates, o golden e a medição com o mesmo contrato; aqui a pergunta é apenas se a mesma decisão imprime a mesma linha nas cinco linguagens.
 
-
 ---
 
-<!-- source: tese/exemplos/comparativos/01-contrato-minimo.md -->
+<!-- source: exemplos/comparativos/01-contrato-minimo.md -->
 
 # 01 — Contrato mínimo e erro acionável
 
@@ -4115,10 +4556,9 @@ public class Main {
 
 **Leitura:** o mecanismo se justifica quando o domínio é finito e a fronteira precisa aparecer antes de qualquer efeito; para uma única operação, ele prova o contrato do erro, não uma arquitetura.
 
-
 ---
 
-<!-- source: tese/exemplos/comparativos/02-builder-raiz.md -->
+<!-- source: exemplos/comparativos/02-builder-raiz.md -->
 
 # 02 — Builder root-owned
 
@@ -4512,10 +4952,9 @@ public class Main {
 
 **Leitura:** a forma se justifica quando a gramática da construção importa mais que a conveniência de empilhar objetos; se a raiz não controla as partes, o encadeamento vira apenas açúcar sintático.
 
-
 ---
 
-<!-- source: tese/exemplos/comparativos/03-composite-de-dados.md -->
+<!-- source: exemplos/comparativos/03-composite-de-dados.md -->
 
 # 03 — Composite de dados
 
@@ -4946,10 +5385,9 @@ public class Main {
 
 **Leitura:** a forma se justifica quando a semântica é recursiva e várias saídas precisam derivar da mesma árvore; para uma lista plana, o composite só acrescenta indireção.
 
-
 ---
 
-<!-- source: tese/exemplos/comparativos/04-despacho-por-dado.md -->
+<!-- source: exemplos/comparativos/04-despacho-por-dado.md -->
 
 # 04 — Despacho por dado
 
@@ -5412,10 +5850,9 @@ public class Main {
 
 **Leitura:** a forma se justifica quando a lista de operações cresce, a ordem dos passos é observável ou a política precisa ser explicada depois; com duas operações fixas e nenhuma trilha, um `match` já diz tudo. O contraexemplo é o id `desconhecida`: sem a tabela, ele cairia em um ramo padrão e o chamador só descobriria o erro em produção. A consequência observável é o par `options`/`reproduce`, que reduz a correção a uma chamada; a decisão registrada aqui é separar classe normativa de código serializado, para que o tratamento do erro não mude quando o formato de saída mudar.
 
-
 ---
 
-<!-- source: tese/exemplos/comparativos/05-evento-e-projecao.md -->
+<!-- source: exemplos/comparativos/05-evento-e-projecao.md -->
 
 # 05 — Evento e projeção
 
@@ -5769,10 +6206,9 @@ public class Main {
 
 **Leitura:** a forma se justifica quando várias saídas derivam do mesmo fato e a reentrega é esperada; com uma única projeção e entrega exatamente uma vez, o listener é peso morto. O contraexemplo é um broker que reentrega `InvoiceIssued` após uma falha de rede: sem `event_id` estável, `receipt_count` passa a `2` para a mesma fatura. A decisão registrada é derivar a identidade da trilha ou da entrada canônica, nunca do relógio; `deliveries:2` e um efeito na saída são a prova de que a decisão foi implementada.
 
-
 ---
 
-<!-- source: tese/exemplos/comparativos/06-segredos-e-golden.md -->
+<!-- source: exemplos/comparativos/06-segredos-e-golden.md -->
 
 # 06 — Segredos e golden
 
@@ -6106,10 +6542,9 @@ public class Main {
 
 **Leitura:** a forma se justifica quando o golden viaja entre máquinas e a dica precisa ser útil sem vazar o dado; para um texto usado apenas na sessão local, o gate vira ritual. O contraexemplo que mantém o gate é o campo `auditor` injetado: sem a varredura por classe, o snapshot fica contaminado e nenhum dos 14 gates de base muda. A decisão registrada é manter o payload puro e o cabeçalho em sidecar `.meta.json`: o sidecar entra no escopo do gate, mas não é impresso nem comparado como conteúdo do golden.
 
-
 ---
 
-<!-- source: tese/exemplos/sistemas/01-faturamento/README.md -->
+<!-- source: exemplos/sistemas/01-faturamento/README.md -->
 
 # Sistema 01 — Faturamento
 
@@ -6197,13 +6632,12 @@ caminho absoluto, timestamp gerado nem UUID.
 `exemplos/medir.sh` produziu a tabela acima. O arquivo `exemplos/medicoes.jsonl` registra as
 medições brutas.
 
-Leitura relacionada: [contrato dos exemplos](../../../00-contrato-exemplos.md),
+Leitura relacionada: [contrato dos exemplos](../../../manifesto/00-contrato-exemplos.md),
 [agregador de medição](../../medir.sh).
-
 
 ---
 
-<!-- source: tese/exemplos/sistemas/02-pagamentos/README.md -->
+<!-- source: exemplos/sistemas/02-pagamentos/README.md -->
 
 # 02 — Pagamentos
 
@@ -6305,10 +6739,9 @@ PAGAMENTOS_DISABLE_SECRETS=1 ./run.sh verify
 Nesse modo, `verify` imprime os 14 gates de linha de base e nenhum deles muda de status. A remoção
 não desliga nenhuma outra verificação; ela apenas retira o gate condicional do envelope.
 
-
 ---
 
-<!-- source: tese/exemplos/sistemas/03-calculo-universal/README.md -->
+<!-- source: exemplos/sistemas/03-calculo-universal/README.md -->
 
 # 03 — cálculo universal
 
@@ -6401,13 +6834,12 @@ registrado aqui porque nenhuma implementação deve desligar o gate em operaçã
 - [`rust/MODULE.md`](rust/MODULE.md) · [`typescript/MODULE.md`](typescript/MODULE.md) · [`go/MODULE.md`](go/MODULE.md) · [`php/MODULE.md`](php/MODULE.md) · [`java/MODULE.md`](java/MODULE.md)
 - [`golden/commit.json`](golden/commit.json) · [`golden/replay.json`](golden/replay.json) · [`golden/policy_mismatch.json`](golden/policy_mismatch.json) · [`golden/unmatched.json`](golden/unmatched.json)
 
-
 ---
 
-<!-- source: tese/validar.sh -->
+<!-- source: manifesto/validar.sh -->
 
 #!/usr/bin/env bash
-# Validação da tese oficial. Rode sempre depois de qualquer alteração.
+# Validação do manifesto oficial. Rode sempre depois de qualquer alteração.
 set -uo pipefail
 cd "$(dirname "$0")"
 issues=0
@@ -6418,7 +6850,7 @@ mapfile -t docs < <(find . -name '*.md' -type f | sort)
 say "documentos markdown: ${#docs[@]}"
 
 # Capítulos canônicos 00–26, com README aceito como índice.
-expected_chapters='00-contrato-exemplos.md 00-resumo-executivo.md 01-tese.md 02-principios.md 03-modelo-de-modulo.md 04-contrato-e-cli.md 05-ciclo-de-decisao.md 06-universalidade.md 07-confianca.md 08-comparacao.md 09-padroes-criacionais.md 10-padroes-estruturais.md 11-padroes-comportamentais.md 12-construcao-como-ast.md 13-despacho-por-dado.md 14-implementacao.md 15-medicao.md 16-adocao-e-limites.md 17-glossario.md 18-decisoes-registradas.md 19-catalogo-de-gates.md 20-cli-e-operacao.md 21-medicao-do-agente.md 22-universalidade-em-produto.md 23-seguranca-operacional.md 24-memoria-e-handoff.md 25-limites-e-verificacao-humana.md 26-catalogo-historico.md'
+expected_chapters='00-contrato-exemplos.md 00-resumo-executivo.md 01-manifesto.md 02-principios.md 03-modelo-de-modulo.md 04-contrato-e-cli.md 05-ciclo-de-decisao.md 06-universalidade.md 07-confianca.md 08-comparacao.md 09-padroes-criacionais.md 10-padroes-estruturais.md 11-padroes-comportamentais.md 12-construcao-como-ast.md 13-despacho-por-dado.md 14-implementacao.md 15-medicao.md 16-adocao-e-limites.md 17-glossario.md 18-decisoes-registradas.md 19-catalogo-de-gates.md 20-cli-e-operacao.md 21-medicao-do-agente.md 22-universalidade-em-produto.md 23-seguranca-operacional.md 24-memoria-e-handoff.md 25-limites-e-verificacao-humana.md 26-catalogo-historico.md'
 for chapter in $expected_chapters; do
   [ -f "$chapter" ] || bad "capítulo ausente: $chapter"
 done
@@ -6428,7 +6860,7 @@ for f in "${docs[@]}"; do
     *) bad "arquivo markdown fora do conjunto: $f";;
   esac
 done
-say "capítulos esperados: 00–26 + README"
+say "capítulos esperados: 00–26 (28 arquivos) + README"
 
 # Conjunto fechado de erros da AST em 12; schema.invalid é usado em 03 e documentado no README.
 ast_errors_doc=$(cat 12-construcao-como-ast.md)
@@ -6465,7 +6897,7 @@ for f in "${docs[@]}"; do
   while IFS= read -r hit; do
     [ -n "$hit" ] && bad "$f: referência proibida -> $hit"
   done < <(printf '%s\n' "$raw" | grep -nE 'draft/|\.\./draft|reference/|\.\./reference|toVerbalA11y|MY-SECRET-SALT|correção aplicada' || true)
-  # TODO tese docs only; examples are owned by another agent.
+  # Capítulos do manifesto; os exemplos declaram seu contrato em 00-contrato-exemplos.md.
   while IFS= read -r hit; do
     [ -n "$hit" ] && bad "$f: schema de evento proibido -> $hit"
   done < <(printf '%s\n' "$raw" | grep -n 'schema:event/1' || true)
@@ -6485,7 +6917,7 @@ for f in "${docs[@]}"; do
   done
 done
 
-for system in exemplos/sistemas/*; do
+for system in ../exemplos/sistemas/*; do
   [ -d "$system" ] || continue
   for lang in rust typescript go php java; do
     impl="$system/$lang"
@@ -6496,18 +6928,18 @@ for system in exemplos/sistemas/*; do
   done
 done
 
-if [ -f exemplos/medicoes.jsonl ]; then
-  n=$(wc -l < exemplos/medicoes.jsonl | tr -d ' ')
+if [ -f ../exemplos/medicoes.jsonl ]; then
+  n=$(wc -l < ../exemplos/medicoes.jsonl | tr -d ' ')
   [ "$n" -eq 15 ] || bad "medicoes.jsonl: esperadas 15 linhas, encontradas $n"
-  jq -e 'select(.status != "pass")' exemplos/medicoes.jsonl >/dev/null 2>&1 && bad "medicoes.jsonl: algum status diferente de pass"
+  jq -e 'select(.status != "pass")' ../exemplos/medicoes.jsonl >/dev/null 2>&1 && bad "medicoes.jsonl: algum status diferente de pass"
   while IFS= read -r system; do
     case "$system" in 01-faturamento|02-pagamentos|03-calculo-universal) ;; *) bad "medicoes.jsonl: system inválido $system";; esac
-  done < <(jq -r '.system' exemplos/medicoes.jsonl)
+  done < <(jq -r '.system' ../exemplos/medicoes.jsonl)
 else
-  bad "medicoes.jsonl ausente — rode exemplos/medir.sh"
+  bad "medicoes.jsonl ausente — rode ../exemplos/medir.sh"
 fi
 # Código sem documentação descritiva: contrato vive em MODULE.md.
-if grep -r -n -E '(/\*\*|^\s*\*\s|///|/\*|//\s)' exemplos \
+if grep -r -n -E '(/\*\*|^\s*\*\s|///|/\*|//\s)' ../exemplos \
   --include='*.rs' --include='*.ts' --include='*.go' --include='*.php' --include='*.java' \
   --exclude-dir=target --exclude-dir=node_modules --exclude-dir=obj \
   --exclude-dir=build --exclude-dir=out --exclude-dir=golden 2>/dev/null | head -20; then
@@ -6549,22 +6981,38 @@ while IFS= read -r golden; do
   if grep -nEi 'draft/|reference/|rascunho|revisão|correção aplicada|my-secret-salt|@?[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|/[[:alpha:]]+/[[:alpha:]]+/|20[0-9]{2}-[0-9]{2}-[0-9]{2}T|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}' "$sidecar" >/dev/null 2>&1; then
     bad "$sidecar: padrão proibido no sidecar"
   fi
-done < <(find exemplos/sistemas -type f -path '*/golden/*.json' ! -name '*.meta.json' | sort)
+done < <(find ../exemplos/sistemas -type f -path '*/golden/*.json' ! -name '*.meta.json' | sort)
 [ "$payload_count" -gt 0 ] || bad 'golden: nenhum payload encontrado'
 [ "$sidecar_count" -eq "$payload_count" ] || bad "sidecars: $sidecar_count para $payload_count payloads"
 say "golden payloads: $payload_count; sidecars: $sidecar_count"
 
 # Sidecars não são payload golden nem linhas de código-fonte.
-source_lines=$(find exemplos/sistemas -type f \( -name '*.rs' -o -name '*.ts' -o -name '*.go' -o -name '*.php' -o -name '*.java' \) \
+source_lines=$(find ../exemplos/sistemas -type f \( -name '*.rs' -o -name '*.ts' -o -name '*.go' -o -name '*.php' -o -name '*.java' \) \
   ! -path '*/target/*' ! -path '*/node_modules/*' ! -path '*/bin/*' ! -path '*/obj/*' \
   ! -path '*/build/*' ! -path '*/out/*' ! -path '*/golden/*' | wc -l | tr -d ' ')
 [ "$source_lines" -gt 0 ] || bad 'source_lines: nenhum arquivo de código encontrado fora de golden/'
-if [ "$issues" -eq 0 ]; then say 'OK: tese válida.'; else say "$issues problema(s)."; exit 1; fi
 
+# Camada operacional: specs normativas e guideline consultivo.
+for schema in boundary-contract gate-report exclusion-evidence; do
+  f="../specs/$schema.schema.json"
+  if [ ! -f "$f" ]; then bad "specs: schema ausente: $schema"; continue; fi
+  if command -v jq >/dev/null 2>&1; then
+    jq -e . "$f" >/dev/null 2>&1 || bad "specs: JSON inválido: $f"
+  else
+    python3 -m json.tool "$f" >/dev/null 2>&1 || bad "specs: JSON inválido: $f"
+  fi
+done
+[ -f ../specs/README.md ] || bad 'specs: README ausente'
+[ -f ../guideline/README.md ] || bad 'guideline: README ausente'
+[ -f ../guideline/saude-da-implementacao.md ] || bad 'guideline: saude-da-implementacao.md ausente'
+[ -f ../guideline/ambiguidade-dominio-intencao.md ] || bad 'guideline: ambiguidade-dominio-intencao.md ausente'
+python3 ../specs/name-check.py --self-test >/dev/null || bad 'name-check: autoteste falhou'
+python3 ../specs/validate-schemas.py >/dev/null || bad 'specs: schema ou exemplo inválido'
+if [ "$issues" -eq 0 ]; then say 'OK: manifesto válido.'; else say "$issues problema(s)."; exit 1; fi
 
 ---
 
-<!-- source: tese/exemplos/verificar.sh -->
+<!-- source: exemplos/verificar.sh -->
 
 #!/usr/bin/env bash
 # Sinais estáticos e baratos dos 15 gates. Nada aqui inventa evidência: cada gate
@@ -6828,10 +7276,9 @@ case "$gate" in
     ;;
 esac
 
-
 ---
 
-<!-- source: tese/exemplos/medir.sh -->
+<!-- source: exemplos/medir.sh -->
 
 #!/usr/bin/env bash
 set -uo pipefail
@@ -6903,10 +7350,9 @@ jq -r '[.system,.language,.status,(.tests|tostring),(.assertions|tostring),(.gat
 printf '\njsonl: %s\n' "$out"
 exit "$fail"
 
-
 ---
 
-<!-- source: tese/exemplos/medicoes.jsonl -->
+<!-- source: exemplos/medicoes.jsonl -->
 
 {"language":"rust","system":"01-faturamento","status":"pass","tests":9,"assertions":30,"gates":15,"golden_sha256":"390de8db0526216c119d702ab6a2e8055bbb2cd6993c3d1892ab161e331b31ad","elapsed_ms":690,"runner":"native","source_lines":532,"module_bytes":4073}
 {"language":"typescript","system":"01-faturamento","status":"pass","tests":3,"assertions":35,"gates":15,"golden_sha256":"390de8db0526216c119d702ab6a2e8055bbb2cd6993c3d1892ab161e331b31ad","elapsed_ms":735,"runner":"native","source_lines":385,"module_bytes":3826}

@@ -1,25 +1,25 @@
 ---
-name: aioa-sistema
-description: Aplicar a tese AIOA a um sistema real — módulos local-first, MODULE.md, CLI repo, gates executáveis, SemanticNode, confiança por construção, ADR ligada ao diff e medição. Use quando for implementar, migrar ou auditar um sistema segundo a tese em tese/.
+name: maia-sistema
+description: Aplicar o manifesto MAIA a um sistema real — módulos autocontidos, MODULE.md, CLI repo, gates executáveis, SemanticNode, confiança por construção, ADR ligada ao diff e medição. Use quando for implementar, migrar ou auditar um sistema segundo o manifesto em manifesto/.
 ---
 
-# SKILL — implementação efetiva da tese AIOA
+# SKILL — implementação efetiva do manifesto MAIA
 
-Fonte única: `tese/`. Não usar `draft/`. A tese é a forma final; tudo abaixo é procedimento derivado dela.
+Hierarquia: `manifesto/` decide a intenção; `specs/` fixa a forma executável; `guideline/` aconselha. O manifesto é a forma final da filosofia; o procedimento abaixo é derivado dela.
 
 ## 0. Contrato da skill
 
 **Entrada**: domínio, operações nomeadas, populações afetadas, meios de uso e restrição de efeito.
 **Saída**: módulos com `MODULE.md`, contrato, casos de uso, provas, mundo, composition root, golden/sidecar, gates verdes, ADRs ligadas ao diff e medição de execução real.
 **Critério de pronto**: agente sem memória responde as oito perguntas em ≤ 5 arquivos e `repo verify module=X --strict` fica verde duas vezes seguidas, com o mesmo golden.
-**Não prometer**: correção de domínio, uso real por todas as populações, resistência a ataque real ou conformidade. A tese prova forma; humanos verificam resultado.
+**Não prometer**: correção de domínio, uso real por todas as populações, resistência a ataque real ou conformidade. O manifesto prova forma; humanos verificam resultado.
 
 ## 1. Três perguntas antes da primeira edição
 
 Responda no diff, nunca em relatório final:
 
 1. **Custo** — este mecanismo reduz descoberta, decisão ou verificação? Medição antes/depois; se não muda, sai.
-2. **Exclusão** — quem é excluído por esta decisão, nesta camada, para esta população? A resposta altera `SemanticNode`, `operations` e gerador.
+2. **Exclusão** — quem é excluído por esta decisão, nesta camada, para esta população, e qual o custo de interação para ela? A resposta altera `SemanticNode`, `operations` e gerador; o custo entra no registro de evidência.
 3. **Autoridade** — quem pode agir, sobre qual dado, com que autoridade — e se este texto virar instrução, o que consegue fazer? A resposta entra em `invariants[]` com dono e gatilho.
 
 Segurança não é terceira pergunta nem campo: é a condição que impede o caminho barato de ser inseguro.
@@ -121,6 +121,7 @@ Costuras padrão: relógio/id, integração intermodular e no máximo uma adicio
 ```text
 base vermelha → teste novo (vermelho) → edição mínima → teste do módulo (verde)
 → repo verify module=X --strict → gate condicional → diff + comando + decisão ligada
+→ liberação assinada quando há não provado
 ```
 
 1. Rode `repo ctx module=X --brief`. Responda as oito perguntas.
@@ -131,7 +132,7 @@ base vermelha → teste novo (vermelho) → edição mínima → teste do módul
 6. Injete o mundo no composition root; resolva idioma, meio, movimento, contraste e escala como dados determinísticos antes da primeira pintura.
 7. Gere índice, golden e sidecar com `repo gen`; nunca edite derivados.
 8. Rode `repo test module=X`, depois `repo verify module=X --strict` duas vezes.
-9. Teste a remoção de cada gate tocado. Sem mudança em diff, erro ou custo, remova o gate.
+9. Teste a remoção de cada gate tocado. Sem mudança em diff, erro ou custo, remova o gate. Rode `repo verify --self-test`: o `bad` precisa falhar e o `good` passar.
 10. Anexe ADR ao diff se algum gatilho disparou; cite o comando de prova.
 
 ## 6. Erro, envelope e exits
@@ -159,7 +160,7 @@ Conjuntos fechados: `module`, `op`, `projection`. Valor inválido devolve opçõ
 - Para comando simples de poucos campos: fábrica + root.
 - Quando há ordem, invariantes ou várias representações derivadas: builder possuído pelo root, com `build()` validando antes de qualquer I/O.
 - A árvore é imutável, possuída pela raiz e selada antes de qualquer leitura. Um único walker percorre.
-- Projeções são entradas registradas por `kind`: `semantic`, `json`, `summary`, `trace`, `visual`, `voice`, `cli`, `telemetry`. `kind` novo sem projetor falha `semantic.exhaustive`.
+- Projeções são entradas registradas por `kind`: `semantic`, `json`, `summary`, `trace`, `visual`, `voice`, `cli`, `telemetry`. `telemetry` deriva da trilha selada, não da árvore semântica; `kind` novo sem projetor falha `semantic.exhaustive`.
 - Replay lê `trace.policy`; política corrente não substitui a selada.
 - Número monetário e taxa usam representação exata; nenhum ponto flutuante cruza a fronteira.
 
@@ -222,7 +223,11 @@ gen.only_path, determinism.injected, errors.structured, dispatch.fail_loud
 
 Condicionais: `secrets.absent` (CLI + golden); `semantic.contract`, `semantic.exhaustive`, `evidence.semantic` (superfície de produto).
 
-Gate novo entra com: sinal observável, erro acionável, população beneficiada, teste de remoção e medição de linha de base. Nenhum ID histórico entra em `verify` sem constar em `tese/19-catalogo-de-gates.md`.
+Gate novo entra com: sinal observável, erro acionável, população beneficiada, teste de remoção, medição de linha de base, contraexemplo versionado, teto de afirmação e dono/versão. Nenhum ID histórico entra em `verify` sem constar em `manifesto/19-catalogo-de-gates.md`. Gate não é afrouxado no diff que precisa dele.
+
+A camada de adoção (`adoption: core|system|critical`) está no `MODULE.md`; `--strict` exige a camada declarada e imprime `not_run`. Superfície de produto não desce com a camada.
+
+Contrato de Fronteira ([04](manifesto/04-contrato-e-cli.md) §1.1): identidade, forma, limites, evidência e oráculo. `rejects` exige `effect: none` e teste que falha; `compile_fail` quando o tipo impede o caso errado. Schema em `specs/`.
 
 ## 12. ADR ligada ao diff
 
@@ -285,8 +290,9 @@ Corte de contexto declara `included`, `dropped` e `reason`, nomeando meio e popu
 - [ ] Nenhuma operação depende de meio único.
 - [ ] Ferramentas fechadas; efeitos consequentes com `dry-run` e confirmação.
 - [ ] Golden/sidecar gerados, byte-idênticos, sem segredo/PII.
-- [ ] `repo verify module=X --strict` verde duas vezes.
-- [ ] Cada gate tocado passou pelo teste de remoção.
+- [ ] `repo verify module=X --strict` verde duas vezes, sem waiver ativo, na camada declarada e com `not_run` impresso.
+- [ ] Cada gate tocado passou pelo teste de remoção e pelo `repo verify --self-test` (o `bad` falha, o `good` passa).
+- [ ] Contrato de Fronteira por operação/invariante, com testemunha, contraexemplo e teto.
 - [ ] ADR anexada para todo gatilho.
 - [ ] Medição de execução real, com proveniência declarada.
 - [ ] Limites não provados nomeados com dono e próximo comando.
@@ -305,3 +311,5 @@ Corte de contexto declara `included`, `dropped` e `reason`, nomeando meio e popu
 | Segredo em golden | Redação depois da projeção | Redação na entrada; `secrets.absent` com `value_echoed:false` |
 | Gate sempre verde | Cerimônia | Teste de remoção; remover se nada muda |
 | ADR em relatório separado | Decisão não ligada ao diff | Anexar ao diff; `verify.only_gate` |
+| Gate aceita o artefato errado | Falta contraexemplo | Adicionar fixture `bad`/`good` e rodar `repo verify --self-test` |
+| Waiver vira verde | Exceção sem dono ou validade | Registrar em `MODULE.md`; `manifest.valid`; `--strict` recusa |

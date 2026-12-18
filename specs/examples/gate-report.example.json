@@ -1,0 +1,42 @@
+{
+  "schema": "gate-report/1",
+  "catalog_version": "gates/1",
+  "adoption": "system",
+  "gates": [
+    {
+      "id": "manifest.valid",
+      "status": "pass",
+      "claim": "MODULE.md válido",
+      "not_proven": "que o dono existe na organização",
+      "file": null,
+      "line": null,
+      "hint": "sem ação",
+      "ms": 2
+    },
+    {
+      "id": "evidence.semantic",
+      "status": "not_verified",
+      "claim": "uso no nível E declarado",
+      "not_proven": "uso por populações não recrutadas",
+      "file": "golden/evidence.json",
+      "line": 3,
+      "hint": "registre a sessão ou declare E1",
+      "ms": 5
+    }
+  ],
+  "not_run": [
+    {
+      "gate": "boundary.data",
+      "required_at": "system",
+      "reason": "módulo sem dados declarados"
+    }
+  ],
+  "waivers": [],
+  "summary": {
+    "pass": 1,
+    "fail": 0,
+    "not_verified": 1,
+    "waived": 0,
+    "not_run": 1
+  }
+}

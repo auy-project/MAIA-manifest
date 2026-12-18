@@ -1,16 +1,16 @@
 # AGENTS.md — instruções operacionais
 
-Fonte única: `tese/`. Se instrução de conversa, hábito de framework ou arquivo fora de `tese/` conflitar com a tese, a tese vence. Não usar `draft/`.
+Fonte da filosofia: `manifesto/`. A forma executável está em `specs/`; o que é consultivo está em `guideline/`.
 
 ## 1. Leitura obrigatória antes de editar
 
-1. `tese/README.md` — mapa canônico.
-2. `tese/00-resumo-executivo.md`, `tese/01-tese.md`, `tese/02-principios.md`.
+1. `manifesto/README.md` — mapa canônico.
+2. `manifesto/00-resumo-executivo.md`, `manifesto/01-manifesto.md`, `manifesto/02-principios.md`.
 3. Para o módulo tocado: `MODULE.md`, contrato, caso de uso, teste, adaptador quando há I/O.
-4. Para decisão de forma: `tese/03-modelo-de-modulo.md`, `tese/04-contrato-e-cli.md`, `tese/05-ciclo-de-decisao.md`.
-5. Para superfície de produto: `tese/06-universalidade.md`, `tese/22-universalidade-em-produto.md`.
-6. Para fronteira de confiança: `tese/07-confianca.md`, `tese/23-seguranca-operacional.md`.
-7. Para prova: `tese/19-catalogo-de-gates.md`, `tese/20-cli-e-operacao.md`.
+4. Para decisão de forma: `manifesto/03-modelo-de-modulo.md`, `manifesto/04-contrato-e-cli.md`, `manifesto/05-ciclo-de-decisao.md`.
+5. Para superfície de produto: `manifesto/06-universalidade.md`, `manifesto/22-universalidade-em-produto.md`.
+6. Para fronteira de confiança: `manifesto/07-confianca.md`, `manifesto/23-seguranca-operacional.md`.
+7. Para prova: `manifesto/19-catalogo-de-gates.md`, `manifesto/20-cli-e-operacao.md`.
 
 `repo ctx module=X --brief` é a porta de entrada. O agente em contexto limpo deve responder em no máximo cinco arquivos:
 
@@ -20,7 +20,7 @@ Fonte única: `tese/`. Se instrução de conversa, hábito de framework ou arqui
 4. comando que verifica;
 5. de quem o módulo depende;
 6. por quais meios a mesma verdade pode ser percebida, operada, compreendida e verificada;
-7. quem é excluído por esta decisão, nesta camada, para esta população;
+7. quem é excluído por esta decisão, nesta camada, para esta população — e qual o custo de chegar à ação correta para este ator nesta superfície;
 8. qual é a fronteira de confiança: o que é dado, o que pode virar autoridade, quem valida o efeito e de onde vieram prompt, ferramenta e dependência.
 
 Se alguma resposta faltar, o módulo não está pronto. Corrija o contrato e o gerador antes de implementar.
@@ -34,7 +34,10 @@ Se alguma resposta faltar, o módulo não está pronto. Corrija o contrato e o g
 - Layout plano por padrão. Abrir `api/`, `use-cases/`, `adapters/` ou `tests/` exige gatilho observável, comando que conta e decisão ligada ao diff.
 - Índice, golden, sidecars, fakes, fixtures e handoff são derivados: nunca editados à mão.
 - `repo verify module=X` é o único sinal de pronto. Teste verde fora dele é informação, não pronto.
-- Gates em ordem fixa, falhas acumuladas. Gate que não muda diff, erro ou custo no teste de remoção sai da matriz.
+- Gates em ordem fixa, falhas acumuladas. Gate que não muda diff, erro ou custo no teste de remoção sai da matriz. Gate declara `claim`/`not_proven`; `waived` e `not_verified` não são `pass` em `--strict`.
+- Camada de adoção (`adoption: core|system|critical`, default `core`) é declarada no `MODULE.md`; `--strict` exige a camada, não o máximo. Superfície de produto e afirmação E2+ forçam gate acima dela.
+- Contrato de Fronteira é obrigatório para operação pública e invariante: identidade, forma, limites, evidência e oráculo; schema em `specs/`.
+- `specs/` é normativo; `guideline/` é consultivo e nunca vira gate por leitura.
 - Erro sempre com `code`, `message`, `reproduce`, `hint?`, `retryable?`. `stdout` é dado; `stderr` é log.
 - Nenhuma ferramenta aberta: sem `shell`, URL livre, caminho livre, credencial ou destino escolhidos pelo chamador.
 - Contrato nomeia a operação; adaptador valida; sistema de destino autoriza por requisição. Contrato não autoriza.
@@ -74,17 +77,18 @@ Orçamento padrão: três costuras — relógio/id, integração intermodular e 
 ```text
 base vermelha → teste novo (vermelho) → edição mínima → teste do módulo (verde)
 → repo verify module=X --strict → gate condicional → diff + comando + decisão ligada
+→ liberação assinada quando há não provado
 ```
 
 1. Se `verify` começa vermelho, corrija a base antes de mudar comportamento.
 2. Escreva o teste nomeado por comportamento antes do caso de uso.
 3. Faça a menor edição no papel declarado.
 4. Rode `repo test module=X`.
-5. Rode `repo verify module=X --strict` duas vezes seguidas; nenhuma flake, mesmo golden.
-6. Injete a falha e desligue cada gate isoladamente: se nada muda, remova o gate.
+5. Rode `repo verify module=X --strict` duas vezes seguidas; nenhuma flake, mesmo golden, sem waiver ativo.
+6. Injete a falha e desligue cada gate isoladamente: se nada muda, remova o gate. Rode `repo verify --self-test`: o gate precisa reprovar o `bad` e aceitar o `good`.
 7. Se o gatilho de ADR disparou, anexe `decisions/<id>.md` ao mesmo diff.
 
-ADR é obrigatória quando a mudança abre costura além das três, cria porta de persistência/telemetria, muda contrato público ou evento publicado, extrai serviço, introduz DSL/gerador/padrão/gate, renuncia a meio/idioma/ordem de foco/contexto padrão ou afrouxa default seguro. Página mínima: `Gatilho`, `População afetada`, `Alternativa real`, `Escolha`, `Consequência`, `Gatilho de reavaliação`.
+ADR é obrigatória quando a mudança abre costura além das três, cria porta de persistência/telemetria, muda contrato público ou evento publicado, extrai serviço, introduz DSL/gerador/padrão/gate, renuncia a meio/idioma/ordem de foco/contexto padrão, afrouxa default seguro, muda gate e artefato fiscalizado no mesmo diff ou publica com `not_verified`/`waived`. Página mínima: `Gatilho`, `População afetada`, `Alternativa real`, `Escolha`, `Consequência`, `Gatilho de reavaliação`.
 
 ## 5. CLI canônica
 
@@ -94,7 +98,7 @@ ADR é obrigatória quando a mudança abre costura além das três, cria porta d
 | `repo index [--all]` | Único produtor do índice, com `manifestsHash` |
 | `repo ctx module=X [--brief\|--full-content]` | Pacote ordenado, orçado, terminando com `repo verify module=X` |
 | `repo test module=X` | Testes do módulo com nomes comportamentais |
-| `repo verify module=X [--all] [--strict]` | Único sinal de pronto; gates em ordem fixa e relatório acumulado |
+| `repo verify module=X [--all\|--self-test] [--strict]` | Único sinal de pronto; gates em ordem fixa e relatório acumulado; `--self-test` prova o par `bad`/`good` e a mutação dos gates |
 | `repo run op=<id> [--projection <kind>] [--dry-run]` | Executa operação do registro fechado; `semantic` é a projeção padrão |
 | `repo replay module=X trace=<id>` | Reidrata trilha selada e compara com golden |
 
@@ -104,7 +108,7 @@ Exits: `2` inválido · `3` não encontrado · `4` conflito · `5` io · `6` tim
 
 Hierarquia de busca: manifesto/token → AST ou símbolo → grep exato → semântica → pergunta ao humano como último recurso.
 
-## 6. Os 15 gates
+## 6. Os gates
 
 Base, nesta ordem:
 
@@ -147,7 +151,7 @@ Todo nó com significado é `SemanticNode`:
 `nature` enum fechado: `text`, `money`, `date`, `time`, `duration`, `percentage`, `identifier`, `quantity`, `boolean`, `enum`, `status`, `action`, `link`, `media`, `group`.
 `status` enum fechado: `idle`, `saving`, `saved`, `disabled`, `error`, `locked`, `expiring`, `expired`, `recovery-available`, `logged-out`.
 
-`semantic` é a projeção-base; `json`, `summary`, `trace`, `visual`, `voice` e `cli` derivam dela. `kind` novo sem projetor falha `semantic.exhaustive`. Estado nunca é só cor, ícone ou posição. Teclado, ponteiro, voz e CLI projetam a mesma `operations`. Preferências de idioma, meio, movimento, contraste e escala são dados determinísticos resolvidos no composition root antes da primeira pintura.
+`semantic` é a projeção-base; `json`, `summary`, `trace`, `visual`, `voice` e `cli` derivam dela; `telemetry` deriva da trilha selada, com `scalar|null` e sem PII. `kind` novo sem projetor falha `semantic.exhaustive`. Estado nunca é só cor, ícone ou posição. Teclado, ponteiro, voz e CLI projetam a mesma `operations`. Preferências de idioma, meio, movimento, contraste e escala são dados determinísticos resolvidos no composition root antes da primeira pintura.
 
 Pisos observáveis: alvo ≥ 24 × 24 px; contraste ≥ 4,5:1 para texto; foco visível ≥ 3:1; `prefers-reduced-motion` respeitado. Universal é horizonte: tecnologia assistiva e amostragem com pessoas continuam necessárias.
 
@@ -176,15 +180,15 @@ Pisos observáveis: alvo ≥ 24 × 24 px; contraste ≥ 4,5:1 para texto; foco v
 - `ctx` < 1 s; teste do módulo em segundos; `verify --strict` < 60 s.
 - Duas execuções consecutivas de `verify --strict` com o mesmo golden.
 - Teto de contexto, tempo, custo e número de ações declarado no contrato.
-- Medição vem de execução real: `./run.sh measure` e `cd tese/exemplos && ./medir.sh`.
-- `medicoes.jsonl` mede sinais componentes; não mede tokens por decisão correta. A razão completa exige o protocolo de `tese/21-medicao-do-agente.md`, com `git_sha`, `image_digest`, contador de tokens e verificador externo.
+- Medição vem de execução real: `./run.sh measure` e `cd exemplos && ./medir.sh`.
+- `medicoes.jsonl` mede sinais componentes; não mede tokens por decisão correta. A razão completa exige o protocolo de `manifesto/21-medicao-do-agente.md`, com `git_sha`, `image_digest`, contador de tokens e verificador externo.
 
 ## 11. Critério de pronto
 
 Um módulo está pronto quando:
 
 - o agente sem memória responde as oito perguntas em até cinco arquivos;
-- `repo verify module=X --strict` fica verde duas vezes seguidas, com gates em ordem fixa e relatório acumulado;
+- `repo verify module=X --strict` fica verde duas vezes seguidas, com gates em ordem fixa e relatório acumulado, sem waiver ativo, com todo `not_verified` nomeado com dono, na camada declarada e com `not_run` impresso com motivo;
 - cada camada tocada respondeu quem fica de fora, e a resposta alterou contrato e gerador;
 - toda fronteira de porta, evento, tabela e comando consequente está em `invariants[]` ou ADR ligada ao diff;
 - nenhuma ferramenta aberta existe no registro de funções;
@@ -195,8 +199,8 @@ Um módulo está pronto quando:
 ## 12. Verificação deste repositório
 
 ```bash
-bash tese/validar.sh
-cd tese/exemplos && ./medir.sh
+bash manifesto/validar.sh
+cd exemplos && ./medir.sh
 ```
 
-Nenhuma dessas verificações concede selo de universalidade, segurança real ou correção de domínio. Onde a tese não prova, nomeie o verificador humano e mantenha o achado ligado ao diff.
+Nenhuma dessas verificações concede selo de universalidade, segurança real ou correção de domínio. Onde o manifesto não prova, nomeie o verificador humano e mantenha o achado ligado ao diff.

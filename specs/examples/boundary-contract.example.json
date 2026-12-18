@@ -1,0 +1,41 @@
+{
+  "schema": "boundary-contract/1",
+  "unit": "operation",
+  "id": "billing.cancel-invoice",
+  "claim": "Nota paga é cancelada com estorno; nunca apagada",
+  "oracle": "requester",
+  "oracle_ref": "requester-0042",
+  "adoption": "system",
+  "form": {
+    "input": "CancelInvoice { invoice_id: InvoiceId, reason: Reason }",
+    "output": "Result<Cancellation, CancelError>",
+    "deps": ["clock", "ledger", "authz"]
+  },
+  "limits": {
+    "requires": ["invoice exists", "actor authorized"],
+    "ensures": ["ledger has compensating entry", "invoice.status == Cancelled"],
+    "rejects": [
+      {
+        "when": "already cancelled",
+        "error": "AlreadyCancelled",
+        "effect": "none",
+        "test": "cancel-twice-must-fail"
+      },
+      {
+        "when": "not authorized",
+        "error": "NotAuthorized",
+        "effect": "none",
+        "test": "cancel-unauthorized-must-fail"
+      }
+    ]
+  },
+  "evidence": {
+    "witness": "cancel-paid.test",
+    "counterexample": "cancel-twice-must-fail.test",
+    "counterexample_kind": "runtime"
+  },
+  "relations": [{"edge": "extends", "target": "billing.invoice"}],
+  "ceiling": "não prova que o estorno é o valor contábil correto",
+  "adr": "decisions/0042-cancelamento.md",
+  "revalidate_at": "2027-06-30"
+}

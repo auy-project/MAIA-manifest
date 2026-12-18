@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maia.local/specs/exclusion-evidence.schema.json",
+  "title": "Registro exclusion-evidence/1",
+  "description": "Evidência de uso real por população nomeada. Sem PII: participante, facilitador e consentimento são referências opacas. status é tri-estado.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "task_id",
+    "layer",
+    "population",
+    "assistive_tech",
+    "level",
+    "success",
+    "time_ms",
+    "errors",
+    "assistance_needed",
+    "steps_added",
+    "barrier_codes",
+    "baseline",
+    "facilitator",
+    "git_sha",
+    "consent_ref",
+    "status",
+    "notes"
+  ],
+  "properties": {
+    "schema": { "const": "exclusion-evidence/1" },
+    "task_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9/_-]*$" },
+    "layer": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Camada de produto nomeada em 22: por exemplo produto-final, interface, operacao ou integracao."
+    },
+    "population": { "type": "string", "minLength": 1 },
+    "assistive_tech": { "type": "string", "minLength": 1 },
+    "level": { "enum": ["E0", "E1", "E2", "E3", "E4"] },
+    "success": { "type": "boolean" },
+    "time_ms": { "type": "integer", "minimum": 0 },
+    "errors": { "type": "integer", "minimum": 0 },
+    "assistance_needed": { "type": "integer", "minimum": 0 },
+    "steps_added": { "type": "integer", "minimum": 0 },
+    "barrier_codes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "baseline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "success"],
+      "properties": {
+        "version": { "type": "string", "minLength": 1 },
+        "success": { "type": "boolean" }
+      }
+    },
+    "facilitator": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Referência opaca ao facilitador independente. Nunca nome ou contato."
+    },
+    "git_sha": { "type": "string", "pattern": "^[0-9a-f]{7,40}$" },
+    "consent_ref": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Referência opaca ao consentimento guardado fora do repositório."
+    },
+    "status": { "enum": ["pass", "fail", "not_verified"] },
+    "notes": { "type": ["string", "null"] }
+  }
+}

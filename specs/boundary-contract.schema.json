@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maia.local/specs/boundary-contract.schema.json",
+  "title": "Contrato de Fronteira",
+  "description": "Forma canônica de uma operação ou invariante no MAIA: identidade, forma, limites, evidência e oráculo. O teto é obrigatório; o oráculo humano é referência opaca.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "unit",
+    "id",
+    "claim",
+    "oracle",
+    "form",
+    "limits",
+    "evidence",
+    "ceiling"
+  ],
+  "properties": {
+    "schema": { "const": "boundary-contract/1" },
+    "unit": { "enum": ["operation", "invariant"] },
+    "id": { "$ref": "#/$defs/token" },
+    "claim": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 280,
+      "description": "Uma asserção atômica, normalizada, sem 'e' que esconda duas afirmações."
+    },
+    "oracle": { "enum": ["derived", "expert", "requester"] },
+    "oracle_ref": {
+      "type": ["string", "null"],
+      "description": "Referência opaca ao especialista ou requisitante. Nunca nome, e-mail ou outro dado de pessoa."
+    },
+    "adoption": { "enum": ["core", "system", "critical"] },
+    "form": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["input", "output", "deps"],
+      "properties": {
+        "input": { "type": "string", "minLength": 1 },
+        "output": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Tipo de saída incluindo erro e ausência; nunca texto livre como contrato."
+        },
+        "deps": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true,
+          "description": "Tudo o que a unidade recebe do exterior, como valor injetado."
+        }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "requires": { "$ref": "#/$defs/claims" },
+        "ensures": { "$ref": "#/$defs/claims" },
+        "invariants": { "$ref": "#/$defs/claims" },
+        "rejects": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/reject" }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["witness", "counterexample", "counterexample_kind"],
+      "properties": {
+        "witness": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Teste que passa e sustenta a afirmação."
+        },
+        "counterexample": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Teste que deve falhar. Sucesso aqui é falha do contrato."
+        },
+        "counterexample_kind": { "enum": ["runtime", "compile_fail"] }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["edge", "target"],
+        "properties": {
+          "edge": { "enum": ["extends", "contradicts", "replaces", "same_as"] },
+          "target": { "$ref": "#/$defs/token" }
+        }
+      }
+    },
+    "ceiling": {
+      "type": "string",
+      "minLength": 1,
+      "description": "O que nem o oráculo declarado prova. Impresso no relatório."
+    },
+    "adr": { "type": ["string", "null"] },
+    "revalidate_at": { "type": ["string", "null"], "format": "date" }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "oracle": { "enum": ["expert", "requester"] } },
+        "required": ["oracle"]
+      },
+      "then": {
+        "required": ["oracle_ref"],
+        "properties": { "oracle_ref": { "type": "string", "minLength": 1 } }
+      }
+    }
+  ],
+  "$defs": {
+    "token": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(\\.[a-z0-9][a-z0-9-]*)+$",
+      "description": "Token canônico grep-friendly: minúsculas, separado por ponto, sem sinônimo."
+    },
+    "claims": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "reject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["when", "error", "effect", "test"],
+      "properties": {
+        "when": { "type": "string", "minLength": 1 },
+        "error": { "type": "string", "minLength": 1 },
+        "effect": { "const": "none" },
+        "test": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Teste que exige a falha nomeada e a ausência de efeito."
+        }
+      }
+    }
+  }
+}

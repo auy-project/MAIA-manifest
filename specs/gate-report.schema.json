@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maia.local/specs/gate-report.schema.json",
+  "title": "Relatório de verify",
+  "description": "Envelope de dados de repo verify: cada gate declara afirmação e teto; gates acima da camada aparecem em not_run; waiver nunca é pass.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "catalog_version", "adoption", "gates", "summary"],
+  "properties": {
+    "schema": { "const": "gate-report/1" },
+    "catalog_version": { "type": "string", "minLength": 1 },
+    "adoption": { "enum": ["core", "system", "critical"] },
+    "gates": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/gate" }
+    },
+    "not_run": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/not_run" }
+    },
+    "waivers": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/waiver" }
+    },
+    "summary": { "$ref": "#/$defs/summary" }
+  },
+  "$defs": {
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "status",
+        "claim",
+        "not_proven",
+        "file",
+        "line",
+        "hint",
+        "ms"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$" },
+        "status": { "enum": ["pass", "fail", "not_verified", "waived"] },
+        "claim": { "type": "string", "minLength": 1 },
+        "not_proven": { "type": "string", "minLength": 1 },
+        "file": { "type": ["string", "null"] },
+        "line": { "type": ["integer", "null"], "minimum": 1 },
+        "hint": { "type": "string", "minLength": 1 },
+        "ms": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "not_run": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["gate", "required_at", "reason"],
+      "properties": {
+        "gate": { "type": "string", "minLength": 1 },
+        "required_at": { "enum": ["core", "system", "critical"] },
+        "reason": { "type": "string", "minLength": 1 }
+      }
+    },
+    "waiver": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["gate", "owner", "reason", "expires", "residual", "next"],
+      "properties": {
+        "gate": { "type": "string", "minLength": 1 },
+        "owner": { "type": "string", "minLength": 1 },
+        "reason": { "type": "string", "minLength": 1 },
+        "expires": { "type": "string", "format": "date" },
+        "residual": { "type": "string", "minLength": 1 },
+        "next": { "type": "string", "minLength": 1 }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pass", "fail", "not_verified", "waived"],
+      "properties": {
+        "pass": { "type": "integer", "minimum": 0 },
+        "fail": { "type": "integer", "minimum": 0 },
+        "not_verified": { "type": "integer", "minimum": 0 },
+        "waived": { "type": "integer", "minimum": 0 },
+        "not_run": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}
